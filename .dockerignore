@@ -1,0 +1,9 @@
+.git
+.env
+.admin-password
+frontend
+tests
+docs
+data/processed
+data/source_documents
+**/__pycache__

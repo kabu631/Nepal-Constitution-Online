@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+/* Each colour names its light and dark value once. The reader's choice (data-theme) only switches color-scheme. */
+:root {
+  color-scheme: light;
+  --background: light-dark(#ffffff, #1d1c1a);
+  --foreground: light-dark(#22211f, #e9e5dc);
+  --muted: light-dark(#f3f2ee, #282624);
+  --muted-foreground: light-dark(#5d5a54, #b3ada1);
+  --border: light-dark(#dedbd3, #3d3a35);
+  --primary: light-dark(#1d4480, #a9c1e2);
+  --primary-foreground: light-dark(#ffffff, #17233a);
+  --action: light-dark(#1d4480, #3f659f);
+  --mark: light-dark(#9c2b23, #e79a86);
+  --notice: light-dark(#fbf3df, #2c2717);
+  --notice-foreground: light-dark(#5f4409, #e9d195);
+  --highlight: light-dark(#f7e6b0, #54461c);
+  --success: light-dark(#1d6b3a, #86cf9f);
+  --ring: light-dark(#1f3a77, #a9bfee);
+  --gutter: 1rem;
+}
+:root[data-theme="dark"] { color-scheme: dark; }
+
+@media (min-width: 40rem) {
+  :root { --gutter: 2rem; }
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-action: var(--action);
+  --color-mark: var(--mark);
+  --color-notice: var(--notice);
+  --color-notice-foreground: var(--notice-foreground);
+  --color-ring: var(--ring);
+  --color-success: var(--success);
+  --font-sans: "Noto Sans Devanagari Variable", "Noto Sans Devanagari", system-ui, sans-serif;
+  --font-serif: "Source Serif 4 Variable", "Noto Serif Devanagari Variable", Georgia, serif;
+}
+
+@layer base {
+  * { border-color: var(--border); }
+  html { scroll-padding-top: 8.5rem; scrollbar-gutter: stable; }
+  body { font-size: 1.0625rem; background: var(--background); color: var(--foreground); font-family: var(--font-sans); line-height: 1.6; }
+  /* Devanagari carries marks above and below the line and needs more room than Latin */
+  :lang(ne) { line-height: 1.8; }
+  h1, h2, h3 { text-wrap: balance; }
+  h1:lang(ne), h2:lang(ne), h3:lang(ne), :lang(ne) > h1, :lang(ne) > h2 { line-height: 1.45; }
+  button:not(:disabled), summary, select { cursor: pointer; }
+  :focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; border-radius: 2px; }
+  mark { background: var(--highlight); color: inherit; }
+}
+
+@layer components {
+  /* the blue band of the site header: everything inside picks up these colours, in light and dark alike */
+  .band {
+    --background: light-dark(#1d3f73, #1b3052); --foreground: #ffffff; --muted: light-dark(#2d5290, #29426b); --muted-foreground: #d3def0;
+    --border: light-dark(#456699, #3b5480); --primary: #ffffff; --mark: #ffffff; --ring: #ffffff;
+    background: var(--background); color: var(--foreground);
+  }
+  .title { font-family: var(--font-serif); font-weight: 600; font-size: 1.5rem; letter-spacing: -0.005em; }
+  .title:lang(ne) { letter-spacing: 0; }
+  /* a scanned white page is glaring at night */
+  :root[data-theme="dark"] .dark-dim { filter: brightness(0.9) sepia(0.12); }
+  .sun { display: none; }
+  :root[data-theme="dark"] .sun { display: block; }
+  :root[data-theme="dark"] .moon { display: none; }
+  /* pages sit in the middle column; .bleed bands run edge to edge and .wrap lines their content up again */
+  .page { display: grid; align-content: start; grid-template-columns: minmax(var(--gutter), 1fr) minmax(0, 76rem) minmax(var(--gutter), 1fr); }
+  .page > * { grid-column: 2; }
+  .page > .bleed { grid-column: 1 / -1; }
+  .wrap { width: min(100% - 2 * var(--gutter), 76rem); margin-inline: auto; }
+  .wrap-narrow { width: min(100% - 2 * var(--gutter), 50rem); margin-inline: auto; }
+  details > summary { list-style: none; }
+  details > summary::-webkit-details-marker { display: none; }
+  details[open] > summary .turn { transform: rotate(180deg); }
+  .legal { font-family: var(--font-serif); font-size: 1.1875rem; line-height: 1.65; }
+  .legal:lang(ne) { font-size: 1.1875rem; line-height: 2; }
+  .link { color: var(--primary); text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--primary) 35%, transparent); text-underline-offset: 0.2em; }
+  .link:hover { text-decoration-color: currentColor; }
+  .provision:target > .provision-row { background: var(--highlight); box-shadow: 0 0 0 0.5rem var(--highlight); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+  .page-in { animation: page-in 0.16s ease-out; }
+  @keyframes page-in { from { opacity: 0; } }
+}
+
+@media print {
+  body > header, footer, .no-print { display: none !important; }
+}

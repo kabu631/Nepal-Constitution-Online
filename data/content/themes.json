@@ -1,0 +1,10 @@
+[
+ {"key":"liberty","ne":"स्वतन्त्रता र अभिव्यक्ति","en":"Liberty and expression","hub":17,"articles":[19,26,27,28,32]},
+ {"key":"fair-justice","ne":"पक्राउ, न्याय र उपचार","en":"Arrest, justice and remedies","hub":20,"articles":[21,22,23,46,133,144]},
+ {"key":"equality","ne":"समानता र समावेशिता","en":"Equality and inclusion","hub":18,"articles":[24,38,40,42,43,283]},
+ {"key":"rights-duties","ne":"हक र कर्तव्य","en":"Rights and duties","hub":48,"articles":[16,17,47]},
+ {"key":"three-levels","ne":"तीन तहको अधिकार","en":"Powers of the three levels","hub":57,"articles":[56,58,109,162,197,214,221,232]},
+ {"key":"checks","ne":"शक्ति सन्तुलन","en":"Checks and balances","hub":100,"articles":[76,77,101,113,128,133,153]},
+ {"key":"commissions","ne":"संवैधानिक आयोगहरू","en":"Constitutional commissions","hub":284,"articles":[238,240,242,245,248,250,252,255,258,261,262,263,264]},
+ {"key":"change","ne":"सङ्कटकाल, जनमत र संशोधन","en":"Emergency, referendum and amendment","hub":274,"articles":[273,275]}
+]

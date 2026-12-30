@@ -1,0 +1,33 @@
+{
+  "document_id": "constitution_nepal",
+  "title": {"ne": "नेपालको संविधान", "en": "The Constitution of Nepal"},
+  "landing_page": "https://lawcommission.gov.np/content/13437/nepal-s-constitution/",
+  "versions": [
+    {
+      "language": "ne",
+      "label": "Nepali, with First and Second Amendments (posted Bhadra 2081)",
+      "filename": "constitution_ne_bhadra_2081.pdf",
+      "original_filename": "नेपालको स_ंविधान unicode भाद्र २०८१_mtbuyjt.pdf",
+      "source_url": "https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%E0%A4%95%E0%A5%8B%20%E0%A4%B8_%E0%A4%82%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%BE%E0%A4%A8%20unicode%20%E0%A4%AD%E0%A4%BE%E0%A4%A6%E0%A5%8D%E0%A4%B0%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A7_mtbuyjt.pdf",
+      "is_primary_text": true,
+      "publication_date": "2072-06-03 BS (2015-09-20)",
+      "file_date": "2024-09-18",
+      "amendment_status": "Incorporates the First Amendment (2072-11-16 BS, 2016-02-28) and the Second Amendment (2077-03-04 BS, 2020-06-18), as stated on page 1",
+      "retrieved_on": "2026-12-30",
+      "sha256": "5110a034bd4e37d5970a9515a4f9d937614b47509082642542aa3c004d1ff6b4"
+    },
+    {
+      "language": "en",
+      "label": "English translation, with First and Second Amendments",
+      "filename": "constitution_en_2nd_amendment.pdf",
+      "original_filename": "Constitution of Nepal (2nd amd. English)_xf33zb3.pdf",
+      "source_url": "https://giwmscdnone.gov.np/media/files/Constitution%20of%20Nepal%20(2nd%20amd.%20English)_xf33zb3.pdf",
+      "is_primary_text": false,
+      "publication_date": "2015-09-20",
+      "file_date": "2024-09-29",
+      "amendment_status": "States that it incorporates the First Amendment (2016-02-28) and the Second Amendment (2020-06-18). See docs/ALIGNMENT.md for provisions where the wording differs from the Nepali text",
+      "retrieved_on": "2026-12-30",
+      "sha256": "13e93bd7caf254c49229b09bf8b3a9ca8f7d4d8a2c5cc1c077150f553cab2176"
+    }
+  ]
+}

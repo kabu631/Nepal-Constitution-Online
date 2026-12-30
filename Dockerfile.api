@@ -1,0 +1,19 @@
+FROM python:3.13-slim
+ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 HF_HOME=/models
+WORKDIR /app
+# CPU build of PyTorch. For an NVIDIA GPU, build with --build-arg TORCH_INDEX=https://download.pytorch.org/whl/cu126
+ARG TORCH_INDEX=https://download.pytorch.org/whl/cpu
+RUN pip install --no-cache-dir torch --index-url ${TORCH_INDEX}
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+COPY alembic.ini pytest.ini ./
+COPY backend backend
+COPY ingestion ingestion
+COPY scripts scripts
+COPY data/content data/content
+COPY data/evaluation data/evaluation
+RUN useradd --create-home app && mkdir -p /models data/processed data/source_documents && chown -R app /models data
+USER app
+EXPOSE 8765
+HEALTHCHECK --start-period=60s CMD python -c "import urllib.request as u; u.urlopen('http://127.0.0.1:8765/health/live')"
+CMD ["sh", "-c", "alembic upgrade head && exec uvicorn backend.app.main:app --host 0.0.0.0 --port 8765 --proxy-headers --forwarded-allow-ips='*' --no-access-log"]

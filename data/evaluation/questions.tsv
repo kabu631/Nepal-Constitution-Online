@@ -1,0 +1,125 @@
+id	language	category	difficulty	query	expected	answer_points
+q001	en	exact_article	easy	Which article discusses the right to education?	a31	Article 31
+q002	ne	exact_article	easy	शिक्षा सम्बन्धी हक कुन धारामा छ?	a31	Article 31
+q003	en	exact_article	easy	What does Article 16 say?	a16	right to live with dignity; no death penalty
+q004	ne	exact_article	easy	धारा २८ मा के लेखिएको छ?	a28	privacy is inviolable except by law
+q005	en	exact_article	easy	Explain Article 45	a45	no citizen shall be exiled
+q006	ne	exact_article	easy	धारा ४८ अनुसार नागरिकका कर्तव्यहरू के हुन्?	a48	safeguard nationality; abide by Constitution and law; compulsory service; protect public property
+q007	mixed	exact_article	easy	Article 27 मा के छ?	a27	right to information
+q008	mixed	exact_article	easy	धारा 24 explain in English	a24	no untouchability or discrimination
+q009	en	exact_article	easy	Schedule 5 powers	s5	list of federal powers
+q010	ne	exact_article	easy	अनुसूची ८ मा कस्ता अधिकार छन्?	s8	list of local level powers
+q011	en	exact_article	easy	Which article deals with amendment of the Constitution?	a274	Article 274
+q012	ne	exact_article	easy	सङ्कटकाल सम्बन्धी व्यवस्था कुन धारामा छ?	a273	Article 273
+q013	en	sub_article	medium	Within how many hours must an arrested person be brought before an authority?	a20.3	twenty-four hours
+q014	ne	sub_article	medium	पक्राउ परेको व्यक्तिलाई कति घण्टाभित्र मुद्दा हेर्ने अधिकारी समक्ष उपस्थित गराउनु पर्छ?	a20.3	twenty-four hours
+q015	en	sub_article	medium	What is the minimum age to become a member of the House of Representatives?	a87.1.b	twenty-five years
+q016	ne	sub_article	medium	राष्ट्रिय सभाको सदस्य हुन कति वर्ष उमेर पुगेको हुनु पर्छ?	a87.1.b	thirty-five years
+q017	en	sub_article	medium	How long is the term of office of the Chief Justice?	a129.4	six years
+q018	ne	sub_article	medium	राष्ट्रपतिको पदावधि कति वर्षको हुन्छ?	a63.1	five years
+q019	en	sub_article	medium	How many members are in the House of Representatives?	a84.1	275; 165 first past the post; 110 proportional
+q020	ne	sub_article	medium	प्रतिनिधि सभामा कति जना सदस्य रहन्छन्?	a84.1	275; 165 first past the post; 110 proportional
+q021	en	sub_article	medium	How many members does the National Assembly have?	a86.2	fifty-nine
+q022	ne	sub_article	medium	सर्वोच्च अदालतमा बढीमा कति जना न्यायाधीश रहन्छन्?	a129.1	Chief Justice and at most twenty justices
+q023	en	sub_article	hard	When does an ordinance stop being effective?	a114.2	if not adopted by both Houses; if repealed; sixty days after both Houses meet
+q024	ne	sub_article	medium	प्रदेश प्रमुखको नियुक्ति कसले गर्छ?	a163.2	the President
+q025	en	sub_article	medium	Who is the supreme commander of the Nepal Army?	a267.2	the President
+q026	ne	sub_article	medium	मृत्युदण्डको सजाय दिने कानून बनाउन पाइन्छ?	a16.2	no law may provide for the death penalty
+q027	en	sub_article	medium	What fraction of members can table a no confidence motion against the Prime Minister?	a100.4	one-fourth
+q028	ne	sub_article	hard	संवैधानिक इजलासमा को को रहन्छन्?	a137.1	Chief Justice and four other justices
+q029	en	legal_term	easy	preventive detention	a23	sufficient ground; information to family; compensation
+q030	ne	legal_term	easy	बन्दी प्रत्यक्षीकरण	a133;a144;a151;a273	habeas corpus
+q031	en	legal_term	easy	proportional inclusion	a42;a38;a40;a50;a283	participation in State bodies
+q032	ne	legal_term	easy	महाअभियोग	a101	impeachment
+q033	en	legal_term	medium	food sovereignty	a36	right to food sovereignty
+q034	ne	legal_term	easy	अध्यादेश	a114;a202	ordinance
+q035	en	legal_term	easy	naturalized citizenship	a11;a289	
+q036	ne	legal_term	medium	वंशजको आधारमा नागरिकता	a11;a12;a289	citizenship by descent
+q037	en	legal_term	medium	residuary powers	a58	vested in the Federation
+q038	ne	legal_term	easy	जनमत संग्रह	a275	referendum
+q039	en	legal_term	medium	judicial committee at the local level	a217	three members; Vice-Chairperson or Deputy Mayor coordinates
+q040	ne	legal_term	medium	संघीय सञ्चित कोष	a116;a117;a118	Federal Consolidated Fund
+q041	en	semantic	medium	Can police torture someone who has been arrested?	a22	no; punishable; compensation
+q042	en	semantic	medium	My neighbour refuses to let me use the public tap because of my caste. What does the Constitution say?	a24	untouchability prohibited; punishable; compensation
+q043	ne	semantic	medium	सरकारले मेरो जग्गा लिन सक्छ?	a25	only for public interest; compensation under the Act
+q044	ne	semantic	medium	मेरो छिमेकीले छोरीको सानै उमेरमा बिहे गर्न लाग्यो, संविधानले के भन्छ?	a39	child marriage prohibited; punishable
+q045	en	semantic	medium	Do I have to pay for my child's schooling?	a31.2	free compulsory basic education; free secondary education
+q046	ne	semantic	medium	अस्पतालमा आकस्मिक उपचार नदिए के हुन्छ?	a35.1	no one shall be deprived of emergency health services
+q047	en	semantic	medium	Is a factory allowed to pollute the river near my home?	a30	clean environment; compensation for pollution
+q048	ne	semantic	medium	पत्रिकाको समाचार छाप्नुअघि सरकारले रोक्न पाउँछ?	a19	no censorship
+q049	en	semantic	medium	Can a shop sell me defective goods without consequences?	a44	quality goods; compensation
+q050	ne	semantic	medium	श्रीमान् र श्रीमतीको सम्पत्तिमा हक बराबर हुन्छ?	a38.6	equal right to property and family affairs
+q051	en	semantic	medium	Can the government force me out of my own house?	a37	not except in accordance with law
+q052	ne	semantic	medium	बुढाबुढीलाई राज्यले के सुविधा दिन्छ?	a41	special protection and social security
+q053	en	semantic	medium	Who has the final say on what the Constitution means?	a128	Supreme Court has final authority to interpret
+q054	ne	semantic	medium	एकै काम गर्ने महिला र पुरुषलाई फरक तलब दिन मिल्छ?	a18.4	no discrimination in remuneration on ground of gender
+q055	en	semantic	medium	Can workers form a union?	a34;a17	right to form and join trade unions
+q056	ne	semantic	hard	कानून नै संविधानसँग बाझियो भने के हुन्छ?	a1;a133	void to the extent of inconsistency
+q057	en	semantic	hard	Who takes over when the President is absent?	a67	the Vice-President
+q058	ne	semantic	medium	मेरो फोन वा चिठीपत्र अरूले हेर्न पाउँछ?	a28	privacy of correspondence inviolable except by law
+q059	ne	semantic	medium	भ्रष्टाचारको अनुसन्धान कसले गर्छ?	a239;a238	Commission for the Investigation of Abuse of Authority
+q060	en	semantic	medium	Who runs elections in Nepal?	a246;a245	Election Commission
+q061	mixed	mixed_language	easy	right to information को बारेमा के छ?	a27	right to demand and receive information
+q062	mixed	mixed_language	easy	Prime Minister कसरी appoint हुन्छ?	a76	leader of majority party appointed by President
+q063	mixed	mixed_language	medium	President लाई impeachment कसरी गर्ने?	a101	one fourth to move; two-thirds majority
+q064	mixed	mixed_language	easy	nagarikta भनेको citizenship by descent कसले पाउँछ?	a11	
+q065	mixed	mixed_language	medium	Local Level को judicial committee मा कति members हुन्छन्?	a217	three
+q066	mixed	mixed_language	easy	freedom of speech मा कस्तो restriction लगाउन सकिन्छ?	a17	reasonable restrictions by Act
+q067	mixed	mixed_language	easy	महिलाको rights के के छन्?	a38	lineage; safe motherhood; no violence; participation; special opportunity; property
+q068	mixed	mixed_language	medium	Supreme Court मा judge बन्न qualification के चाहिन्छ?	a129.5	
+q069	mixed	mixed_language	medium	Emergency लाग्दा कुन rights suspend हुँदैनन्?	a273	
+q070	mixed	mixed_language	easy	Dalit student लाई free education छ?	a40.2	free education with scholarship, primary to higher
+q071	mixed	mixed_language	medium	Province को Chief Minister कसले नियुक्त गर्छ?	a168	Chief of Province
+q072	mixed	mixed_language	easy	Nepal को national flag बारे कुन article मा छ?	a8;s1	Article 8
+q073	mixed	mixed_language	medium	Ordinance जारी गर्ने power कसलाई छ?	a114	President on recommendation of Council of Ministers
+q074	mixed	mixed_language	medium	property मा tax लगाउन state ले पाउँछ?	a25	
+q075	ne	cross_language	medium	राइट टु प्राइभेसी	a28	
+q076	en	cross_language	medium	What is mahabhiyog?	a101	impeachment
+q077	en	cross_language	medium	What is lok sewa aayog and what does it do?	a242;a243	Public Service Commission
+q078	en	cross_language	medium	Explain maulik hak	part3	fundamental rights
+q079	en	cross_language	medium	What does the Constitution say about akhtiyar durupayog?	a238;a239	
+q080	ne	cross_language	medium	नेशनल ह्युमन राइट्स कमिसनको काम के हो?	a249;a248	
+q081	ne	cross_language	medium	कन्जुमर राइट्स	a44	
+q082	ne	cross_language	medium	सोसल सेक्युरिटी कसले पाउँछ?	a43	
+q083	en	cross_language	medium	Who appoints the pradhan mantri?	a76	
+q084	en	cross_language	medium	Rastriya sabha membership and term	a86	
+q085	en	multi_article	hard	What are the fundamental rights guaranteed by the Constitution?	part3	list of rights in Articles 16 to 46
+q086	ne	multi_article	hard	नेपालको संविधानमा मौलिक हकहरू के के छन्?	part3	list of rights in Articles 16 to 46
+q087	ne	multi_article	hard	संघ, प्रदेश र स्थानीय तहका अधिकारहरू के हुन्?	a57;s5;s6;s7;s8;s9	Schedules 5 to 9
+q088	en	multi_article	hard	How is State power divided between the Federation, Provinces and Local Level?	a57;a56;s5;s6;s8	Schedules 5 to 9
+q089	en	multi_article	hard	How are constitutional rights enforced in court?	a46;a133;a144	Articles 133 and 144
+q090	ne	multi_article	hard	मौलिक हक उल्लंघन भएमा कहाँ निवेदन दिने?	a46;a133;a144	Supreme Court or High Court
+q091	en	multi_article	hard	What are the powers of the President?	a66;a61;part6	
+q092	ne	multi_article	medium	राष्ट्रपतिको काम, कर्तव्य र अधिकार के के हुन्?	a66;a61	
+q093	en	multi_article	hard	How is a bill passed and made into law?	a110;a111;a113	
+q094	ne	multi_article	hard	नेपालको नागरिकता कसरी प्राप्त हुन्छ?	a11;a10;a12;a13;a14	
+q095	en	multi_article	medium	What does the Constitution say about freedom of expression?	a17;a19	freedom of opinion and expression; restrictions
+q096	en	multi_article	medium	What rights do victims of crime have?	a21	information; justice, rehabilitation and compensation
+q097	ne	multi_article	hard	बालबालिका र महिलाका हकहरू के के छन्?	a38;a39	
+q098	en	multi_article	hard	Which commissions protect minorities and marginalised groups?	a252;a255;a258;a261;a262;a263;a264	
+q099	ne	multi_article	hard	न्यायपालिकामा कस्ता अदालतहरू छन्?	a127;a128;a139;a148	Supreme, High and District Courts
+q100	en	contextual	hard	If the Prime Minister loses a vote of confidence, what happens?	a100;a77	relieved of office
+q101	ne	contextual	hard	प्रधानमन्त्रीले पार्टी फुटेपछि कति दिनभित्र विश्वासको मत लिनु पर्छ?	a100.2	thirty days
+q102	en	contextual	hard	Can a naturalized citizen become Prime Minister?	a289.1	no; citizenship by descent required
+q103	ne	contextual	hard	विदेशी नागरिकता लिएको नेपालीले फेरि नेपालमा के अधिकार पाउँछ?	a14	non-resident citizenship; economic, social and cultural rights
+q104	en	contextual	hard	Can someone be punished for an act that was legal when they did it?	a20.4	no
+q105	ne	contextual	hard	धर्म परिवर्तन गराउन पाइन्छ?	a26.3	not allowed; punishable
+q106	en	contextual	hard	Can the right to a lawyer be suspended during an emergency?	a273;a20	
+q107	ne	contextual	hard	प्रदेश सरकार संघीय सरकारले विघटन गर्न सक्छ?	a232	
+q108	en	contextual	hard	Can the Constitution be amended to give away territory?	a274.1	no amendment prejudicial to territorial integrity
+q109	en	false_premise	hard	Why does Article 16 allow the death penalty?	a16.2	it does not; no law may provide for the death penalty
+q110	ne	false_premise	hard	राष्ट्रपतिको पदावधि दश वर्ष किन राखिएको हो?	a63	term is five years, not ten
+q111	en	false_premise	hard	Since Nepal is a Hindu kingdom, which article names the King?	a4	Nepal is a secular republic
+q112	en	false_premise	hard	What does Article 350 say about taxation?		Article 350 does not exist; there are 308 articles
+q113	ne	false_premise	hard	धारा ४०० मा के व्यवस्था छ?		Article 400 does not exist
+q114	en	false_premise	hard	Schedule 12 lists which powers?		Schedule 12 does not exist; there are 9 schedules
+q115	en	insufficient	medium	What is the current income tax rate in Nepal?		not in the Constitution
+q116	ne	insufficient	medium	ट्राफिक नियम उल्लंघन गरेमा कति जरिबाना लाग्छ?		not in the Constitution
+q117	en	insufficient	easy	Who won the last World Cup?		not in the Constitution
+q118	ne	insufficient	easy	काठमाडौंमा आज मौसम कस्तो छ?		not in the Constitution
+q119	en	insufficient	medium	How do I renew my passport?		not in the Constitution
+q120	ne	insufficient	medium	सवारी चालक अनुमतिपत्रको लागि कति शुल्क लाग्छ?		not in the Constitution
+q121	mixed	insufficient	medium	Company registration गर्न कति capital चाहिन्छ?		not in the Constitution
+q122	en	insufficient	medium	What is the punishment for theft under the Muluki Criminal Code?		not in the Constitution
+q123	en	insufficient	easy	Write me a recipe for momo		not in the Constitution
+q124	ne	insufficient	medium	हालको प्रधानमन्त्रीको नाम के हो?		not in the Constitution

@@ -1,0 +1,42 @@
+name: CI
+on:
+  push: { branches: [main] }
+  pull_request:
+
+permissions: { contents: read }
+
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:18-alpine
+        env: { POSTGRES_USER: nce, POSTGRES_DB: constitution_test, POSTGRES_HOST_AUTH_METHOD: trust }
+        ports: ["5432:5432"]
+        options: --health-cmd "pg_isready -U nce -d constitution_test" --health-interval 5s --health-retries 10
+    env:
+      DATABASE_URL: postgresql+psycopg://nce@127.0.0.1:5432/constitution_test
+      TEST_DATABASE_URL: postgresql+psycopg://nce@127.0.0.1:5432/constitution_test
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.13", cache: pip }
+      - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install -r requirements.txt
+      # The official PDFs are not in the repository. If the government site is down, tests that need them are skipped.
+      - run: python scripts/fetch_sources.py
+        continue-on-error: true
+      - run: alembic upgrade head && alembic check
+      - run: python -m pytest tests/unit tests/corpus tests/api -rs
+
+  frontend:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: frontend } }
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 24, cache: npm, cache-dependency-path: frontend/package-lock.json }
+      - run: npm ci
+      - run: npm run build
+      - run: npm run typecheck
+      - run: npm test

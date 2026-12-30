@@ -1,0 +1,3748 @@
+[
+ {
+  "id": "q001",
+  "query": "Which article discusses the right to education?",
+  "expected": [
+   "a31"
+  ],
+  "confidence": "partially_supported",
+  "answer": "Article 31 states every citizen has access to basic education. [1]\nArticle 39 says children have the right to education. [2]\nArticle 42 provides special opportunities for the indigent and those affected by conflict. [4]",
+  "draft": "Articles 31, 39, 42 and 45 discuss the right to education [1, 2, 3, 4, 5]. Article 31 states every citizen has access to basic education [1]. Article 39 says children have the right to education [2]. Article 42 provides special opportunities for the indigent and those affected by conflict [3, 4]. Article 45 ensures prioritized education for certain groups [5].",
+  "cited": [
+   "a31",
+   "a39.2",
+   "a42.5"
+  ],
+  "removed": [
+   {
+    "sentence": "Articles 31, 39, 42 and 45 discuss the right to education.",
+    "reason": "names an article that is not in the evidence: [45]"
+   },
+   {
+    "sentence": "Article 45 ensures prioritized education for certain groups.",
+    "reason": "names an article that is not in the evidence: [45]"
+   }
+  ],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.25,
+   "context_recall": 1.0,
+   "draft_faithfulness": 0.6,
+   "draft_citation_accuracy": 0.6,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.3333333333333333,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.9792749380796175,
+   "point_coverage": 0.0
+  }
+ },
+ {
+  "id": "q002",
+  "query": "शिक्षा सम्बन्धी हक कुन धारामा छ?",
+  "expected": [
+   "a31"
+  ],
+  "confidence": "supported",
+  "answer": "धारा 31 शिक्षा सम्बन्धी हक हो। [1]\nप्रत्येक नागरिकलाई आधारभूत शिक्षामा पहुँचको हक छ। [1]\nराज्यबाट आधारभूत तहसम्मको शिक्षा निःशुल्क छ। [1]\nअपाङ्गता भएका र विपन्न नागरिकलाई उच्च शिक्षा निःशुल्क पाउनेछ। [1]\nआफ्नो मातृभाषामा शिक्षा पाउने हक पनि छ. [1]",
+  "draft": "धारा 31 शिक्षा सम्बन्धी हक हो [1]। प्रत्येक नागरिकलाई आधारभूत शिक्षामा पहुँचको हक छ [1]। राज्यबाट आधारभूत तहसम्मको शिक्षा निःशुल्क छ [1]। अपाङ्गता भएका र विपन्न नागरिकलाई उच्च शिक्षा निःशुल्क पाउनेछ [1]। आफ्नो मातृभाषामा शिक्षा पाउने हक पनि छ [1].",
+  "cited": [
+   "a31"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.25,
+   "context_recall": 1.0,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 1.0,
+   "draft_contradiction": 0.0,
+   "citation_precision": 1.0,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.993734466224161,
+   "point_coverage": 1.0
+  }
+ },
+ {
+  "id": "q003",
+  "query": "What does Article 16 say?",
+  "expected": [
+   "a16"
+  ],
+  "confidence": "supported",
+  "answer": "Every person has the right to live with dignity. [1]\nNo law can provide for the death penalty. [1]",
+  "draft": "Every person has the right to live with dignity [1]. No law can provide for the death penalty [2].",
+  "cited": [
+   "a16"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 1.0,
+   "context_recall": 1.0,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 0.5,
+   "draft_contradiction": 0.0,
+   "citation_precision": 1.0,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.004905405705722035,
+   "point_coverage": 0.5
+  }
+ },
+ {
+  "id": "q004",
+  "query": "धारा २८ मा के लेखिएको छ?",
+  "expected": [
+   "a28"
+  ],
+  "confidence": "supported",
+  "answer": "भाग 3 मौलिक हक र कर्तव्य > धारा 28 गोपनीयताको हक मा लेखिएको छ कि कुनै पनि व्यक्तिको जीउ, आवास, सम्पत्ति, लिखत, तथ्याङ्क, पत्राचार र चरित्र सम्बन्धी विषयको गोपनीयता कानून बमोजिम बाहेक अनतिक्रम्य हुनेछ। [1]",
+  "draft": "भाग 3 मौलिक हक र कर्तव्य > धारा 28 गोपनीयताको हक मा लेखिएको छ कि कुनै पनि व्यक्तिको जीउ, आवास, सम्पत्ति, लिखत, तथ्याङ्क, पत्राचार र चरित्र सम्बन्धी विषयको गोपनीयता कानून बमोजिम बाहेक अनतिक्रम्य हुनेछ [28]।",
+  "cited": [
+   "a28"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 1.0,
+   "context_recall": 1.0,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 1.0,
+   "draft_contradiction": 0.0,
+   "citation_precision": 1.0,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.9925103751011916,
+   "point_coverage": 1.0
+  }
+ },
+ {
+  "id": "q005",
+  "query": "Explain Article 45",
+  "expected": [
+   "a45"
+  ],
+  "confidence": "supported",
+  "answer": "No citizen shall be exiled. [1]",
+  "draft": "No citizen shall be exiled [1].",
+  "cited": [
+   "a45"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 1.0,
+   "context_recall": 1.0,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 1.0,
+   "draft_contradiction": 0.0,
+   "citation_precision": 1.0,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.00015967865134838003,
+   "point_coverage": 1.0
+  }
+ },
+ {
+  "id": "q006",
+  "query": "धारा ४८ अनुसार नागरिकका कर्तव्यहरू के हुन्?",
+  "expected": [
+   "a48"
+  ],
+  "confidence": "supported",
+  "answer": "प्रत्येक नागरिकका कर्तव्य देहाय बमोजिम हुनेछन्। [1]\nराष्ट्रप्रति निष्ठावान हुनु पर्छ। [1]\nसंविधान र कानूनको पालना गर्नुपर्नेछ। [1]\nराज्यले चाहेका बखत अनिवार्य सेवा गर्नुपर्नेछ। [1]\nसार्वजनिक सम्पत्तिको सुरक्षा र संरक्षण गर्नुपर्नेछ. [1]",
+  "draft": "प्रत्येक नागरिकका कर्तव्य देहाय बमोजिम हुनेछन् [1]। राष्ट्रप्रति निष्ठावान हुनु पर्छ [1]। संविधान र कानूनको पालना गर्नुपर्नेछ [1]। राज्यले चाहेका बखत अनिवार्य सेवा गर्नुपर्नेछ [1]। सार्वजनिक सम्पत्तिको सुरक्षा र संरक्षण गर्नुपर्नेछ [1].",
+  "cited": [
+   "a48"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 1.0,
+   "context_recall": 1.0,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 1.0,
+   "draft_contradiction": 0.0,
+   "citation_precision": 1.0,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.48762764819689997,
+   "point_coverage": 0.75
+  }
+ },
+ {
+  "id": "q007",
+  "query": "Article 27 मा के छ?",
+  "expected": [
+   "a27"
+  ],
+  "confidence": "supported",
+  "answer": "प्रत्येक नागरिकलाई सूचना माग्ने अधिकार छ। [1]\nप्रत्येक नागरिक सार्वजनिक सरोकारको विषयमा सूचना पाउँछ। [1]\nकानून बमोजिम गोप्य सूचनाको जानकारी दिन बाध्य हुँदैन। [1]\nगोप्य राख्नु पर्ने सूचनाको जानकारी दिन निषेध छ। [1]\nयो धारामा सूचनाको हक बुझिएको छ। [1]",
+  "draft": "प्रत्येक नागरिकलाई सूचना माग्ने अधिकार छ [1]।\nप्रत्येक नागरिक सार्वजनिक सरोकारको विषयमा सूचना पाउँछ [1]।\nकानून बमोजिम गोप्य सूचनाको जानकारी दिन बाध्य हुँदैन [1]।\nगोप्य राख्नु पर्ने सूचनाको जानकारी दिन निषेध छ [1]।\nयो धारामा सूचनाको हक बुझिएको छ [1]।",
+  "cited": [
+   "a27"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 1.0,
+   "context_recall": 1.0,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 1.0,
+   "draft_contradiction": 0.0,
+   "citation_precision": 1.0,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.014503579691381979,
+   "point_coverage": 1.0
+  }
+ },
+ {
+  "id": "q008",
+  "query": "धारा 24 explain in English",
+  "expected": [
+   "a24"
+  ],
+  "confidence": "partially_supported",
+  "answer": "धारा 24 छुवाछूत तथा भेदभाव विरुद्धको हक हो। [2]\nकुनै पनि व्यक्तिलाई उत्पत्ति वा जातको आधारमा भेदभाव नगरिने छैन। [2]\nजात वा शारीरिक अवस्थाको आधारमा सामाजिक भेदभावलाई न्यायोचित मान्न पाइँदैन। [3]\nकार्यस्थलमा पनि छुवाछूत वा भेदभाव गर्न पाइँदैन। [4]",
+  "draft": "धारा 24 छुवाछूत तथा भेदभाव विरुद्धको हक हो [2]। कुनै पनि व्यक्तिलाई उत्पत्ति वा जातको आधारमा भेदभाव नगरिने छैन [2]। जात वा शारीरिक अवस्थाको आधारमा सामाजिक भेदभावलाई न्यायोचित मान्न पाइँदैन [3]। कार्यस्थलमा पनि छुवाछूत वा भेदभाव गर्न पाइँदैन [4]। धाराको उल्‍लोख नमूना कार्य गम्भीर अपराध मानिन्छ र क्षतिपूर्ति पाइन्छ [5]।",
+  "cited": [
+   "a24.1",
+   "a24.3",
+   "a24.4"
+  ],
+  "removed": [
+   {
+    "sentence": "धाराको उल्‍लोख नमूना कार्य गम्भीर अपराध मानिन्छ र क्षतिपूर्ति पाइन्छ।",
+    "reason": "not supported by any supplied passage"
+   }
+  ],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 1.0,
+   "context_recall": 1.0,
+   "draft_faithfulness": 0.8,
+   "draft_citation_accuracy": 0.8,
+   "draft_contradiction": 0.0,
+   "citation_precision": 1.0,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.49356114698077946,
+   "point_coverage": 0.0
+  }
+ },
+ {
+  "id": "q009",
+  "query": "Schedule 5 powers",
+  "expected": [
+   "s5"
+  ],
+  "confidence": "partially_supported",
+  "answer": "The Constitution gives the central government powers in defence. [2]\nIt also has powers relating to national security. [2]\nThe central government manages national and international environment issues. [1]\nThe government controls telecommunications and customs. [2]",
+  "draft": "The Constitution gives the central government powers in defence [1]. It also has powers relating to national security [4]. The central government manages national and international environment issues [27]. It also handles financial policies and foreign affairs [5]. The government controls telecommunications and customs [8, 9].",
+  "cited": [
+   "s5",
+   "s5"
+  ],
+  "removed": [
+   {
+    "sentence": "It also handles financial policies and foreign affairs.",
+    "reason": "not supported by any supplied passage"
+   }
+  ],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 1.0,
+   "context_recall": 1.0,
+   "draft_faithfulness": 0.8,
+   "draft_citation_accuracy": 0.0,
+   "draft_contradiction": 0.0,
+   "citation_precision": 1.0,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.004792316673138822,
+   "point_coverage": 0.0
+  }
+ },
+ {
+  "id": "q010",
+  "query": "अनुसूची ८ मा कस्ता अधिकार छन्?",
+  "expected": [
+   "s8"
+  ],
+  "confidence": "supported",
+  "answer": "अनुसूची ८ मा स्थानीय तहका लागि केही अधिकार छन्। [1]\nनगर प्रहरी, सहकारी संस्था, स्थानीय कर, स्थानीय सेवा, स्थानीय तथ्याङ्क, विकास आयोजना, आधारभूत शिक्षा, आधारभूत स्वास्थ्य, बजार व्यवस्थापन, र जैविक विविधताको संरक्षण जस्ता अधिकारहरू छन्। [1]\nसाथै, कृषि प्रसार, खानेपानी, विपद व्यवस्थापन, जलाधार संरक्षण, भाषा संरक्षण, र संस्कृति संरक्षणका अधिकार पनि छन्। [2]\nबेरोजगारको तथ्याङ्क संकलन पनि यसमा पर्दछ। [1]\nयी अधिकारहरू धारा ५७ को उपधारा (४), धारा २१४ को उपधारा (२), धारा २२१ को उपधारा (२) र धारा २२६ को उपधारा (१) सम्बन्धी छन्। [1]",
+  "draft": "अनुसूची ८ मा स्थानीय तहका लागि केही अधिकार छन् [1]।\nनगर प्रहरी, सहकारी संस्था, स्थानीय कर, स्थानीय सेवा, स्थानीय तथ्याङ्क, विकास आयोजना, आधारभूत शिक्षा, आधारभूत स्वास्थ्य, बजार व्यवस्थापन, र जैविक विविधताको संरक्षण जस्ता अधिकारहरू छन् [1]।\nसाथै, कृषि प्रसार, खानेपानी, विपद व्यवस्थापन, जलाधार संरक्षण, भाषा संरक्षण, र संस्कृति संरक्षणका अधिकार पनि छन् [1]।\nबेरोजगारको तथ्याङ्क संकलन पनि यसमा पर्दछ [17]।\nयी अधिकारहरू धारा ५७ को उपधारा (४), धारा २१४ को उपधारा (२), धारा २२१ को उपधारा (२) र धारा २२६ को उपधारा (१) सम्बन्धी छन् [1]।",
+  "cited": [
+   "s8",
+   "s8"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 1.0,
+   "context_recall": 1.0,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 0.6,
+   "draft_contradiction": 0.0,
+   "citation_precision": 1.0,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.9997712866852789,
+   "point_coverage": 1.0
+  }
+ },
+ {
+  "id": "q011",
+  "query": "Which article deals with amendment of the Constitution?",
+  "expected": [
+   "a274"
+  ],
+  "confidence": "supported",
+  "answer": "Article 274 deals with amendment of the Constitution. [1]\nA Bill to amend any Article may be introduced in either House of the Federal Parliament. [2]\nNo amendment shall be made prejudicial to the sovereignty of Nepal. [1]\n“Bill” means a draft of amendment to the Constitution. [3]\nThe Federation is the apex unit of the federal structure. [3]",
+  "draft": "Article 274 deals with amendment of the Constitution [1]. A Bill to amend any Article may be introduced in either House of the Federal Parliament [2]. No amendment shall be made prejudicial to the sovereignty of Nepal [1]. “Bill” means a draft of amendment to the Constitution [3]. The Federation is the apex unit of the federal structure [3].",
+  "cited": [
+   "a274.1",
+   "a274.2",
+   "a306.1"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.5,
+   "context_recall": 1.0,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 1.0,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.5,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.998364324670761,
+   "point_coverage": 0.0
+  }
+ },
+ {
+  "id": "q012",
+  "query": "सङ्कटकाल सम्बन्धी व्यवस्था कुन धारामा छ?",
+  "expected": [
+   "a273"
+  ],
+  "confidence": "supported",
+  "answer": "सङ्कटकाल सम्बन्धी व्यवस्था भाग 30 सङ्कटकालीन अधिकारको धारा 273 मा छ। [1]\nराष्ट्रपतिले सङ्कटकालीन अवस्था घोषणा गर्न सक्नेछ। [1]\nकुनै प्रदेशमा विपद भएर सङ्कट आएँदा प्रदेश सरकारले पनि अनुरोध गर्न सक्छ। [2]\nयो व्यवस्था चरम आर्थिक विश्रृंखलता नहुँदा मात्र लागू हुन्छ। [3]\nपारिश्रमिकको व्यवस्था सङ्कटकालमा लागू हुँदैन। [3]",
+  "draft": "सङ्कटकाल सम्बन्धी व्यवस्था भाग 30 सङ्कटकालीन अधिकारको धारा 273 मा छ [1]। राष्ट्रपतिले सङ्कटकालीन अवस्था घोषणा गर्न सक्नेछ [1]। कुनै प्रदेशमा विपद भएर सङ्कट आएँदा प्रदेश सरकारले पनि अनुरोध गर्न सक्छ [2]। यो व्यवस्था चरम आर्थिक विश्रृंखलता नहुँदा मात्र लागू हुन्छ [3]। पारिश्रमिकको व्यवस्था सङ्कटकालमा लागू हुँदैन [3]।",
+  "cited": [
+   "a273.1",
+   "a273.2",
+   "a149.5"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.25,
+   "context_recall": 1.0,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 1.0,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.5,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.998319058298613,
+   "point_coverage": 0.0
+  }
+ },
+ {
+  "id": "q013",
+  "query": "Within how many hours must an arrested person be brought before an authority?",
+  "expected": [
+   "a20.3"
+  ],
+  "confidence": "partially_supported",
+  "answer": "Any person arrested must be produced before an authority within twenty-four hours of arrest. [1]\nThis time does not include travel time from the place of arrest. [1]\nThis is a limit on how long someone can be held after arrest. [1]",
+  "draft": "Any person arrested must be produced before an authority within twenty-four hours of arrest [1]. This time does not include travel time from the place of arrest [1]. The rule does not apply to preventive detention [1]. It also does not apply to a citizen of an enemy State [1]. This is a limit on how long someone can be held after arrest [1].",
+  "cited": [
+   "a20.3"
+  ],
+  "removed": [
+   {
+    "sentence": "The rule does not apply to preventive detention.",
+    "reason": "not supported by any supplied passage"
+   },
+   {
+    "sentence": "It also does not apply to a citizen of an enemy State.",
+    "reason": "not supported by any supplied passage"
+   }
+  ],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 1.0,
+   "context_recall": 1.0,
+   "draft_faithfulness": 0.6,
+   "draft_citation_accuracy": 0.6,
+   "draft_contradiction": 0.0,
+   "citation_precision": 1.0,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.9973989062062492,
+   "point_coverage": 1.0
+  }
+ },
+ {
+  "id": "q014",
+  "query": "पक्राउ परेको व्यक्तिलाई कति घण्टाभित्र मुद्दा हेर्ने अधिकारी समक्ष उपस्थित गराउनु पर्छ?",
+  "expected": [
+   "a20.3"
+  ],
+  "confidence": "provisions_only",
+  "answer": "",
+  "draft": "पक्राउ परेको व्यक्तिलाई पक्राउ भएको समय तथा स्थानबाट बाटोको म्याद बाहेक चौबीस घण्टाभित्र मुद्दा हेर्ने अधिकारी समक्ष उपस्थित गराउनु पर्नेछ [1]। यो उपधारा निवारक नजरबन्दमा राखिएका व्यक्ति र शत्रु देशको नागरिकको हकमा लागू हुने छैन [1]। पक्राउ परेको व्यक्तिलाई थुनामा राखिने छैन, तर आदेश भएमा राखिनेछ [1]। यो नियम पक्राउ परेको व्यक्तिको अधिकार सुनिश्चित गर्छ [1]। यसमा कुनै अपवाद छैन [1].",
+  "cited": [
+   "a20.3"
+  ],
+  "removed": [
+   {
+    "sentence": "पक्राउ परेको व्यक्तिलाई थुनामा राखिने छैन, तर आदेश भएमा राखिनेछ।",
+    "reason": "not supported by any supplied passage"
+   },
+   {
+    "sentence": "यसमा कुनै अपवाद छैन.",
+    "reason": "contradicts the cited passage"
+   },
+   {
+    "sentence": "पक्राउ परेको व्यक्तिलाई पक्राउ भएको समय तथा स्थानबाट बाटोको म्याद बाहेक चौबीस घण्टाभित्र मुद्दा हेर्ने अधिकारी समक्ष उपस्थित गराउनु पर्नेछ। [1]",
+    "reason": "the draft contradicted the evidence elsewhere"
+   },
+   {
+    "sentence": "यो उपधारा निवारक नजरबन्दमा राखिएका व्यक्ति र शत्रु देशको नागरिकको हकमा लागू हुने छैन। [1]",
+    "reason": "the draft contradicted the evidence elsewhere"
+   },
+   {
+    "sentence": "यो नियम पक्राउ परेको व्यक्तिको अधिकार सुनिश्चित गर्छ। [1]",
+    "reason": "the draft contradicted the evidence elsewhere"
+   }
+  ],
+  "metrics": {
+   "answered": 0.0,
+   "false_refusal": 0.0,
+   "context_precision": 1.0,
+   "context_recall": 1.0,
+   "draft_faithfulness": 0.6,
+   "draft_citation_accuracy": 0.6,
+   "draft_contradiction": 1.0
+  }
+ },
+ {
+  "id": "q015",
+  "query": "What is the minimum age to become a member of the House of Representatives?",
+  "expected": [
+   "a87.1.b"
+  ],
+  "confidence": "provisions_only",
+  "answer": "",
+  "draft": "A person must be twenty-five years old to become a member of the House of Representatives [1]. They must also be a citizen of Nepal [1]. The age requirement is for the House of Representatives, not the National Assembly [1]. The term of the House of Representatives is five years [3]. A person who has been elected twice as President shall not be eligible to be a candidate [4].",
+  "cited": [
+   "a87.1",
+   "a84.5",
+   "a85",
+   "a64"
+  ],
+  "removed": [
+   {
+    "sentence": "They must also be a citizen of Nepal.",
+    "reason": "not supported by any supplied passage"
+   },
+   {
+    "sentence": "The age requirement is for the House of Representatives, not the National Assembly.",
+    "reason": "contradicts the cited passage"
+   },
+   {
+    "sentence": "A person must be twenty-five years old to become a member of the House of Representatives. [1]",
+    "reason": "the draft contradicted the evidence elsewhere"
+   },
+   {
+    "sentence": "The term of the House of Representatives is five years. [3]",
+    "reason": "the draft contradicted the evidence elsewhere"
+   },
+   {
+    "sentence": "A person who has been elected twice as President shall not be eligible to be a candidate. [4]",
+    "reason": "the draft contradicted the evidence elsewhere"
+   }
+  ],
+  "metrics": {
+   "answered": 0.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.25,
+   "context_recall": 1.0,
+   "draft_faithfulness": 0.6,
+   "draft_citation_accuracy": 0.6,
+   "draft_contradiction": 1.0
+  }
+ },
+ {
+  "id": "q016",
+  "query": "राष्ट्रिय सभाको सदस्य हुन कति वर्ष उमेर पुगेको हुनु पर्छ?",
+  "expected": [
+   "a87.1.b"
+  ],
+  "confidence": "supported",
+  "answer": "प्रतिनिधि सभाका लागि पच्चीस वर्ष र  राष्ट्रिय सभाका लागि पैंतीस वर्ष उमेर पुग्न आवश्यक छ. [1]",
+  "draft": "[1] प्रतिनिधि सभाका लागि पच्चीस वर्ष र [2] राष्ट्रिय सभाका लागि पैंतीस वर्ष उमेर पुग्न आवश्यक छ [2].",
+  "cited": [
+   "a87.1"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.2,
+   "context_recall": 1.0,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 1.0,
+   "draft_contradiction": 0.0,
+   "citation_precision": 1.0,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.9968641641227171,
+   "point_coverage": 0.0
+  }
+ },
+ {
+  "id": "q017",
+  "query": "How long is the term of office of the Chief Justice?",
+  "expected": [
+   "a129.4"
+  ],
+  "confidence": "supported",
+  "answer": "The term of office of the Chief Justice shall be six years. [1]\nA Justice of the Supreme Court who has served for at least five years is entitled to a pension. [2]\nThe Chief Justice or a Justice of the Supreme Court who has been removed from office by way of impeachment shall not be entitled to gratuity or pension. [2]\nThe remuneration and other conditions of service of the Chief Justice or a Justice of the Supreme Court shall not be altered to his or her disadvantage. [2]\nAny person who has served as a Justice of the Supreme Court for at least three years shall be eligible for appointment as the Chief Justice. [5]",
+  "draft": "The term of office of the Chief Justice shall be six years [1].\nA Justice of the Supreme Court who has served for at least five years is entitled to a pension [2].\nThe Chief Justice or a Justice of the Supreme Court who has been removed from office by way of impeachment shall not be entitled to gratuity or pension [3].\nThe remuneration and other conditions of service of the Chief Justice or a Justice of the Supreme Court shall not be altered to his or her disadvantage [4].\nAny person who has served as a Justice of the Supreme Court for at least three years shall be eligible for appointment as the Chief Justice [3].",
+  "cited": [
+   "a129.4",
+   "a130",
+   "a129.3"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.25,
+   "context_recall": 1.0,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 0.4,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.5,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.9984692548988241,
+   "point_coverage": 1.0
+  }
+ },
+ {
+  "id": "q018",
+  "query": "राष्ट्रपतिको पदावधि कति वर्षको हुन्छ?",
+  "expected": [
+   "a63.1"
+  ],
+  "confidence": "partially_supported",
+  "answer": "निर्वाचित भएको मितिले पाँच वर्षको हुनेछ। [1]\nउपधारा (१) बमोजिमको पदावधि समाप्त भएको राष्ट्रपतिले अर्को निर्वाचित राष्ट्रपतिले पदभार नसम्हालेसम्म यस संविधान बमोजिमको कार्य सम्पादन गर्नेछ। [1]\nराष्ट्रिय सभाका सदस्यहरूको पदावधि छ वर्षको हुन्छ। [4]\nराष्ट्रपति कम्तीमा पैंतालिस वर्ष उमेर पूरा भएको व्यक्ति हुनेछ। [5]",
+  "draft": "निर्वाचित भएको मितिले पाँच वर्षको हुनेछ [1]।\nउपधारा (१) बमोजिमको पदावधि समाप्त भएको राष्ट्रपतिले अर्को निर्वाचित राष्ट्रपतिले पदभार नसम्हालेसम्म यस संविधान बमोजिमको कार्य सम्पादन गर्नेछ [1]।\nएक पटक निर्वाचित भएपछि राष्ट्रपति उम्मेदवार हुन सक्ने छैन [5]।\nराष्ट्रिय सभाका सदस्यहरूको पदावधि छ वर्षको हुन्छ [4]।\nराष्ट्रपति कम्तीमा पैंतालिस वर्ष उमेर पूरा भएको व्यक्ति हुनेछ [5]।",
+  "cited": [
+   "a63",
+   "a86.3",
+   "a64"
+  ],
+  "removed": [
+   {
+    "sentence": "एक पटक निर्वाचित भएपछि राष्ट्रपति उम्मेदवार हुन सक्ने छैन।",
+    "reason": "quantity not found in the cited passage: [(1, 'time')]"
+   }
+  ],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.2,
+   "context_recall": 1.0,
+   "draft_faithfulness": 0.8,
+   "draft_citation_accuracy": 0.8,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.3333333333333333,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.9971439874741471,
+   "point_coverage": 0.0
+  }
+ },
+ {
+  "id": "q019",
+  "query": "How many members are in the House of Representatives?",
+  "expected": [
+   "a84.1"
+  ],
+  "confidence": "supported",
+  "answer": "The House of Representatives has two hundred and seventy five members. [1]\nOne hundred and sixty-five members are elected using a system where one is elected from each of one hundred and sixty-five constituencies. [1]\nOne hundred and ten members are elected through a proportional electoral system. [1]\nThe House of Representatives has a five year term. [5]\nIts term may be extended if a state of emergency is in effect. [5]",
+  "draft": "The House of Representatives has two hundred and seventy five members [1]. One hundred and sixty-five members are elected using a system where one is elected from each of one hundred and sixty-five constituencies [1]. One hundred and ten members are elected through a proportional electoral system [1]. The House of Representatives has a five year term [5]. Its term may be extended if a state of emergency is in effect [5].",
+  "cited": [
+   "a84.1",
+   "a85"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.2,
+   "context_recall": 1.0,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 1.0,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.5,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.9996273623123381,
+   "point_coverage": 0.6666666666666666
+  }
+ },
+ {
+  "id": "q020",
+  "query": "प्रतिनिधि सभामा कति जना सदस्य रहन्छन्?",
+  "expected": [
+   "a84.1"
+  ],
+  "confidence": "supported",
+  "answer": "प्रतिनिधि सभामा दुई सय पचहत्तर सदस्य रहनेछन्। [1]\nयी सदस्यहरू पहिलो हुने निर्वाचित हुने प्रणालीबाट एक सय पैंसठ्ठी र समानुपातिक प्रणालीबाट एक सय दश जना हुनेछन्। [1]\nप्रतिनिधिसभामा दुबै सदनका सदस्यहरू पाँच जना र राष्ट्रिय सभाका सदस्यहरू बढीमा पच्चीस जनासम्म हुनेछन्। [2]\nप्रदेश सभामा सदस्य संख्या प्रतिनिधि सभाको दोब्बर हुनेछ। [4]\nमहाभियोगको प्रस्ताव पेश गर्न कम्तीमा दुई तिहाइ बहुमतबाट पारित भएको खण्डमा सदस्यहरू पदबाट मुक्त हुनेछन्। [5]",
+  "draft": "प्रतिनिधि सभामा दुई सय पचहत्तर सदस्य रहनेछन् [1]।\nयी सदस्यहरू पहिलो हुने निर्वाचित हुने प्रणालीबाट एक सय पैंसठ्ठी र समानुपातिक प्रणालीबाट एक सय दश जना हुनेछन् [1]।\nप्रतिनिधिसभामा दुबै सदनका सदस्यहरू पाँच जना र राष्ट्रिय सभाका सदस्यहरू बढीमा पच्चीस जनासम्म हुनेछन् [2]।\nप्रदेश सभामा सदस्य संख्या प्रतिनिधि सभाको दोब्बर हुनेछ [4]।\nमहाभियोगको प्रस्ताव पेश गर्न कम्तीमा दुई तिहाइ बहुमतबाट पारित भएको खण्डमा सदस्यहरू पदबाट मुक्त हुनेछन् [5]।",
+  "cited": [
+   "a84.1",
+   "a97",
+   "a176.1",
+   "a101.2"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.25,
+   "context_recall": 1.0,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 1.0,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.25,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.999694651067888,
+   "point_coverage": 0.3333333333333333
+  }
+ },
+ {
+  "id": "q021",
+  "query": "How many members does the National Assembly have?",
+  "expected": [
+   "a86.2"
+  ],
+  "confidence": "supported",
+  "answer": "The National Assembly has fifty-nine members. [1]\nFifty-six of these are elected from each Province. [1]\nThree members are nominated by the President. [1]\nThe term of office for these members is six years. [2]\nA joint committee can be formed with a maximum of twenty-five members. [3]",
+  "draft": "The National Assembly has fifty-nine members [2]. Fifty-six of these are elected from each Province [2]. Three members are nominated by the President [2]. The term of office for these members is six years [3]. A joint committee can be formed with a maximum of twenty-five members [3].",
+  "cited": [
+   "a86.2",
+   "a86.3",
+   "a97"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.3333333333333333,
+   "context_recall": 1.0,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 0.2,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.5,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.9996724157021403,
+   "point_coverage": 1.0
+  }
+ },
+ {
+  "id": "q022",
+  "query": "सर्वोच्च अदालतमा बढीमा कति जना न्यायाधीश रहन्छन्?",
+  "expected": [
+   "a129.1"
+  ],
+  "confidence": "supported",
+  "answer": "सर्वोच्च अदालतमा बढीमा बीस जना न्यायाधीश रहनेछन्। [1]\nत्यसैमा प्रधान न्यायाधीश पनि समावेश छन्। [1]\nन्याय परिषद यसको सिफारिस गर्छ। [2]\nसंक्रमणकालीन व्यवस्था अन्तर्गत बहालवाला न्यायाधीशहरू पनि नियुक्त हुनसक्छन्। [4]\nयो व्यवस्था सर्वोच्च अदालतको गठनबारे हो। [2]",
+  "draft": "सर्वोच्च अदालतमा बढीमा बीस जना न्यायाधीश रहनेछन् [1]।\nत्यसैमा प्रधान न्यायाधीश पनि समावेश छन् [1]।\nन्याय परिषद यसको सिफारिस गर्छ [3]।\nसंक्रमणकालीन व्यवस्था अन्तर्गत बहालवाला न्यायाधीशहरू पनि नियुक्त हुनसक्छन् [4]।\nयो व्यवस्था सर्वोच्च अदालतको गठनबारे हो [2]।",
+  "cited": [
+   "a129.1",
+   "a137.1",
+   "a300.2"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.25,
+   "context_recall": 1.0,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 0.8,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.3333333333333333,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.9996033387792852,
+   "point_coverage": 1.0
+  }
+ },
+ {
+  "id": "q023",
+  "query": "When does an ordinance stop being effective?",
+  "expected": [
+   "a114.2"
+  ],
+  "confidence": "partially_supported",
+  "answer": "An ordinance stops being effective if it is not adopted by both Houses of the Federal Parliament. [1]\nIt also stops if the Provincial Assembly does not adopt it. [2]\nThe President may repeal it at any time. [1]\nIt ceases to be effective after sixty days of a meeting of the Provincial Assembly. [2]",
+  "draft": "An ordinance stops being effective if it is not adopted by both Houses of the Federal Parliament [1]. It also stops if the Provincial Assembly does not adopt it [2]. The President may repeal it at any time [2]. If it is not approved by a two-thirds majority, it becomes inoperative [3]. It ceases to be effective after sixty days of a meeting of the Provincial Assembly [2].",
+  "cited": [
+   "a114.2",
+   "a202"
+  ],
+  "removed": [
+   {
+    "sentence": "If it is not approved by a two-thirds majority, it becomes inoperative.",
+    "reason": "quantity not found in the cited passage: [(2, 'third')]"
+   }
+  ],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.3333333333333333,
+   "context_recall": 1.0,
+   "draft_faithfulness": 0.8,
+   "draft_citation_accuracy": 0.6,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.5,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.998654139598703,
+   "point_coverage": 0.6666666666666666
+  }
+ },
+ {
+  "id": "q024",
+  "query": "प्रदेश प्रमुखको नियुक्ति कसले गर्छ?",
+  "expected": [
+   "a163.2"
+  ],
+  "confidence": "partially_supported",
+  "answer": "राष्ट्रपति प्रत्येक प्रदेशका लागि एक प्रदेश प्रमुख नियुक्त गर्नेछ। [1]\nराष्ट्रपतिले पदावधि समाप्त हुनुभन्दा अगावै निजलाई पदमुक्त गरेमा बाहेक प्रदेश प्रमुखको पदावधि पाँच वर्षको हुनेछ। [1]\nयदि प्रदेश प्रमुखको पद रिक्त भएमा, राष्ट्रपति अर्को प्रदेशको प्रदेश प्रमुखलाई कामकाज गर्ने गरी तोक्न सक्नेछ। [2]\nप्रदेश सभामा सबैभन्दा बढी सदस्यहरू भएको संसदीय दलको नेतालाई मुख्यमन्त्री नियुक्त गर्नेछ प्रदेश प्रमुख। [3][4]",
+  "draft": "राष्ट्रपति प्रत्येक प्रदेशका लागि एक प्रदेश प्रमुख नियुक्त गर्नेछ [1]।\nराष्ट्रपतिले पदावधि समाप्त हुनुभन्दा अगावै निजलाई पदमुक्त गरेमा बाहेक प्रदेश प्रमुखको पदावधि पाँच वर्षको हुनेछ [3]।\nयदि प्रदेश प्रमुखको पद रिक्त भएमा, राष्ट्रपति अर्को प्रदेशको प्रदेश प्रमुखलाई कामकाज गर्ने गरी तोक्न सक्नेछ [2]।\nप्रदेश सभामा सबैभन्दा बढी सदस्यहरू भएको संसदीय दलको नेतालाई मुख्यमन्त्री नियुक्त गर्नेछ प्रदेश प्रमुख [3, 4]।\nप्रदेश प्रमुखले यो संविधान वा कानून बमोजिम निजलाई प्राप्त अधिकारको प्रयोग र कर्तव्यको पालन गर्नेछ [5]।",
+  "cited": [
+   "a163",
+   "a165",
+   "a168.3",
+   "a168.2"
+  ],
+  "removed": [
+   {
+    "sentence": "प्रदेश प्रमुखले यो संविधान वा कानून बमोजिम निजलाई प्राप्त अधिकारको प्रयोग र कर्तव्यको पालन गर्नेछ।",
+    "reason": "not supported by any supplied passage"
+   }
+  ],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.25,
+   "context_recall": 1.0,
+   "draft_faithfulness": 0.8,
+   "draft_citation_accuracy": 0.6,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.3333333333333333,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.9990600561193372,
+   "point_coverage": 1.0
+  }
+ },
+ {
+  "id": "q025",
+  "query": "Who is the supreme commander of the Nepal Army?",
+  "expected": [
+   "a267.2"
+  ],
+  "confidence": "supported",
+  "answer": "The President shall be the Supreme Commander of the Nepal Army. [1]\nThe National Security Council consists of the Prime Minister as Chairperson. [2]\nThe Minister for Defence is a member of the National Security Council. [2]\nThe Chief of the Army Staff, Nepal Army, is also a member. [2]\nThe President declares the mobilization of the Nepal Army with Government of Nepal approval. [3]",
+  "draft": "The President shall be the Supreme Commander of the Nepal Army [1]. The National Security Council consists of the Prime Minister as Chairperson [2a]. The Minister for Defence is a member of the National Security Council [2b]. The Chief of the Army Staff, Nepal Army, is also a member [2g]. The President declares the mobilization of the Nepal Army with Government of Nepal approval [3].",
+  "cited": [
+   "a267.2",
+   "a266.1",
+   "a267.6"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.5,
+   "context_recall": 1.0,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 0.4,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.5,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.9990452682889194,
+   "point_coverage": 0.0
+  }
+ },
+ {
+  "id": "q026",
+  "query": "मृत्युदण्डको सजाय दिने कानून बनाउन पाइन्छ?",
+  "expected": [
+   "a16.2"
+  ],
+  "confidence": "provisions_only",
+  "answer": "",
+  "draft": "निश्चित रूपमा मृत्युदण्डको सजाय दिने कानून बनाउन पाइँदैन [2]। कसैलाई पनि मृत्युदण्डको सजाय दिने गरी कानून बनाइने छैन [1]। प्रत्येक व्यक्तिलाई सम्मानपूर्वक बाँच्न पाउने हक हुनेछ [1]। धारा 16 मा मृत्युदण्डको सजाय दिने उल्लेख छ [1]। यो सम्मानपूर्वक बाँच्नको हकको विरोधमा छ [1].",
+  "cited": [
+   "a16"
+  ],
+  "removed": [
+   {
+    "sentence": "धारा 16 मा मृत्युदण्डको सजाय दिने उल्लेख छ।",
+    "reason": "contradicts the cited passage"
+   },
+   {
+    "sentence": "यो सम्मानपूर्वक बाँच्नको हकको विरोधमा छ.",
+    "reason": "contradicts the cited passage"
+   },
+   {
+    "sentence": "निश्चित रूपमा मृत्युदण्डको सजाय दिने कानून बनाउन पाइँदैन। [1]",
+    "reason": "the draft contradicted the evidence elsewhere"
+   },
+   {
+    "sentence": "कसैलाई पनि मृत्युदण्डको सजाय दिने गरी कानून बनाइने छैन। [1]",
+    "reason": "the draft contradicted the evidence elsewhere"
+   },
+   {
+    "sentence": "प्रत्येक व्यक्तिलाई सम्मानपूर्वक बाँच्न पाउने हक हुनेछ। [1]",
+    "reason": "the draft contradicted the evidence elsewhere"
+   }
+  ],
+  "metrics": {
+   "answered": 0.0,
+   "false_refusal": 0.0,
+   "context_precision": 1.0,
+   "context_recall": 1.0,
+   "draft_faithfulness": 0.6,
+   "draft_citation_accuracy": 0.4,
+   "draft_contradiction": 1.0
+  }
+ },
+ {
+  "id": "q027",
+  "query": "What fraction of members can table a no confidence motion against the Prime Minister?",
+  "expected": [
+   "a100.4"
+  ],
+  "confidence": "supported",
+  "answer": "One-fourth of the total number of members can table a motion of no confidence. [1]\nA motion cannot be tabled until the first two years after the Prime Minister’s appointment. [1]\nA motion cannot be tabled more than once in six months. [2]\nIf adopted by a majority, the Prime Minister is relieved of his or her office. [4]\nOne-fourth of the total number of members can table a no confidence motion against the Chief Minister. [3]",
+  "draft": "One-fourth of the total number of members can table a motion of no confidence [1]. A motion cannot be tabled until the first two years after the Prime Minister’s appointment [1]. A motion cannot be tabled more than once in six months [2]. If adopted by a majority, the Prime Minister is relieved of his or her office [4]. One-fourth of the total number of members can table a no confidence motion against the Chief Minister [3].",
+  "cited": [
+   "a100.4",
+   "a298.13",
+   "a100.6",
+   "a188.4"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.3333333333333333,
+   "context_recall": 1.0,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 1.0,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.3333333333333333,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.9978760335582023,
+   "point_coverage": 0.0
+  }
+ },
+ {
+  "id": "q028",
+  "query": "संवैधानिक इजलासमा को को रहन्छन्?",
+  "expected": [
+   "a137.1"
+  ],
+  "confidence": "partially_supported",
+  "answer": "सर्वोच्च अदालतमा एक संवैधानिक इजलास रहनेछ। [1]\nत्यस्तो इजलासमा प्रधान न्यायाधीश र न्याय परिषदको सिफारिसमा प्रधान न्यायाधीशले तोकेका अन्य चार जना न्यायाधीश रहने छन्। [1]\nसंयुक्त समितिमा रहने सदस्यले सर्वोच्च अदालतमा उपस्थित भई बहस पैरबी गर्न पाउने छैन। [4]\nयसको सिफारिस गर्न प्रधानमन्त्री अध्यक्ष, प्रधान न्यायाधीश सदस्य, सभामुख सदस्य, राष्ट्रिय सभाको अध्यक्ष सदस्य, विपक्षी दलको नेता सदस्य, उपसभामुख सदस्य रहन्छन्। [3]",
+  "draft": "सर्वोच्च अदालतमा एक संवैधानिक इजलास रहनेछ [1]। त्यस्तो इजलासमा प्रधान न्यायाधीश र न्याय परिषदको सिफारिसमा प्रधान न्यायाधीशले तोकेका अन्य चार जना न्यायाधीश रहने छन् [1]। संवैधानिक परिषदको सिफारिसमा नियुक्त हुने प्रधान न्यायाधीश, सर्वोच्च अदालतका न्यायाधीश, न्याय परिषदका सदस्य, संवैधानिक निकायको प्रमुख वा पदाधिकारी र राजदूतको पदमा नियुक्ति हुनु अघि संसदीय सुनुवाई हुनेछ [4]। संयुक्त समितिमा रहने सदस्यले सर्वोच्च अदालतमा उपस्थित भई बहस पैरबी गर्न पाउने छैन [4]। यसको सिफारिस गर्न प्रधानमन्त्री अध्यक्ष, प्रधान न्यायाधीश सदस्य, सभामुख सदस्य, राष्ट्रिय सभाको अध्यक्ष सदस्य, विपक्षी दलको नेता सदस्य, उपसभामुख सदस्य रहन्छन् [3]।",
+  "cited": [
+   "a137.1",
+   "a292",
+   "a284.1"
+  ],
+  "removed": [
+   {
+    "sentence": "संवैधानिक परिषदको सिफारिसमा नियुक्त हुने प्रधान न्यायाधीश, सर्वोच्च अदालतका न्यायाधीश, न्याय परिषदका सदस्य, संवैधानिक निकायको प्रमुख वा पदाधिकारी र राजदूतको पदमा नियुक्ति हुनु अघि संसदीय सुनुवाई हुनेछ।",
+    "reason": "not supported by any supplied passage"
+   }
+  ],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.3333333333333333,
+   "context_recall": 1.0,
+   "draft_faithfulness": 0.8,
+   "draft_citation_accuracy": 0.8,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.3333333333333333,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.9948001198233035,
+   "point_coverage": 1.0
+  }
+ },
+ {
+  "id": "q029",
+  "query": "preventive detention",
+  "expected": [
+   "a23"
+  ],
+  "confidence": "supported",
+  "answer": "A person can be held under preventive detention. [1]\nThis happens if there is a threat to Nepal. [1]\nInformation must be given to family. [1]\nThe authority must follow the law. [1]\nThis does not apply to citizens of enemy states. [1]",
+  "draft": "A person can be held under preventive detention [1]. This happens if there is a threat to Nepal [1]. Information must be given to family [1]. The authority must follow the law [1]. This does not apply to citizens of enemy states [1].",
+  "cited": [
+   "a23"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.3333333333333333,
+   "context_recall": 1.0,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 1.0,
+   "draft_contradiction": 0.0,
+   "citation_precision": 1.0,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.9142907207192192,
+   "point_coverage": 0.3333333333333333
+  }
+ },
+ {
+  "id": "q030",
+  "query": "बन्दी प्रत्यक्षीकरण",
+  "expected": [
+   "a133",
+   "a144",
+   "a151",
+   "a273"
+  ],
+  "confidence": "supported",
+  "answer": "सर्वोच्च अदालत बन्दी प्रत्यक्षीकरण आदेश जारी गर्न सक्छ। [1]\nउच्च अदालत पनि बन्दी प्रत्यक्षीकरण आदेश जारी गर्न सक्छ। [2]\nजिल्ला अदालत बन्दी प्रत्यक्षीकरण निवेदन हेर्न सक्छ। [3]\nसङ्कटकालीन अवस्थामा मौलिक हक निलम्बन हुन सक्छ। [4]\nअधिकार क्षेत्रको अभावमा हस्तक्षेप नगर्नेछ। [1][2]",
+  "draft": "सर्वोच्च अदालत बन्दी प्रत्यक्षीकरण आदेश जारी गर्न सक्छ [1]।\nउच्च अदालत पनि बन्दी प्रत्यक्षीकरण आदेश जारी गर्न सक्छ [2]।\nजिल्ला अदालत बन्दी प्रत्यक्षीकरण निवेदन हेर्न सक्छ [3]।\nसङ्कटकालीन अवस्थामा मौलिक हक निलम्बन हुन सक्छ [4]।\nअधिकार क्षेत्रको अभावमा हस्तक्षेप नगर्नेछ [1, 2, 3, 4]।",
+  "cited": [
+   "a133.3",
+   "a144.2",
+   "a151",
+   "a273.10"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 1.0,
+   "context_recall": 1.0,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 1.0,
+   "draft_contradiction": 0.0,
+   "citation_precision": 1.0,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.8799743722456386,
+   "point_coverage": 1.0
+  }
+ },
+ {
+  "id": "q031",
+  "query": "proportional inclusion",
+  "expected": [
+   "a42",
+   "a38",
+   "a40",
+   "a50",
+   "a283"
+  ],
+  "confidence": "supported",
+  "answer": "Proportional inclusion means certain groups have a right to be represented in government. [1]\nThe Dalit, indigenous nationalities, Madhesis, and other marginalized groups are included. [1]\nThe State has a directive principle to establish a just system through proportional inclusion. [3]\nThe Constitution aims to build an egalitarian society based on proportional inclusion. [4]\nThis includes ensuring economic equality and social justice for all groups. [4]",
+  "draft": "Proportional inclusion means certain groups have a right to be represented in government [1]. The Dalit, indigenous nationalities, Madhesis, and other marginalized groups are included [2]. The State has a directive principle to establish a just system through proportional inclusion [3]. The Constitution aims to build an egalitarian society based on proportional inclusion [4]. This includes ensuring economic equality and social justice for all groups [4].",
+  "cited": [
+   "a42.1",
+   "a50.1",
+   "preamble"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.75,
+   "context_recall": 0.6,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 0.8,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.6666666666666666,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.9913558220632764,
+   "point_coverage": 1.0
+  }
+ },
+ {
+  "id": "q032",
+  "query": "महाअभियोग",
+  "expected": [
+   "a101"
+  ],
+  "confidence": "partially_supported",
+  "answer": "प्रतिनिधि सभाका एक चौथाइ सदस्यले महाभियोगको प्रस्ताव पेश गर्न सक्छन्। [1]\nत्यस प्रस्ताव दुई तिहाइ बहुमतले पारित भएपछि व्यक्ति पदबाट मुक्त हुन्छ। [1]\nमहाभियोगको प्रस्ताव दुई तिहाइ बहुमतले पारित भएपछि उनी पदबाट मुक्त हुन्छन्। [2]\nन्यायसत्त्वका न्यायाधीशको विरुद्ध महाभियोगको प्रस्ताव पारित भएमा उनी पदबाट मुक्त हुन्छन्। [1]",
+  "draft": "प्रतिनिधि सभाका एक चौथाइ सदस्यले महाभियोगको प्रस्ताव पेश गर्न सक्छन् [1]।\nत्यस प्रस्ताव दुई तिहाइ बहुमतले पारित भएपछि व्यक्ति पदबाट मुक्त हुन्छ [1]।\nराष्ट्रपति वा उपराष्ट्रपति विरुद्ध पनि महाभियोगको प्रस्ताव पेश गर्न सकिन्छ [2]।\nमहाभियोगको प्रस्ताव दुई तिहाइ बहुमतले पारित भएपछि उनी पदबाट मुक्त हुन्छन् [2]।\nन्यायसत्त्वका न्यायाधीशको विरुद्ध महाभियोगको प्रस्ताव पारित भएमा उनी पदबाट मुक्त हुन्छन् [4]।",
+  "cited": [
+   "a101.2",
+   "a101.1"
+  ],
+  "removed": [
+   {
+    "sentence": "राष्ट्रपति वा उपराष्ट्रपति विरुद्ध पनि महाभियोगको प्रस्ताव पेश गर्न सकिन्छ।",
+    "reason": "not supported by any supplied passage"
+   }
+  ],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.25,
+   "context_recall": 1.0,
+   "draft_faithfulness": 0.8,
+   "draft_citation_accuracy": 0.6,
+   "draft_contradiction": 0.0,
+   "citation_precision": 1.0,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.5840932599882388,
+   "point_coverage": 1.0
+  }
+ },
+ {
+  "id": "q033",
+  "query": "food sovereignty",
+  "expected": [
+   "a36"
+  ],
+  "confidence": "supported",
+  "answer": "Every citizen has the right to food. [1]\nThe state must pursue policies relating to basic needs. [2]\nThis includes food sovereignty in accordance with law. [1]\nThe state will focus on increasing food production. [2]\nIt will ensure planned supply systems, especially for remote regions. [2]",
+  "draft": "Every citizen has the right to food [1]. The state must pursue policies relating to basic needs [2, h]. This includes food sovereignty in accordance with law [1, 3]. The state will focus on increasing food production [2, 12]. It will ensure planned supply systems, especially for remote regions [2, 13].",
+  "cited": [
+   "a36",
+   "a51.h"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.5,
+   "context_recall": 1.0,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 0.8,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.5,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.7631308939755528,
+   "point_coverage": 1.0
+  }
+ },
+ {
+  "id": "q034",
+  "query": "अध्यादेश",
+  "expected": [
+   "a114",
+   "a202"
+  ],
+  "confidence": "supported",
+  "answer": "प्रदेश प्रमुखले अध्यादेश जारी गर्न सक्छन्। [1]\nराष्ट्रपति पनि अध्यादेश जारी गर्न सक्छन्। [3]\nअध्यादेश ऐन सरह मान्य हुन्छ। [3]\nयदि संसदले स्वीकार नगरेमा अध्यादेश निष्क्रिय हुन्छ। [3]\nराष्ट्रपतिले अध्यादेश खारेज गर्न सक्छन्। [3]",
+  "draft": "प्रदेश प्रमुखले अध्यादेश जारी गर्न सक्छन् [1]। राष्ट्रपति पनि अध्यादेश जारी गर्न सक्छन् [2]। अध्यादेश ऐन सरह मान्य हुन्छ [2]। यदि संसदले स्वीकार नगरेमा अध्यादेश निष्क्रिय हुन्छ [3]। राष्ट्रपतिले अध्यादेश खारेज गर्न सक्छन् [3]।",
+  "cited": [
+   "a202",
+   "a114.2"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 1.0,
+   "context_recall": 1.0,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 0.6,
+   "draft_contradiction": 0.0,
+   "citation_precision": 1.0,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.6613763197684221,
+   "point_coverage": 0.0
+  }
+ },
+ {
+  "id": "q035",
+  "query": "naturalized citizenship",
+  "expected": [
+   "a11",
+   "a289"
+  ],
+  "confidence": "supported",
+  "answer": "A person may get naturalized citizenship. [3]\nA foreign woman can get naturalized citizenship. [3]\nThis is if she has a relationship with a citizen of Nepal. [2]\nA person born to a Nepali citizen and a foreign citizen may also get naturalized citizenship. [2]",
+  "draft": "A person may get naturalized citizenship [3]. [3] A foreign woman can get naturalized citizenship [6]. [6] This is if she has a relationship with a citizen of Nepal [6]. [6] A person born to a Nepali citizen and a foreign citizen may also get naturalized citizenship [7]. [7]",
+  "cited": [
+   "a11.6",
+   "a11.7"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 1.0,
+   "context_recall": 1.0,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 0.5,
+   "draft_contradiction": 0.0,
+   "citation_precision": 1.0,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.8620035287315965
+  }
+ },
+ {
+  "id": "q036",
+  "query": "वंशजको आधारमा नागरिकता",
+  "expected": [
+   "a11",
+   "a12",
+   "a289"
+  ],
+  "confidence": "supported",
+  "answer": "वंशजको आधारमा नागरिकता प्राप्त गर्न पाउने व्यक्तिले आमा वा बाबुको नामबाट लैंङ्गिक पहिचान सहितको नागरिकताको प्रमाणपत्र पाउन सक्नेछ। [1]\nयो संविधान प्रारम्भ हुनुभन्दा अघि वंशजको आधारमा नागरिकता प्राप्त गरेको व्यक्ति, वंशजको आधारमा नागरिकता प्राप्त गरेको व्यक्ति। [2]\nराष्ट्रपति लगायतका पदमा निर्वाचित व्यक्ति वंशजको आधारमा नागरिकता प्राप्त गरेको हुनु पर्नेछ। [3]\nनेपालमा जन्मिएको व्यक्ति, बाबु विदेशी नागरिक भएको ठहरेमा, अंगीकृत नागरिकतामा परिणत हुन सक्छ। [4]\nगैरआवासीय नेपाली नागरिकता प्रदान गर्न सकिन्छ। [5]",
+  "draft": "वंशजको आधारमा नागरिकता प्राप्त गर्न पाउने व्यक्तिले आमा वा बाबुको नामबाट लैंङ्गिक पहिचान सहितको नागरिकताको प्रमाणपत्र पाउन सक्नेछ [1]। यो संविधान प्रारम्भ हुनुभन्दा अघि वंशजको आधारमा नागरिकता प्राप्त गरेको व्यक्ति, वंशजको आधारमा नागरिकता प्राप्त गरेको व्यक्ति [2]। राष्ट्रपति लगायतका पदमा निर्वाचित व्यक्ति वंशजको आधारमा नागरिकता प्राप्त गरेको हुनु पर्नेछ [3]। नेपालमा जन्मिएको व्यक्ति, बाबु विदेशी नागरिक भएको ठहरेमा, अंगीकृत नागरिकतामा परिणत हुन सक्छ [4]। गैरआवासीय नेपाली नागरिकता प्रदान गर्न सकिन्छ [5]।",
+  "cited": [
+   "a12",
+   "a11.2",
+   "a289",
+   "a11.5",
+   "a14"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.75,
+   "context_recall": 1.0,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 1.0,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.75,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.9894295113796924,
+   "point_coverage": 1.0
+  }
+ },
+ {
+  "id": "q037",
+  "query": "residuary powers",
+  "expected": [
+   "a58"
+  ],
+  "confidence": "supported",
+  "answer": "The Constitution states that the Federation has power on any matter not listed. [1]\nIt also includes residuary power. [1]\n“Residuary power” means power not specified in the Constitution. [1]\n“Law” includes this residuary power. [2]\nThe Constitution defines “State power” to include residuary power. [2]",
+  "draft": "The Constitution states that the Federation has power on any matter not listed [1]. It also includes residuary power [1]. “Residuary power” means power not specified in the Constitution [1]. “Law” includes this residuary power [2]. The Constitution defines “State power” to include residuary power [2].",
+  "cited": [
+   "a58",
+   "a306.1"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.5,
+   "context_recall": 1.0,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 1.0,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.5,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.9754836641728087,
+   "point_coverage": 1.0
+  }
+ },
+ {
+  "id": "q038",
+  "query": "जनमत संग्रह",
+  "expected": [
+   "a275"
+  ],
+  "confidence": "supported",
+  "answer": "संघीय संसदको दुई तिहाइ सदस्यको बहुमतले निर्णय गरेपछि जनमत संग्रहबाट निर्णय लिन सकिन्छ। [1]\nनिर्वाचन आयोगले जनमत संग्रह गराउनेछ। [2]\nजनमत सङ्ग्रह संघीय कानून बमोजिम हुनेछ। [1]\nराष्ट्रिय महत्वको विषयमा जनमत सङ्ग्रहबाट निर्णय लिन सकिन्छ। [1]\nयसको व्यवस्था संघीय कानूनले दिन्छ। [1]",
+  "draft": "संघीय संसदको दुई तिहाइ सदस्यको बहुमतले निर्णय गरेपछि जनमत संग्रहबाट निर्णय लिन सकिन्छ [1]। निर्वाचन आयोगले जनमत संग्रह गराउनेछ [2]। जनमत सङ्ग्रह संघीय कानून बमोजिम हुनेछ [1]। राष्ट्रिय महत्वको विषयमा जनमत सङ्ग्रहबाट निर्णय लिन सकिन्छ [1]। यसको व्यवस्था संघीय कानूनले दिन्छ [1]।",
+  "cited": [
+   "a275",
+   "a246.2"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.5,
+   "context_recall": 1.0,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 1.0,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.5,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.9337939759583312,
+   "point_coverage": 1.0
+  }
+ },
+ {
+  "id": "q039",
+  "query": "judicial committee at the local level",
+  "expected": [
+   "a217"
+  ],
+  "confidence": "partially_supported",
+  "answer": "A judicial committee has three members. [1]\nTwo members are elected by the Rural Municipal Assembly or Municipal Assembly. [1]\nLocal Level judicial institutions are subordinate to the District Court. [2]\nThe District Court may inspect and give direction to these institutions. [2]",
+  "draft": "A judicial committee has three members [1]. It is coordinated by the Vice-Chairperson or Deputy Mayor [1]. Two members are elected by the Rural Municipal Assembly or Municipal Assembly [2]. Local Level judicial institutions are subordinate to the District Court [2]. The District Court may inspect and give direction to these institutions [2].",
+  "cited": [
+   "a217",
+   "a148"
+  ],
+  "removed": [
+   {
+    "sentence": "It is coordinated by the Vice-Chairperson or Deputy Mayor.",
+    "reason": "not supported by any supplied passage"
+   }
+  ],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.2,
+   "context_recall": 1.0,
+   "draft_faithfulness": 0.8,
+   "draft_citation_accuracy": 0.6,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.5,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.9856629695759892,
+   "point_coverage": 0.5
+  }
+ },
+ {
+  "id": "q040",
+  "query": "संघीय सञ्चित कोष",
+  "expected": [
+   "a116",
+   "a117",
+   "a118"
+  ],
+  "confidence": "supported",
+  "answer": "संघीय सञ्चित कोष संघीय राजस्वबाट बनेको छ। [1]\nयसबाट रकम निकाल्न कतिपय नियम छन्। [2]\nसंघीय सञ्चित कोषमाथि व्ययभार गर्न पाइन्छ। [3]\nप्रतिनिधि सभाका सभामुख लगायतकालाई पारिश्रमिक दिइन्छ। [3][4]\nसशर्त अनुदान दिने व्यवस्था कानूनले तय हुन्छ। [5]",
+  "draft": "संघीय सञ्चित कोष संघीय राजस्वबाट बनेको छ [1]। यसबाट रकम निकाल्न कतिपय नियम छन् [2]। संघीय सञ्चित कोषमाथि व्ययभार गर्न पाइन्छ [3]। प्रतिनिधि सभाका सभामुख लगायतकालाई पारिश्रमिक दिइन्छ [3, 4]। सशर्त अनुदान दिने व्यवस्था कानूनले तय हुन्छ [5]।",
+  "cited": [
+   "a116",
+   "a117",
+   "a118.c",
+   "a118.d",
+   "a60.6"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.75,
+   "context_recall": 1.0,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 1.0,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.75,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.9964481154509656,
+   "point_coverage": 0.0
+  }
+ },
+ {
+  "id": "q041",
+  "query": "Can police torture someone who has been arrested?",
+  "expected": [
+   "a22"
+  ],
+  "confidence": "partially_supported",
+  "answer": "No person who is arrested or detained shall be subjected to physical or mental torture. [1]\nAny act of torture is punishable by law. [1]\nA victim of torture has the right to obtain compensation. [1]\nThis right is determined according to law. [1]",
+  "draft": "No person who is arrested or detained shall be subjected to physical or mental torture [1]. Any act of torture is punishable by law [1]. A victim of torture has the right to obtain compensation [1]. This right is determined according to law [1]. The Constitution does not allow for cruel, inhuman, or degrading treatment [1].",
+  "cited": [
+   "a22"
+  ],
+  "removed": [
+   {
+    "sentence": "The Constitution does not allow for cruel, inhuman, or degrading treatment.",
+    "reason": "not supported by any supplied passage"
+   }
+  ],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 1.0,
+   "context_recall": 1.0,
+   "draft_faithfulness": 0.8,
+   "draft_citation_accuracy": 0.8,
+   "draft_contradiction": 0.0,
+   "citation_precision": 1.0,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.9700702529745587,
+   "point_coverage": 0.6666666666666666
+  }
+ },
+ {
+  "id": "q042",
+  "query": "My neighbour refuses to let me use the public tap because of my caste. What does the Constitution say?",
+  "expected": [
+   "a24"
+  ],
+  "confidence": "supported",
+  "answer": "No person shall be subjected to any form of untouchability or discrimination on grounds of origin, caste, or physical condition. [1]\nNothing shall be allowed to justify social discrimination on grounds of caste, tribe or untouchability. [3]\nNothing shall be allowed to incite caste-based hatred or undermine harmonious relations between various castes, tribes, religions and communities. [5]\nThe Constitution is committed to eliminating discrimination based on class, caste, region, language, religion and gender. [4]\nNo act purporting to demonstrate any person or community as superior or inferior on grounds of origin, caste, tribe or physical condition shall be allowed. [2]",
+  "draft": "[1] No person shall be subjected to any form of untouchability or discrimination on grounds of origin, caste, or physical condition [1].\n[3] Nothing shall be allowed to justify social discrimination on grounds of caste, tribe or untouchability [3].\n[5] Nothing shall be allowed to incite caste-based hatred or undermine harmonious relations between various castes, tribes, religions and communities [5].\n[4] The Constitution is committed to eliminating discrimination based on class, caste, region, language, religion and gender [4].\n[2] No act purporting to demonstrate any person or community as superior or inferior on grounds of origin, caste, tribe or physical condition shall be allowed [2].",
+  "cited": [
+   "a24.1",
+   "a17.2.pv1",
+   "a17.2.pv1.3",
+   "preamble",
+   "a24.3"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.3333333333333333,
+   "context_recall": 1.0,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 1.0,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.3333333333333333,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.36727028024874686,
+   "point_coverage": 0.3333333333333333
+  }
+ },
+ {
+  "id": "q043",
+  "query": "सरकारले मेरो जग्गा लिन सक्छ?",
+  "expected": [
+   "a25"
+  ],
+  "confidence": "partially_supported",
+  "answer": "राज्यले भूमिहीन दलितलाई कानून बमोजिम एक पटक जमीन उपलब्ध गराउन सक्छ। [1]\nतर कुनै पनि व्यक्तिले गैरकानूनी रूपले आर्जन गरेको सम्पत्तिको हकमा यो लागू हुँदैन। [3]\nसरकारले कर लगाउन वा ऋण लिन नपाइने। [5]\nप्रदेशको अधिकारको सूचीमा भूमि व्यवस्थापन, जग्गाको अभिलेख छ। [4]",
+  "draft": "राज्यले भूमिहीन दलितलाई कानून बमोजिम एक पटक जमीन उपलब्ध गराउन सक्छ [1]।\nराज्यले कुनै व्यक्तिको सम्पत्ति अधिग्रहण गर्न सक्छ [3]।\nतर कुनै पनि व्यक्तिले गैरकानूनी रूपले आर्जन गरेको सम्पत्तिको हकमा यो लागू हुँदैन [3]।\nसरकारले कर लगाउन वा ऋण लिन नपाइने [5]।\nप्रदेशको अधिकारको सूचीमा भूमि व्यवस्थापन, जग्गाको अभिलेख छ [17]।",
+  "cited": [
+   "a40.5",
+   "a25.2",
+   "a115",
+   "s6"
+  ],
+  "removed": [
+   {
+    "sentence": "राज्यले कुनै व्यक्तिको सम्पत्ति अधिग्रहण गर्न सक्छ।",
+    "reason": "not supported by any supplied passage"
+   }
+  ],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.25,
+   "context_recall": 1.0,
+   "draft_faithfulness": 0.8,
+   "draft_citation_accuracy": 0.6,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.25,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.9740426428022031,
+   "point_coverage": 0.5
+  }
+ },
+ {
+  "id": "q044",
+  "query": "मेरो छिमेकीले छोरीको सानै उमेरमा बिहे गर्न लाग्यो, संविधानले के भन्छ?",
+  "expected": [
+   "a39"
+  ],
+  "confidence": "supported",
+  "answer": "बाल विवाह निषिद्ध छ। [1]\nसानै उमेरमा बिहे गर्न पाइँदैन। [1]\nयो संविधान मूल कानून हो। [2]\nसंविधानको पालना गर्नु प्रत्येकको कर्तव्य हो। [2]\nयसले गैरकानूनी ओसारपसार र अपहरणलाई अनुमति दिँदैन। [1]",
+  "draft": "बाल विवाह निषिद्ध छ [5]।\nसानै उमेरमा बिहे गर्न पाइँदैन [5]।\nयो संविधान मूल कानून हो [1]।\nसंविधानको पालना गर्नु प्रत्येकको कर्तव्य हो [2]।\nयसले गैरकानूनी ओसारपसार र अपहरणलाई अनुमति दिँदैन [5]।",
+  "cited": [
+   "a39.5",
+   "a1"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.5,
+   "context_recall": 1.0,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 0.2,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.5,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.8787311222597683,
+   "point_coverage": 0.5
+  }
+ },
+ {
+  "id": "q045",
+  "query": "Do I have to pay for my child's schooling?",
+  "expected": [
+   "a31.2"
+  ],
+  "confidence": "supported",
+  "answer": "Every citizen has the right to get compulsory and free education up to the basic level from the State. [2]\nThe State also provides free education up to the secondary level. [2]\nVisually impaired citizens have the right to free education through braille. [2]\nThe State provides education in a Nepali community’s mother tongue. [2]",
+  "draft": "Every citizen has the right to get compulsory and free education up to the basic level from the State [2(2)]. The State also provides free education up to the secondary level [2(2)]. Visually impaired citizens have the right to free education through braille [4]. The State provides education in a Nepali community’s mother tongue [5(5)]. INSUFFICIENT",
+  "cited": [
+   "a31"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.5,
+   "context_recall": 1.0,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 0.0,
+   "draft_contradiction": 0.0,
+   "citation_precision": 1.0,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.008187909901696233,
+   "point_coverage": 1.0
+  }
+ },
+ {
+  "id": "q046",
+  "query": "अस्पतालमा आकस्मिक उपचार नदिए के हुन्छ?",
+  "expected": [
+   "a35.1"
+  ],
+  "confidence": "partially_supported",
+  "answer": "कसैलाई पनि आकस्मिक स्वास्थ्य सेवाबाट वञ्चित गरिने छैन। [1]\nप्रत्येक नागरिकलाई आधारभूत स्वास्थ्य सेवा निःशुल्क प्राप्त गर्ने हक हुनेछ। [1]\nप्रत्येक व्यक्तिलाई आफ्नो स्वास्थ्य उपचारको सम्बन्धमा जानकारी पाउने हक हुनेछ। [1]\nस्वच्छ खानेपानी तथा सरसफाइमा पहुँचको हक प्रत्येक नागरिकलाई छ। [1]",
+  "draft": "कसैलाई पनि आकस्मिक स्वास्थ्य सेवाबाट वञ्चित गरिने छैन [1]। प्रत्येक नागरिकलाई आधारभूत स्वास्थ्य सेवा निःशुल्क प्राप्त गर्ने हक हुनेछ [1]। प्रत्येक व्यक्तिलाई आफ्नो स्वास्थ्य उपचारको सम्बन्धमा जानकारी पाउने हक हुनेछ [2]। स्वच्छ खानेपानी तथा सरसफाइमा पहुँचको हक प्रत्येक नागरिकलाई छ [4]। यो अस्पतालमा आकस्मिक उपचार नदिँदा पनि लागू हुन्छ [1]।",
+  "cited": [
+   "a35"
+  ],
+  "removed": [
+   {
+    "sentence": "यो अस्पतालमा आकस्मिक उपचार नदिँदा पनि लागू हुन्छ।",
+    "reason": "not supported by any supplied passage"
+   }
+  ],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 1.0,
+   "context_recall": 1.0,
+   "draft_faithfulness": 0.8,
+   "draft_citation_accuracy": 0.4,
+   "draft_contradiction": 0.0,
+   "citation_precision": 1.0,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.02811405712611284,
+   "point_coverage": 1.0
+  }
+ },
+ {
+  "id": "q047",
+  "query": "Is a factory allowed to pollute the river near my home?",
+  "expected": [
+   "a30"
+  ],
+  "confidence": "supported",
+  "answer": "The Constitution states that the State shall make use of natural resources in a sustainable way. [1]\nIt directs the State to control water-induced disasters and river management. [1]\nThe Constitution lists powers relating to customs and taxes, including fees and penalties. [2]\nThe State has policies to conserve forests, wildlife, and bio-diversity. [1]\nThe Constitution does not state whether a factory is allowed to pollute the river. [1]",
+  "draft": "The Constitution states that the State shall make use of natural resources in a sustainable way [1].\nIt directs the State to control water-induced disasters and river management [1].\nThe Constitution lists powers relating to customs and taxes, including fees and penalties [9].\nThe State has policies to conserve forests, wildlife, and bio-diversity [1].\nThe Constitution does not state whether a factory is allowed to pollute the river [1].",
+  "cited": [
+   "a51.g",
+   "s5"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.0,
+   "context_recall": 0.0,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 0.8,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.0,
+   "citation_hit": 0.0,
+   "answer_relevance": 0.8761053444594895,
+   "point_coverage": 0.5
+  }
+ },
+ {
+  "id": "q048",
+  "query": "पत्रिकाको समाचार छाप्नुअघि सरकारले रोक्न पाउँछ?",
+  "expected": [
+   "a19"
+  ],
+  "confidence": "partially_supported",
+  "answer": "रेडियो, टेलिभिजन लगायतका सञ्चार माध्यमलाई बन्द गर्न वा दर्ता खारेज गर्न पाइँदैन। [2]\nयस उपधाराले सञ्चार माध्यमको नियमन गर्न ऐन बनाउन बन्देज नलगाउँछ। [2]",
+  "draft": "[1] पत्रिकाको समाचार छाप्नुअघि सरकारले पूर्व प्रतिबन्ध लगाइने छैन। [1]\n[2] तर, नेपालको सार्वभौमसत्तामा खलल पर्ने समाचार छाप्नुमा मनासिब प्रतिबन्ध लगाउन सकिनेछ। [1]\n[2] रेडियो, टेलिभिजन लगायतका सञ्चार माध्यमलाई बन्द गर्न वा दर्ता खारेज गर्न पाइँदैन। [2]\n[2] यस उपधाराले सञ्चार माध्यमको नियमन गर्न ऐन बनाउन बन्देज नलगाउँछ। [2]\n[1]",
+  "cited": [
+   "a19.2"
+  ],
+  "removed": [
+   {
+    "sentence": "पत्रिकाको समाचार छाप्नुअघि सरकारले पूर्व प्रतिबन्ध लगाइने छैन।",
+    "reason": "not supported by any supplied passage"
+   },
+   {
+    "sentence": "तर, नेपालको सार्वभौमसत्तामा खलल पर्ने समाचार छाप्नुमा मनासिब प्रतिबन्ध लगाउन सकिनेछ।",
+    "reason": "not supported by any supplied passage"
+   }
+  ],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 1.0,
+   "context_recall": 1.0,
+   "draft_faithfulness": 0.5,
+   "draft_citation_accuracy": 0.5,
+   "draft_contradiction": 0.0,
+   "citation_precision": 1.0,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.005021149947632315,
+   "point_coverage": 0.0
+  }
+ },
+ {
+  "id": "q049",
+  "query": "Can a shop sell me defective goods without consequences?",
+  "expected": [
+   "a44"
+  ],
+  "confidence": "partially_supported",
+  "answer": "Every consumer has the right to obtain quality goods and services. [1]\nA person who has suffered damage from substandard goods has the right to compensation. [1]\nThis compensation is according to law. [1]\nThe law protects consumers from defective goods. [1]",
+  "draft": "No, a shop cannot sell you defective goods [2]. Every consumer has the right to obtain quality goods and services [1]. A person who has suffered damage from substandard goods has the right to compensation [2]. This compensation is according to law [2]. The law protects consumers from defective goods [2].",
+  "cited": [
+   "a44"
+  ],
+  "removed": [
+   {
+    "sentence": "No, a shop cannot sell you defective goods.",
+    "reason": "not supported by any supplied passage"
+   }
+  ],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 1.0,
+   "context_recall": 1.0,
+   "draft_faithfulness": 0.8,
+   "draft_citation_accuracy": 0.2,
+   "draft_contradiction": 0.0,
+   "citation_precision": 1.0,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.342351629634064,
+   "point_coverage": 1.0
+  }
+ },
+ {
+  "id": "q050",
+  "query": "श्रीमान् र श्रीमतीको सम्पत्तिमा हक बराबर हुन्छ?",
+  "expected": [
+   "a38.6"
+  ],
+  "confidence": "provisions_only",
+  "answer": "",
+  "draft": "दम्पतीको सम्पत्तिमा दम्पतीको समान हक हुनेछ [6]। पैतृक सम्पत्तिमा सन्तानको समान हक हुन्छ [2]। महिलाको सम्पत्तिमा लैंङ्गिक भेदभाव विना समान वंशीय हक हुन्छ [1]। महिला हिंसाको विरुद्धमा कुनै पनि कार्य गर्निने छैन [3]। राज्यका निकायमा महिलालाई समानुपातिक समावेशी सिद्धान्तमा सहभागी हुने हक हुन्छ [4]।",
+  "cited": [
+   "a38",
+   "a18.5"
+  ],
+  "removed": [
+   {
+    "sentence": "महिला हिंसाको विरुद्धमा कुनै पनि कार्य गर्निने छैन।",
+    "reason": "contradicts the cited passage"
+   },
+   {
+    "sentence": "दम्पतीको सम्पत्तिमा दम्पतीको समान हक हुनेछ। [1]",
+    "reason": "the draft contradicted the evidence elsewhere"
+   },
+   {
+    "sentence": "पैतृक सम्पत्तिमा सन्तानको समान हक हुन्छ। [2]",
+    "reason": "the draft contradicted the evidence elsewhere"
+   },
+   {
+    "sentence": "महिलाको सम्पत्तिमा लैंङ्गिक भेदभाव विना समान वंशीय हक हुन्छ। [2]",
+    "reason": "the draft contradicted the evidence elsewhere"
+   },
+   {
+    "sentence": "राज्यका निकायमा महिलालाई समानुपातिक समावेशी सिद्धान्तमा सहभागी हुने हक हुन्छ। [1]",
+    "reason": "the draft contradicted the evidence elsewhere"
+   }
+  ],
+  "metrics": {
+   "answered": 0.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.5,
+   "context_recall": 1.0,
+   "draft_faithfulness": 0.8,
+   "draft_citation_accuracy": 0.2,
+   "draft_contradiction": 1.0
+  }
+ },
+ {
+  "id": "q051",
+  "query": "Can the government force me out of my own house?",
+  "expected": [
+   "a37"
+  ],
+  "confidence": "partially_supported",
+  "answer": "No citizen shall be evicted from the residence owned by him or her. [2]\nHis or her residence shall not be infringed except in accordance with law. [2]\nThe State may make laws requiring citizens to perform compulsory service. [3]\nAn act contrary to certain clauses shall be punishable by law. [3]",
+  "draft": "No citizen shall be evicted from the residence owned by him or her [2].\nHis or her residence shall not be infringed except in accordance with law [2].\nThe government cannot force you out of your house [2].\nThe State may make laws requiring citizens to perform compulsory service [3].\nAn act contrary to certain clauses shall be punishable by law [3].",
+  "cited": [
+   "a37",
+   "a29"
+  ],
+  "removed": [
+   {
+    "sentence": "The government cannot force you out of your house.",
+    "reason": "not supported by any supplied passage"
+   }
+  ],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.3333333333333333,
+   "context_recall": 1.0,
+   "draft_faithfulness": 0.8,
+   "draft_citation_accuracy": 0.8,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.5,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.22354652136612801,
+   "point_coverage": 1.0
+  }
+ },
+ {
+  "id": "q052",
+  "query": "बुढाबुढीलाई राज्यले के सुविधा दिन्छ?",
+  "expected": [
+   "a41"
+  ],
+  "confidence": "supported",
+  "answer": "ज्येष्ठ नागरिकलाई राज्यबाट विशेष संरक्षण तथा सामाजिक सुरक्षाको हक हुनेछ। [1]\nराज्यले सामाजिक न्याय र समावेशीकरण सम्बन्धी नीति अवलम्बन गर्नेछ। [2]\nअसहाय अवस्थामा रहेका एकल महिलालाई प्राथमिकता दिनेछ। [2]\nबालबालिकाको सर्वोत्तम हितलाई ध्यान दिनेछ। [2]\nमुक्त कमैयाहरूलाई पुनःस्थापना गर्नेछ। [2]",
+  "draft": "ज्येष्ठ नागरिकलाई राज्यबाट विशेष संरक्षण तथा सामाजिक सुरक्षाको हक हुनेछ [1]। राज्यले सामाजिक न्याय र समावेशीकरण सम्बन्धी नीति अवलम्बन गर्नेछ [2]। असहाय अवस्थामा रहेका एकल महिलालाई प्राथमिकता दिनेछ [2]। बालबालिकाको सर्वोत्तम हितलाई ध्यान दिनेछ [2]। मुक्त कमैयाहरूलाई पुनःस्थापना गर्नेछ [2]।",
+  "cited": [
+   "a41",
+   "a51.j"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.5,
+   "context_recall": 1.0,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 1.0,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.5,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.8971559208377049,
+   "point_coverage": 1.0
+  }
+ },
+ {
+  "id": "q053",
+  "query": "Who has the final say on what the Constitution means?",
+  "expected": [
+   "a128"
+  ],
+  "confidence": "provisions_only",
+  "answer": "",
+  "draft": "The Supreme Court has the final authority to interpret this Constitution and laws [1]. It may inspect and give directives to other courts [1]. The Supreme Court can initiate proceedings of contempt and impose punishment [1]. The Attorney General represents the Government of Nepal in lawsuits [3]. Each House of the Federal Parliament has the exclusive right to decide if its proceedings are regular or irregular [4].",
+  "cited": [
+   "a128",
+   "a133.4",
+   "a158.2",
+   "a103.2",
+   "a284.1"
+  ],
+  "removed": [
+   {
+    "sentence": "Each House of the Federal Parliament has the exclusive right to decide if its proceedings are regular or irregular.",
+    "reason": "contradicts the cited passage"
+   },
+   {
+    "sentence": "The Supreme Court has the final authority to interpret this Constitution and laws. [1]",
+    "reason": "the draft contradicted the evidence elsewhere"
+   },
+   {
+    "sentence": "It may inspect and give directives to other courts. [1]",
+    "reason": "the draft contradicted the evidence elsewhere"
+   },
+   {
+    "sentence": "The Supreme Court can initiate proceedings of contempt and impose punishment. [1]",
+    "reason": "the draft contradicted the evidence elsewhere"
+   },
+   {
+    "sentence": "The Attorney General represents the Government of Nepal in lawsuits. [3]",
+    "reason": "the draft contradicted the evidence elsewhere"
+   }
+  ],
+  "metrics": {
+   "answered": 0.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.2,
+   "context_recall": 1.0,
+   "draft_faithfulness": 0.8,
+   "draft_citation_accuracy": 0.8,
+   "draft_contradiction": 1.0
+  }
+ },
+ {
+  "id": "q054",
+  "query": "एकै काम गर्ने महिला र पुरुषलाई फरक तलब दिन मिल्छ?",
+  "expected": [
+   "a18.4"
+  ],
+  "confidence": "insufficient_evidence",
+  "answer": "यसको उत्तर पुष्टि गर्न सकिएन । तलका व्यवस्था सबैभन्दा नजिकका हुन्; कृपया तिनलाई सिधै पढ्नुहोस् ।",
+  "draft": "समान कामका लागि लैंङ्गिक आधारमा पारिश्रमिक तथा सामाजिक सुरक्षामा कुनै भेदभाव गरिने छैन [1]। राज्यले नागरिकहरूका बीच उत्पत्ति, धर्म, वर्ण, जात, जाति, लिङ्ग, आर्थिक अवस्था, भाषा, क्षेत्र, वैचारिक आस्था वा यस्तै अन्य कुनै आधारमा भेदभाव गर्ने छैन [2]। सामाजिक वा सांस्कृतिक दृष्टिले पिछडिएका महिलाहरूको संरक्षणका लागि कानून बमोजिम विशेष व्यवस्था गर्न सकिनेछ [2]। एकै काम गर्ने महिला र पुरुषलाई फरक तलब दिन मिल्दैन [1]। यसमा कुनै रोक छैन [2]।",
+  "cited": [],
+  "removed": [],
+  "metrics": {
+   "answered": 0.0,
+   "false_refusal": 1.0,
+   "context_precision": 1.0,
+   "context_recall": 1.0,
+   "draft_faithfulness": 0.8,
+   "draft_citation_accuracy": 0.4,
+   "draft_contradiction": 1.0
+  }
+ },
+ {
+  "id": "q055",
+  "query": "Can workers form a union?",
+  "expected": [
+   "a34",
+   "a17"
+  ],
+  "confidence": "partially_supported",
+  "answer": "Yes, every labourer can form and join trade unions. [1]\nThese unions can engage in collective bargaining. [1]\nThis is according to law. [1]\nThe labourer also receives appropriate remuneration and social security. [1]",
+  "draft": "Yes, every labourer can form and join trade unions [3]. \nThese unions can engage in collective bargaining [3]. \nThis is according to law [3]. \nThe labourer receives fair labour practice [1]. \nThe labourer also receives appropriate remuneration and social security [2].",
+  "cited": [
+   "a34"
+  ],
+  "removed": [
+   {
+    "sentence": "The labourer receives fair labour practice.",
+    "reason": "not supported by any supplied passage"
+   }
+  ],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 1.0,
+   "context_recall": 0.5,
+   "draft_faithfulness": 0.8,
+   "draft_citation_accuracy": 0.0,
+   "draft_contradiction": 0.0,
+   "citation_precision": 1.0,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.9949592968881543,
+   "point_coverage": 1.0
+  }
+ },
+ {
+  "id": "q056",
+  "query": "कानून नै संविधानसँग बाझियो भने के हुन्छ?",
+  "expected": [
+   "a1",
+   "a133"
+  ],
+  "confidence": "supported",
+  "answer": "यदि कानून संविधानसँग बाझियो भने सर्वोच्च अदालत त्यसलाई बदर घोषित गर्न सक्छ। [1]\nकानून बाझिएको देखिएमा, त्यो स्वतः अमान्य हुनेछ, तर यो संविधान बमोजिमको संघीय संसदको पहिलो अधिवेशन बसेको मितिले एक वर्षपछि। [2]\nसंविधानको मूल कानून भएकोले, बाझिएको हदसम्म कानून अमान्य हुनेछ। [3]\nयो संविधानको पालना गर्नु प्रत्येक व्यक्तिको कर्तव्य हुनेछ। [3]",
+  "draft": "यदि कानून संविधानसँग बाझियो भने सर्वोच्च अदालत त्यसलाई बदर घोषित गर्न सक्छ [1]।\nकानून बाझिएको देखिएमा, त्यो स्वतः अमान्य हुनेछ, तर यो संविधान बमोजिमको संघीय संसदको पहिलो अधिवेशन बसेको मितिले एक वर्षपछि [2]।\nसंविधानको मूल कानून भएकोले, बाझिएको हदसम्म कानून अमान्य हुनेछ [3]।\nयो संविधानको पालना गर्नु प्रत्येक व्यक्तिको कर्तव्य हुनेछ [3]।\nINSUFFICIENT",
+  "cited": [
+   "a133.1",
+   "a304",
+   "a1"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.6666666666666666,
+   "context_recall": 1.0,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 1.0,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.6666666666666666,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.9993929244195585,
+   "point_coverage": 0.0
+  }
+ },
+ {
+  "id": "q057",
+  "query": "Who takes over when the President is absent?",
+  "expected": [
+   "a67"
+  ],
+  "confidence": "supported",
+  "answer": "The Vice-President performs the President’s functions during absence. [1]\nIf both the President and Vice-President are vacant, the Speaker of the House of Representatives takes over. [2]\nThe Deputy Speaker presides over the House of Representatives in the Speaker’s absence. [3]\nThe Vice-Chairperson of the National Assembly presides in the Chairperson’s absence. [4]\nThe President or Vice-President is elected by the Legislature-Parliament if the office falls vacant. [5]",
+  "draft": "The Vice-President performs the President’s functions during absence [1]. If both the President and Vice-President are vacant, the Speaker of the House of Representatives takes over [2]. The Deputy Speaker presides over the House of Representatives in the Speaker’s absence [3]. The Vice-Chairperson of the National Assembly presides in the Chairperson’s absence [4]. The President or Vice-President is elected by the Legislature-Parliament if the office falls vacant [5].",
+  "cited": [
+   "a67",
+   "a280",
+   "a91.4",
+   "a92.4",
+   "a297.4"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.2,
+   "context_recall": 1.0,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 1.0,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.2,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.9950177302695786,
+   "point_coverage": 0.0
+  }
+ },
+ {
+  "id": "q058",
+  "query": "मेरो फोन वा चिठीपत्र अरूले हेर्न पाउँछ?",
+  "expected": [
+   "a28"
+  ],
+  "confidence": "insufficient_evidence",
+  "answer": "यसको उत्तर पुष्टि गर्न सकिएन । तलका व्यवस्था सबैभन्दा नजिकका हुन्; कृपया तिनलाई सिधै पढ्नुहोस् ।",
+  "draft": "कुनै पनि व्यक्तिको जीउ, आवास, सम्पत्ति, लिखत सम्बन्धी विषय कानून बमोजिम अनतिक्रम्य हुनेछ [1]।\nप्रत्येक नागरिकलाई आफ्नो सरोकारको सूचना माग्ने र पाउने हक छ [3]।\nटेलीफोन लगायतका सञ्चार साधनलाई अवरुद्ध गरिने छैन [2]।\nपूर्व प्रतिबन्ध लगाइने छैन कुनै समाचार प्रकाशन वा प्रसारण गर्न [4]।\nगप्य राख्ने सूचनाको जानकारी दिन कसैलाई बाध्य पारिने छैन [3]।",
+  "cited": [],
+  "removed": [],
+  "metrics": {
+   "answered": 0.0,
+   "false_refusal": 1.0,
+   "context_precision": 0.3333333333333333,
+   "context_recall": 1.0,
+   "draft_faithfulness": 0.8,
+   "draft_citation_accuracy": 0.8,
+   "draft_contradiction": 1.0
+  }
+ },
+ {
+  "id": "q059",
+  "query": "भ्रष्टाचारको अनुसन्धान कसले गर्छ?",
+  "expected": [
+   "a239",
+   "a238"
+  ],
+  "confidence": "partially_supported",
+  "answer": "अख्तियार दुरुपयोग अनुसन्धान आयोग अनुसन्धान गर्छ। [1]\nन्यायस परिषद पनि अनुसन्धान गर्न सक्छ। [3]\nतर, केही पदाधिकारीको हकमा यो लागू हुँदैन। [1]\nअनुसन्धान कानून बमोजिम हुन्छ। [3]",
+  "draft": "अख्तियार दुरुपयोग अनुसन्धान आयोग अनुसन्धान गर्छ [1]। \nन्यायस परिषद पनि अनुसन्धान गर्न सक्छ [3]। \nअख्तियार दुरुपयोग अनुसन्धान आयोगको प्रमुख आयुक्त र आयुक्त राष्ट्रपति नियुक्त गर्छन् [2, 5]। \nतर, केही पदाधिकारीको हकमा यो लागू हुँदैन [1]। \nअनुसन्धान कानून बमोजिम हुन्छ [3]।",
+  "cited": [
+   "a239.1",
+   "a153.6"
+  ],
+  "removed": [
+   {
+    "sentence": "अख्तियार दुरुपयोग अनुसन्धान आयोगको प्रमुख आयुक्त र आयुक्त राष्ट्रपति नियुक्त गर्छन्।",
+    "reason": "not supported by any supplied passage"
+   }
+  ],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.6666666666666666,
+   "context_recall": 1.0,
+   "draft_faithfulness": 0.8,
+   "draft_citation_accuracy": 0.8,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.5,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.9915215980653225,
+   "point_coverage": 1.0
+  }
+ },
+ {
+  "id": "q060",
+  "query": "Who runs elections in Nepal?",
+  "expected": [
+   "a246",
+   "a245"
+  ],
+  "confidence": "partially_supported",
+  "answer": "An Election Commission of Nepal has a Chief Commissioner and four other Commissioners. [1]\nThe Government of Nepal can form an Election Constituency Delimitation Commission. [2]\nThis commission has a retired Justice of the Supreme Court as its chairperson. [2]\nThe Government of Nepal, Provincial Government and Local Government shall provide assistance to the Election Commission. [3]",
+  "draft": "An Election Commission of Nepal has a Chief Commissioner and four other Commissioners [1]. The Government of Nepal can form an Election Constituency Delimitation Commission [2]. This commission has a retired Justice of the Supreme Court as its chairperson [2]. The Government of Nepal, Provincial Government and Local Government shall provide assistance to the Election Commission [3]. The Election Commission implements elections with the help of the Parliament [4].",
+  "cited": [
+   "a245.1",
+   "a286.1",
+   "a247"
+  ],
+  "removed": [
+   {
+    "sentence": "The Election Commission implements elections with the help of the Parliament.",
+    "reason": "not supported by any supplied passage"
+   }
+  ],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.25,
+   "context_recall": 0.5,
+   "draft_faithfulness": 0.8,
+   "draft_citation_accuracy": 0.8,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.3333333333333333,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.9554024237726139,
+   "point_coverage": 0.0
+  }
+ },
+ {
+  "id": "q061",
+  "query": "right to information को बारेमा के छ?",
+  "expected": [
+   "a27"
+  ],
+  "confidence": "supported",
+  "answer": "प्रत्येक नागरिकलाई आफ्नो वा सार्वजनिक सरोकारको कुनै पनि विषयको सूचना माग्ने र पाउने हक हुनेछ। [1]\nकसैलाई पनि कानून बमोजिम गोप्य राख्नु पर्ने सूचनाको जानकारी दिन बाध्य पारिने छैन। [1]\nअपराध पीडितलाई आफू पीडित भएको मुद्दाको अनुसन्धान तथा कारबाहीको जानकारी पाउने हक हुनेछ। [2]\nप्रत्येक व्यक्तिलाई आफ्नो स्वास्थ्य उपचारको सम्बन्धमा जानकारी पाउने हक हुनेछ। [3]\nस्वच्छ खानेपानी तथा सरसफाइमा पहुँचको हक पनि प्रत्येक नागरिकलाई हुनेछ। [3]",
+  "draft": "प्रत्येक नागरिकलाई आफ्नो वा सार्वजनिक सरोकारको कुनै पनि विषयको सूचना माग्ने र पाउने हक हुनेछ [1]। कसैलाई पनि कानून बमोजिम गोप्य राख्नु पर्ने सूचनाको जानकारी दिन बाध्य पारिने छैन [1]। अपराध पीडितलाई आफू पीडित भएको मुद्दाको अनुसन्धान तथा कारबाहीको जानकारी पाउने हक हुनेछ [2]। प्रत्येक व्यक्तिलाई आफ्नो स्वास्थ्य उपचारको सम्बन्धमा जानकारी पाउने हक हुनेछ [3]। स्वच्छ खानेपानी तथा सरसफाइमा पहुँचको हक पनि प्रत्येक नागरिकलाई हुनेछ [3]।",
+  "cited": [
+   "a27",
+   "a20.8",
+   "a35"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.25,
+   "context_recall": 1.0,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 1.0,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.3333333333333333,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.7633073741326739,
+   "point_coverage": 1.0
+  }
+ },
+ {
+  "id": "q062",
+  "query": "Prime Minister कसरी appoint हुन्छ?",
+  "expected": [
+   "a76"
+  ],
+  "confidence": "partially_supported",
+  "answer": "राष्ट्रपति प्रधानमन्त्री नियुक्त गर्न सक्छन्. [2]\nअविश्वासको प्रस्ताव पारित भएपछि प्रतिनिधि सभा सदस्यलाई नियुक्त गर्न सक्छन्. [3]\nमन्त्रीले दलको सिफारिसमा व्यवस्थापिका–संसदका सदस्यहरू मध्येबाट मन्त्रीहरू नियुक्त गर्छन्. [4]",
+  "draft": "राष्ट्रपति प्रधानमन्त्री नियुक्त गर्न सक्छन् [2]. \nप्रतिनिधि सभाको अन्तिम परिणामपछि तीस दिनभित्र प्रधानमन्त्री नियुक्त नभाइकन [1]. \nदुई वा दुई भन्दा बढी दलको समर्थनमा बहुमत छ भन्ने सदस्यलाई पनि राष्ट्रपति नियुक्त गर्न सक्छन् [2]. \nअविश्वासको प्रस्ताव पारित भएपछि प्रतिनिधि सभा सदस्यलाई नियुक्त गर्न सक्छन् [3]. \nमन्त्रीले दलको सिफारिसमा व्यवस्थापिका–संसदका सदस्यहरू मध्येबाट मन्त्रीहरू नियुक्त गर्छन् [4].",
+  "cited": [
+   "a76.2",
+   "a100.7",
+   "a298.6"
+  ],
+  "removed": [
+   {
+    "sentence": "प्रतिनिधि सभाको अन्तिम परिणामपछि तीस दिनभित्र प्रधानमन्त्री नियुक्त नभाइकन.",
+    "reason": "not supported by any supplied passage"
+   },
+   {
+    "sentence": "दुई वा दुई भन्दा बढी दलको समर्थनमा बहुमत छ भन्ने सदस्यलाई पनि राष्ट्रपति नियुक्त गर्न सक्छन्.",
+    "reason": "not supported by any supplied passage"
+   }
+  ],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.3333333333333333,
+   "context_recall": 1.0,
+   "draft_faithfulness": 0.6,
+   "draft_citation_accuracy": 0.6,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.3333333333333333,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.9756234030788977,
+   "point_coverage": 1.0
+  }
+ },
+ {
+  "id": "q063",
+  "query": "President लाई impeachment कसरी गर्ने?",
+  "expected": [
+   "a101"
+  ],
+  "confidence": "supported",
+  "answer": "प्रतिनिधि सभामा एक चौथाइ सदस्यले महाभियोगको प्रस्ताव पेश गर्न सक्छन्। [1]\nत्यस्तो प्रस्ताव दुवै सदनमा दुई तिहाइ बहुमतबाट पारित भएमा राष्ट्रपति पदबाट मुक्त हुन सक्छ। [1]\nराष्ट्रपति विरुद्ध महाभियोगको प्रस्ताव धारा २९६ को उपधारा (१) बमोजिमको व्यवस्थापिका–संसदमा तत्काल कायम रहेका सम्पूर्ण सदस्य संख्याको कम्तीमा एक चौथाइ सदस्यले पेश गर्न सक्छन्। [2]\nराष्ट्रपतिको पद उपराष्ट्रपति समक्ष लिखित राजीनामा दिएमा  वा निजको विरुद्ध महाभियोगको प्रस्ताव पारित भएमा  रिक्त हुन सक्छ। [4][3]\nउपधारा (२) बमोजिम महाभियोगबाट पदमुक्त हुने व्यक्तिले सूचना, जानकारी वा उजुरी ग्राह्य रहेको भनी प्रमाणित गरी प्रतिनिधि सभा समक्ष सिफारिस गरेमा महाभियोगको प्रस्ताव पेश हुन सक्छ। [5]",
+  "draft": "प्रतिनिधि सभामा एक चौथाइ सदस्यले महाभियोगको प्रस्ताव पेश गर्न सक्छन् [1]।\nत्यस्तो प्रस्ताव दुवै सदनमा दुई तिहाइ बहुमतबाट पारित भएमा राष्ट्रपति पदबाट मुक्त हुन सक्छ [1]।\nराष्ट्रपति विरुद्ध महाभियोगको प्रस्ताव धारा २९६ को उपधारा (१) बमोजिमको व्यवस्थापिका–संसदमा तत्काल कायम रहेका सम्पूर्ण सदस्य संख्याको कम्तीमा एक चौथाइ सदस्यले पेश गर्न सक्छन् [2]।\nराष्ट्रपतिको पद उपराष्ट्रपति समक्ष लिखित राजीनामा दिएमा [4] वा निजको विरुद्ध महाभियोगको प्रस्ताव पारित भएमा [2, 3] रिक्त हुन सक्छ।\nउपधारा (२) बमोजिम महाभियोगबाट पदमुक्त हुने व्यक्तिले सूचना, जानकारी वा उजुरी ग्राह्य रहेको भनी प्रमाणित गरी प्रतिनिधि सभा समक्ष सिफारिस गरेमा महाभियोगको प्रस्ताव पेश हुन सक्छ [5]।",
+  "cited": [
+   "a101.1",
+   "a297.7",
+   "a65",
+   "a297.6",
+   "a101.5"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.3333333333333333,
+   "context_recall": 1.0,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 1.0,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.3333333333333333,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.8949731912576617,
+   "point_coverage": 0.5
+  }
+ },
+ {
+  "id": "q064",
+  "query": "nagarikta भनेको citizenship by descent कसले पाउँछ?",
+  "expected": [
+   "a11"
+  ],
+  "confidence": "supported",
+  "answer": "वंशजको आधारमा नागरिकता प्राप्त गर्न योग्य व्यक्तिहरू छन्। [1]\nआमा वा बाबुको आधारमा लैङ्गिक पहिचान सहित नेपालको नागरिकताको प्रमाणपत्र पाउन सकिनेछ। [3]\nयदि आमा विदेशी नागरिक भएको अवस्थामा, नागरिकता संघीय कानून बमोजिम अंगीकृत नागरिकतामा परिणत हुन सक्छ। [1]\nगैरआवासीय नेपाली नागरिकता पनि वंशजको आधारमा प्रदान गर्न सकिन्छ। [4]\nकुनै पनि नेपाली नागरिकलाई नागरिकता प्राप्त गर्ने हकबाट वञ्चित गरिने छैन। [5]",
+  "draft": "वंशजको आधारमा नागरिकता प्राप्त गर्न योग्य व्यक्तिहरू छन् [2]। आमा वा बाबुको आधारमा लैङ्गिक पहिचान सहित नेपालको नागरिकताको प्रमाणपत्र पाउन सकिनेछ [3]। यदि आमा विदेशी नागरिक भएको अवस्थामा, नागरिकता संघीय कानून बमोजिम अंगीकृत नागरिकतामा परिणत हुन सक्छ [1]। गैरआवासीय नेपाली नागरिकता पनि वंशजको आधारमा प्रदान गर्न सकिन्छ [4]। कुनै पनि नेपाली नागरिकलाई नागरिकता प्राप्त गर्ने हकबाट वञ्चित गरिने छैन [5]।",
+  "cited": [
+   "a11.5",
+   "a12",
+   "a14",
+   "a10"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.25,
+   "context_recall": 1.0,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 0.8,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.25,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.7302898704283038
+  }
+ },
+ {
+  "id": "q065",
+  "query": "Local Level को judicial committee मा कति members हुन्छन्?",
+  "expected": [
+   "a217"
+  ],
+  "confidence": "supported",
+  "answer": "गाउँपालिकामा तीन सदस्यीय न्यायिक समिति हुन्छ। [1]\nयसमा उपाध्यक्ष संयोजकत्वमा दुई जना सदस्यहरू रहनेछन्। [1]\nनगरपालिकामा उपप्रमुख संयोजकत्वमा तीन सदस्यीय न्यायिक समिति हुन्छ। [1]\nयसमा उपप्रमुखबाट निर्वाचित दुई जना सदस्यहरू रहनेछन्। [1]",
+  "draft": "गाउँपालिकामा तीन सदस्यीय न्यायिक समिति हुन्छ [1]। यसमा उपाध्यक्ष संयोजकत्वमा दुई जना सदस्यहरू रहनेछन् [2]। नगरपालिकामा उपप्रमुख संयोजकत्वमा तीन सदस्यीय न्यायिक समिति हुन्छ [1]। यसमा उपप्रमुखबाट निर्वाचित दुई जना सदस्यहरू रहनेछन् [2]।",
+  "cited": [
+   "a217"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 1.0,
+   "context_recall": 1.0,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 0.5,
+   "draft_contradiction": 0.0,
+   "citation_precision": 1.0,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.9419752510012038,
+   "point_coverage": 1.0
+  }
+ },
+ {
+  "id": "q066",
+  "query": "freedom of speech मा कस्तो restriction लगाउन सकिन्छ?",
+  "expected": [
+   "a17"
+  ],
+  "confidence": "insufficient_evidence",
+  "answer": "यसको उत्तर पुष्टि गर्न सकिएन । तलका व्यवस्था सबैभन्दा नजिकका हुन्; कृपया तिनलाई सिधै पढ्नुहोस् ।",
+  "draft": "[2] र [3] मा उल्लेख भए अनुसार, स्वतन्त्रताको हकमा केहीRestriction लगाउन सकिन्छ। [2] अनुसार, यदि कुनै कुराले नेपालको सार्वभौमसत्तामा खलल पर्यो भने प्रतिबन्ध लगाउन सकिन्छ। [3] मा पनि त्यस्तै, यदि कुरा राज्यद्रोह वा जातीय भेदभावको दुरुत्साहन गर्छ भने प्रतिबन्ध लगाउन सकिन्छ [2] र [3]।",
+  "cited": [],
+  "removed": [],
+  "metrics": {
+   "answered": 0.0,
+   "false_refusal": 1.0,
+   "context_precision": 0.25,
+   "context_recall": 1.0,
+   "draft_faithfulness": 0.0,
+   "draft_citation_accuracy": 0.0,
+   "draft_contradiction": 1.0
+  }
+ },
+ {
+  "id": "q067",
+  "query": "महिलाको rights के के छन्?",
+  "expected": [
+   "a38"
+  ],
+  "confidence": "partially_supported",
+  "answer": "प्रत्येक महिलालाई लैंङ्गिक भेदभाव विना समान वंशीय हक हुनेछ। [1]\nप्रत्येक महिलालाई सुरक्षित मातृत्व र प्रजनन स्वास्थ्य सम्बन्धी हक हुनेछ। [1]\nसम्पत्ति तथा पारिवारिक मामिलामा दम्पतीको समान हक हुनेछ। [1]\nराज्यका सबै निकायमा महिलालाई समानुपातिक समावेशी सिद्धान्तका आधारमा सहभागी हुने हक हुनेछ। [2]",
+  "draft": "[1] प्रत्येक महिलालाई लैंङ्गिक भेदभाव विना समान वंशीय हक हुनेछ।\n[2] प्रत्येक महिलालाई सुरक्षित मातृत्व र प्रजनन स्वास्थ्य सम्बन्धी हक हुनेछ।\n[3] महिला विरुद्व धार्मिक, सामाजिक, सांस्कृतिक परम्परा, प्रचलन वा अन्य कुनै आधारमा शारीरिक, मानसिक, यौनजन्य, मनोवैज्ञानिक वा अन्य कुनै किसिमको हिंसाजन्य कार्य वा शोषण गरिने छैन।\n[4] सम्पत्ति तथा पारिवारिक मामिलामा दम्पतीको समान हक हुनेछ।\n[5] राज्यका सबै निकायमा महिलालाई समानुपातिक समावेशी सिद्धान्तका आधारमा सहभागी हुने हक हुनेछ।",
+  "cited": [
+   "a38",
+   "a253.1"
+  ],
+  "removed": [
+   {
+    "sentence": "महिला विरुद्व धार्मिक, सामाजिक, सांस्कृतिक परम्परा, प्रचलन वा अन्य कुनै आधारमा शारीरिक, मानसिक, यौनजन्य, मनोवैज्ञानिक वा अन्य कुनै किसिमको हिंसाजन्य कार्य वा शोषण गरिने छैन।",
+    "reason": "not supported by any supplied passage"
+   }
+  ],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.25,
+   "context_recall": 1.0,
+   "draft_faithfulness": 0.8,
+   "draft_citation_accuracy": 0.2,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.5,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.9778834111979205,
+   "point_coverage": 0.8333333333333334
+  }
+ },
+ {
+  "id": "q068",
+  "query": "Supreme Court मा judge बन्न qualification के चाहिन्छ?",
+  "expected": [
+   "a129.5"
+  ],
+  "confidence": "partially_supported",
+  "answer": "सर्वोच्च अदालतका न्यायाधीशको पदमा नियुक्तिका लागि योग्यता पुग्ने व्यक्ति नेपाली नागरिक हुनुपर्छ। [1]\nसर्वोच्च अदालतको न्यायाधीश पदमा नियुक्ति हुन कम्तीमा तीन वर्ष काम गरेको व्यक्ति योग्य हुनेछ। [3]\nउच्च अदालतका न्यायाधीशको पदमा नियुक्ति गर्दा वार्षिक रूपमा फैसला गरेको मुद्दाको अनुपातमा ज्येष्ठता, योग्यता र कार्यसम्पादनको स्तरको मूल्याङ्कन गरिन्छ। [4]\nन्याय परिषदले योग्यता पुग्ने व्यक्तिहरूको अभिलेख तयार गर्नुपर्छ। [5]",
+  "draft": "सर्वोच्च अदालतका न्यायाधीशको पदमा नियुक्तिका लागि योग्यता पुग्ने व्यक्ति नेपाली नागरिक हुनुपर्छ [5]। कानूनमा स्नातक उपाधि प्राप्त गरी उच्च अदालतको मुख्य न्यायाधीश वा न्यायाधीशको पदमा कम्तीमा पाँच वर्ष काम गरेको वा न्याय सेवाको राजपत्रांकित प्रथम श्रेणी वा सोभन्दा माथिल्लो पदमा कम्तीमा बाह्र वर्ष काम गरेको मानिनेछ [1]। सर्वोच्च अदालतको न्यायाधीश पदमा नियुक्ति हुन कम्तीमा तीन वर्ष काम गरेको व्यक्ति योग्य हुनेछ [3]। उच्च अदालतका न्यायाधीशको पदमा नियुक्ति गर्दा वार्षिक रूपमा फैसला गरेको मुद्दाको अनुपातमा ज्येष्ठता, योग्यता र कार्यसम्पादनको स्तरको मूल्याङ्कन गरिन्छ [4]। न्याय परिषदले योग्यता पुग्ने व्यक्तिहरूको अभिलेख तयार गर्नुपर्छ [5]।",
+  "cited": [
+   "a129.5",
+   "a129.3",
+   "a140.3",
+   "a153.7"
+  ],
+  "removed": [
+   {
+    "sentence": "कानूनमा स्नातक उपाधि प्राप्त गरी उच्च अदालतको मुख्य न्यायाधीश वा न्यायाधीशको पदमा कम्तीमा पाँच वर्ष काम गरेको वा न्याय सेवाको राजपत्रांकित प्रथम श्रेणी वा सोभन्दा माथिल्लो पदमा कम्तीमा बाह्र वर्ष काम गरेको मानिनेछ।",
+    "reason": "figure not found in the cited passage: [12]"
+   }
+  ],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.3333333333333333,
+   "context_recall": 1.0,
+   "draft_faithfulness": 0.8,
+   "draft_citation_accuracy": 0.6,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.3333333333333333,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.9904035452676181
+  }
+ },
+ {
+  "id": "q069",
+  "query": "Emergency लाग्दा कुन rights suspend हुँदैनन्?",
+  "expected": [
+   "a273"
+  ],
+  "confidence": "partially_supported",
+  "answer": "सङ्कटकालीन अवस्थामा केही अधिकार निलम्बन हुन सक्छन्। [1]\nयस संविधानको कुनै धारा निलम्बन गरिएकोमा कुनै अदालतमा निवेदन दिन वा प्रश्न उठाउन सकिने छैन। [2]\nप्रत्येक नागरिकलाई आधारभूत स्वास्थ्य सेवा निःशुल्क प्राप्त गर्ने हक छ। [3]\nस्वच्छ खानेपानी तथा सरसफाइमा पहुँचको हक पनि छ। [3]",
+  "draft": "सङ्कटकालीन अवस्थामा केही अधिकार निलम्बन हुन सक्छन् [10]। तर धारा १६, १७, १८, १९, २०, २१, २२, २४, २६, २९, ३०, ३१, ३२, ३५, ३६, ३८, ३९, ४०, ४१, ४२, ४३, ४५ र ४६ बमोजिमको संवैधानिक उपचारको हक र बन्दी प्रत्यक्षीकरणको उपचार प्राप्त गर्ने हक निलम्बन गरिने छैन [1]। यस संविधानको कुनै धारा निलम्बन गरिएकोमा कुनै अदालतमा निवेदन दिन वा प्रश्न उठाउन सकिने छैन [11]। प्रत्येक नागरिकलाई आधारभूत स्वास्थ्य सेवा निःशुल्क प्राप्त गर्ने हक छ [3]। स्वच्छ खानेपानी तथा सरसफाइमा पहुँचको हक पनि छ [3]।",
+  "cited": [
+   "a273.10",
+   "a273.11",
+   "a35"
+  ],
+  "removed": [
+   {
+    "sentence": "तर धारा १६, १७, १८, १९, २०, २१, २२, २४, २६, २९, ३०, ३१, ३२, ३५, ३६, ३८, ३९, ४०, ४१, ४२, ४३, ४५ र ४६ बमोजिमको संवैधानिक उपचारको हक र बन्दी प्रत्यक्षीकरणको उपचार प्राप्त गर्ने हक निलम्बन गरिने छैन।",
+    "reason": "not supported by any supplied passage"
+   }
+  ],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.5,
+   "context_recall": 1.0,
+   "draft_faithfulness": 0.8,
+   "draft_citation_accuracy": 0.4,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.5,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.8251674695862236
+  }
+ },
+ {
+  "id": "q070",
+  "query": "Dalit student लाई free education छ?",
+  "expected": [
+   "a40.2"
+  ],
+  "confidence": "supported",
+  "answer": "दलित विद्यार्थीलाई प्राथमिकदेखि उच्च शिक्षासम्म निःशुल्क शिक्षाको व्यवस्था छ। [1]\nछात्रवृत्ति सहित शिक्षा पाइन्छ। [1]\nप्राविधिक र व्यावसायिक उच्च शिक्षामा विशेष व्यवस्था छ। [1]\nयो व्यवस्था कानून बमोजिम लागू हुन्छ। [1]\nदलितको हकको लागि यो सुनिश्चित गरिएको छ. [1]",
+  "draft": "दलित विद्यार्थीलाई प्राथमिकदेखि उच्च शिक्षासम्म निःशुल्क शिक्षाको व्यवस्था छ [2]। छात्रवृत्ति सहित शिक्षा पाइन्छ [2]। प्राविधिक र व्यावसायिक उच्च शिक्षामा विशेष व्यवस्था छ [2]। यो व्यवस्था कानून बमोजिम लागू हुन्छ [2]। दलितको हकको लागि यो सुनिश्चित गरिएको छ [2].",
+  "cited": [
+   "a40.2"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 1.0,
+   "context_recall": 1.0,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 0.0,
+   "draft_contradiction": 0.0,
+   "citation_precision": 1.0,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.998426887834651,
+   "point_coverage": 1.0
+  }
+ },
+ {
+  "id": "q071",
+  "query": "Province को Chief Minister कसले नियुक्त गर्छ?",
+  "expected": [
+   "a168"
+  ],
+  "confidence": "partially_supported",
+  "answer": "प्रदेश प्रमुखले प्रदेश सभामा बहुमत प्राप्त संसदीय दलको नेतालाई मुख्यमन्त्री नियुक्त गर्नेछ। [1][2]\nप्रदेश प्रमुखले मुख्यमन्त्रीको सिफारिसमा प्रदेश सभाको सदस्य नभएको व्यक्तिलाई मन्त्री पदमा नियुक्त गर्न सक्नेछ। [4]\nराष्ट्रपतिले प्रत्येक प्रदेशका लागि एक प्रदेश प्रमुख नियुक्ति गर्नेछ। [5]",
+  "draft": "[1] प्रदेश प्रमुखले प्रदेश सभामा बहुमत प्राप्त संसदीय दलको नेतालाई मुख्यमन्त्री नियुक्त गर्नेछ [2]।\n[4] प्रदेश प्रमुखले मुख्यमन्त्रीको सिफारिसमा प्रदेश सभाको सदस्य नभएको व्यक्तिलाई मन्त्री पदमा नियुक्त गर्न सक्नेछ [4]।\n[5] राष्ट्रपतिले प्रत्येक प्रदेशका लागि एक प्रदेश प्रमुख नियुक्ति गर्नेछ [5]।\n[3] उपधारा (६) बमोजिम अविश्वासको प्रस्ताव पारित भई मुख्यमन्त्रीको पद रिक्त भएमा उपधारा (५) बमोजिम प्रस्ताव गरेको प्रदेश सभा सदस्यलाई प्रदेश प्रमुखले धारा १६८ बमोजिम मुख्यमन्त्री नियुक्त गर्नेछ [3]।\nINSUFFICIENT",
+  "cited": [
+   "a168.3",
+   "a168.1",
+   "a170",
+   "a163"
+  ],
+  "removed": [
+   {
+    "sentence": "उपधारा (६) बमोजिम अविश्वासको प्रस्ताव पारित भई मुख्यमन्त्रीको पद रिक्त भएमा उपधारा (५) बमोजिम प्रस्ताव गरेको प्रदेश सभा सदस्यलाई प्रदेश प्रमुखले धारा १६८ बमोजिम मुख्यमन्त्री नियुक्त गर्नेछ।",
+    "reason": "not supported by any supplied passage"
+   }
+  ],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.25,
+   "context_recall": 1.0,
+   "draft_faithfulness": 0.75,
+   "draft_citation_accuracy": 0.75,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.3333333333333333,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.993384607321672,
+   "point_coverage": 0.0
+  }
+ },
+ {
+  "id": "q072",
+  "query": "Nepal को national flag बारे कुन article मा छ?",
+  "expected": [
+   "a8",
+   "s1"
+  ],
+  "confidence": "partially_supported",
+  "answer": "नेपालको राष्ट्रिय झण्डा बनाउने तरीका। [3]",
+  "draft": "[1] भाग 1 प्रारम्भिक > धारा 8 राष्ट्रिय झण्डा। [2] अनुसूची 1 नेपालको राष्ट्रिय झण्डा। [3] नेपालको राष्ट्रिय झण्डा बनाउने तरीका। [4] भाग 1 प्रारम्भिक > धारा 9 राष्ट्रिय गान इत्यादि। [5] भाग 1 प्रारम्भिक > धारा 5 राष्ट्रिय हित।",
+  "cited": [
+   "s1"
+  ],
+  "removed": [
+   {
+    "sentence": "भाग 1 प्रारम्भिक > धारा 8 राष्ट्रिय झण्डा।",
+    "reason": "not supported by any supplied passage"
+   },
+   {
+    "sentence": "अनुसूची 1 नेपालको राष्ट्रिय झण्डा।",
+    "reason": "not supported by any supplied passage"
+   },
+   {
+    "sentence": "भाग 1 प्रारम्भिक > धारा 9 राष्ट्रिय गान इत्यादि।",
+    "reason": "not supported by any supplied passage"
+   },
+   {
+    "sentence": "भाग 1 प्रारम्भिक > धारा 5 राष्ट्रिय हित।",
+    "reason": "not supported by any supplied passage"
+   }
+  ],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.5,
+   "context_recall": 1.0,
+   "draft_faithfulness": 0.19999999999999996,
+   "draft_citation_accuracy": 0.2,
+   "draft_contradiction": 0.0,
+   "citation_precision": 1.0,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.01757688326733593,
+   "point_coverage": 0.0
+  }
+ },
+ {
+  "id": "q073",
+  "query": "Ordinance जारी गर्ने power कसलाई छ?",
+  "expected": [
+   "a114"
+  ],
+  "confidence": "partially_supported",
+  "answer": "प्रदेश प्रमुखले प्रदेश मन्त्रिपरिषदको सिफारिसमा अध्यादेश जारी गर्न सक्छ। [2]\nराष्ट्रपतिले सङ्कटकालीन अवस्थामा आदेश जारी गर्न सक्छ। [5]\nउच्च अदालतले आदेश जारी गर्ने अधिकार छ। [3]\nसर्वोच्च अदालतले असाधारण अधिकार प्रयोग गरेर आदेश जारी गर्न सक्छ। [4]",
+  "draft": "राष्ट्रपतिले संघीय मन्त्रिपरिषदको सिफारिसमा अध्यादेश जारी गर्न सक्छ [1]। प्रदेश प्रमुखले प्रदेश मन्त्रिपरिषदको सिफारिसमा अध्यादेश जारी गर्न सक्छ [2]। राष्ट्रपतिले सङ्कटकालीन अवस्थामा आदेश जारी गर्न सक्छ [5]। उच्च अदालतले आदेश जारी गर्ने अधिकार छ [3]। सर्वोच्च अदालतले असाधारण अधिकार प्रयोग गरेर आदेश जारी गर्न सक्छ [4]।",
+  "cited": [
+   "a202",
+   "a273.9",
+   "a144.1",
+   "a133.2"
+  ],
+  "removed": [
+   {
+    "sentence": "राष्ट्रपतिले संघीय मन्त्रिपरिषदको सिफारिसमा अध्यादेश जारी गर्न सक्छ।",
+    "reason": "not supported by any supplied passage"
+   }
+  ],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.2,
+   "context_recall": 1.0,
+   "draft_faithfulness": 0.8,
+   "draft_citation_accuracy": 0.8,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.0,
+   "citation_hit": 0.0,
+   "answer_relevance": 0.9777138144607745,
+   "point_coverage": 0.0
+  }
+ },
+ {
+  "id": "q074",
+  "query": "property मा tax लगाउन state ले पाउँछ?",
+  "expected": [
+   "a25"
+  ],
+  "confidence": "partially_supported",
+  "answer": "राज्यले व्यक्तिको सम्पत्तिको प्रयोग गर्दा कर लगाउन सक्नेछ। [1]\nराज्यले प्रगतिशील करको मान्यता अनुसार आयमा कर लगाउन सक्नेछ। [1]\n“सम्पत्ति” मा कर लगाउनको लागि “चल अचल लगायत सबै प्रकारको सम्पत्ति” सम्झनु पर्छ. [1]",
+  "draft": "राज्यले कानूनको अधीनमा रही सम्पत्ति आर्जन गर्न पाउनेछ [1]। राज्यले व्यक्तिको सम्पत्तिको कारोबारबाट व्यावसायिक लाभ लिन पाउनेछ [1]। राज्यले व्यक्तिको सम्पत्तिको प्रयोग गर्दा कर लगाउन सक्नेछ [1]। राज्यले प्रगतिशील करको मान्यता अनुसार आयमा कर लगाउन सक्नेछ [1]। “सम्पत्ति” मा कर लगाउनको लागि “चल अचल लगायत सबै प्रकारको सम्पत्ति” सम्झनु पर्छ [1].",
+  "cited": [
+   "a25.1"
+  ],
+  "removed": [
+   {
+    "sentence": "राज्यले कानूनको अधीनमा रही सम्पत्ति आर्जन गर्न पाउनेछ।",
+    "reason": "not supported by any supplied passage"
+   },
+   {
+    "sentence": "राज्यले व्यक्तिको सम्पत्तिको कारोबारबाट व्यावसायिक लाभ लिन पाउनेछ।",
+    "reason": "not supported by any supplied passage"
+   }
+  ],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 1.0,
+   "context_recall": 1.0,
+   "draft_faithfulness": 0.6,
+   "draft_citation_accuracy": 0.6,
+   "draft_contradiction": 0.0,
+   "citation_precision": 1.0,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.9730876959261983
+  }
+ },
+ {
+  "id": "q075",
+  "query": "राइट टु प्राइभेसी",
+  "expected": [
+   "a28"
+  ],
+  "confidence": "supported",
+  "answer": "कुनै पनि व्यक्तिको जीउ बाहेक अनतिक्रम्य हुन्छ। [1]\nगोप्य राख्ने विषय कानून बमोजिम हुनेछ। [1]\nस्वचालित रूपमा जानकारी मागेर पाउने हक छ। [3]\nगैप्य सूचनाको जानकारी दिन कसैलाई बाध्य छैन। [3]\nनेपालको सार्वभौमसत्तामा खलल पुर्याउने कार्यमा प्रतिबन्ध हुन्छ। [5]",
+  "draft": "कुनै पनि व्यक्तिको जीउ बाहेक अनतिक्रम्य हुन्छ [1]।\nगोप्य राख्ने विषय कानून बमोजिम हुनेछ [1]।\nस्वचालित रूपमा जानकारी मागेर पाउने हक छ [3]।\nगैप्य सूचनाको जानकारी दिन कसैलाई बाध्य छैन [3]।\nनेपालको सार्वभौमसत्तामा खलल पुर्याउने कार्यमा प्रतिबन्ध हुन्छ [4]।",
+  "cited": [
+   "a28",
+   "a27",
+   "a24.1"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.25,
+   "context_recall": 1.0,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 0.8,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.3333333333333333,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.03410042571231152
+  }
+ },
+ {
+  "id": "q076",
+  "query": "What is mahabhiyog?",
+  "expected": [
+   "a101"
+  ],
+  "confidence": "supported",
+  "answer": "A motion of impeachment may be moved by at least one fourth of the total number of the then members of the Legislature-Parliament. [1]\nThe motion must be adopted by at least two thirds majority of the total number of the then members of the total number of the then members of both Houses of the Federal Parliament. [2]\nThe motion can be used against the President or Vice-President. [2]\nThe motion can also be used against the Chief Justice of Nepal or a Justice of Supreme Court. [3]\nThe Commission for the Investigation of Abuse of Authority may investigate those removed by impeachment. [5]",
+  "draft": "A motion of impeachment may be moved by at least one fourth of the total number of the then members of the Legislature-Parliament [7]. The motion must be adopted by at least two thirds majority of the total number of the then members of the total number of the then members of both Houses of the Federal Parliament [2]. The motion can be used against the President or Vice-President [2]. The motion can also be used against the Chief Justice of Nepal or a Justice of Supreme Court [3]. The Commission for the Investigation of Abuse of Authority may investigate those removed by impeachment [5].",
+  "cited": [
+   "a297.7",
+   "a101.1",
+   "a101.2",
+   "a239.2"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.25,
+   "context_recall": 1.0,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 0.8,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.3333333333333333,
+   "citation_hit": 1.0,
+   "answer_relevance": 3.6764631874206064e-05,
+   "point_coverage": 0.0
+  }
+ },
+ {
+  "id": "q077",
+  "query": "What is lok sewa aayog and what does it do?",
+  "expected": [
+   "a242",
+   "a243"
+  ],
+  "confidence": "partially_supported",
+  "answer": "The Public Service Commission is part of the government. [4]\nIt has members who serve for six years. [1]\nThe Commission consults on laws about employee service. [2]",
+  "draft": "The Public Service Commission is part of the government [1]. It has members who serve for six years [1]. The Commission consults on laws about employee service [2]. It also consults on transfers and actions against employees [3]. Each province has a similar commission [5].",
+  "cited": [
+   "a242.3",
+   "a242.4",
+   "a243.4"
+  ],
+  "removed": [
+   {
+    "sentence": "It also consults on transfers and actions against employees.",
+    "reason": "not supported by any supplied passage"
+   },
+   {
+    "sentence": "Each province has a similar commission.",
+    "reason": "not supported by any supplied passage"
+   }
+  ],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.6666666666666666,
+   "context_recall": 1.0,
+   "draft_faithfulness": 0.6,
+   "draft_citation_accuracy": 0.4,
+   "draft_contradiction": 0.0,
+   "citation_precision": 1.0,
+   "citation_hit": 1.0,
+   "answer_relevance": 8.750299760661308e-05,
+   "point_coverage": 0.0
+  }
+ },
+ {
+  "id": "q078",
+  "query": "Explain maulik hak",
+  "expected": [
+   "part3"
+  ],
+  "confidence": "supported",
+  "answer": "Citizens have the right to equality before the law. [3]\nEvery citizen has the right to free basic health services. [2]\nAll citizens have equal access to health services. [2]\nEvery citizen has the right to basic education. [4]\nThe State will make legal provisions for the implementation of fundamental rights. [5]",
+  "draft": "Citizens have the right to equality before the law [1]. Every citizen has the right to free basic health services [2]. All citizens have equal access to health services [2]. Every citizen has the right to basic education [4]. The State will make legal provisions for the implementation of fundamental rights [5].",
+  "cited": [
+   "a18.1",
+   "a35",
+   "a31",
+   "a47"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.0,
+   "context_recall": 0.0,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 0.8,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.0,
+   "citation_hit": 0.0,
+   "answer_relevance": 6.253713366019793e-05,
+   "point_coverage": 1.0
+  }
+ },
+ {
+  "id": "q079",
+  "query": "What does the Constitution say about akhtiyar durupayog?",
+  "expected": [
+   "a238",
+   "a239"
+  ],
+  "confidence": "partially_supported",
+  "answer": "The Constitution establishes a Commission for the Investigation of Abuse of Authority. [1]\nThis Commission investigates corruption by people in public office. [1]\nIt can file a case against someone if it finds corruption has occurred. [2]\nThe Commission consists of a Chief Commissioner and four other Commissioners. [4]",
+  "draft": "The Constitution establishes a Commission for the Investigation of Abuse of Authority [1]. This Commission investigates corruption by people in public office [1]. It can file a case against someone if it finds corruption has occurred [3]. The Commission consists of a Chief Commissioner and four other Commissioners [4]. The Judicial Council can also investigate abuse of authority by judges [5].",
+  "cited": [
+   "a239.1",
+   "a239.3",
+   "a238.1"
+  ],
+  "removed": [
+   {
+    "sentence": "The Judicial Council can also investigate abuse of authority by judges.",
+    "reason": "not supported by any supplied passage"
+   }
+  ],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.6666666666666666,
+   "context_recall": 1.0,
+   "draft_faithfulness": 0.8,
+   "draft_citation_accuracy": 0.6,
+   "draft_contradiction": 0.0,
+   "citation_precision": 1.0,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.005911068856243796
+  }
+ },
+ {
+  "id": "q080",
+  "query": "नेशनल ह्युमन राइट्स कमिसनको काम के हो?",
+  "expected": [
+   "a249",
+   "a248"
+  ],
+  "confidence": "partially_supported",
+  "answer": "यसले मानव अधिकारको उल्लंघनकर्तालाई कारबाही गर्न सिफारिस गर्नेछ। [2]\nयसले मानव अधिकारसम्बन्धी कानूनको पुनरावलोकन गर्न सिफारिस गर्नेछ। [2]\nयसले अन्तर्राष्ट्रिय सन्धीको नेपाल पक्षत्वमा सिफारिस गर्नेछ। [2]\nराष्ट्रपति संवैधानिक परिषदको सिफारिसमा आयोगका अध्यक्ष र सदस्य नियुक्ति गर्नेछ। [3]",
+  "draft": "राष्ट्रिय मानव अधिकार आयोगले मानव अधिकारको सम्मान सुनिश्चित गर्नेछ [1]। \nयसले मानव अधिकारको उल्लंघनकर्तालाई कारबाही गर्न सिफारिस गर्नेछ [2]। \nयसले मानव अधिकारसम्बन्धी कानूनको पुनरावलोकन गर्न सिफारिस गर्नेछ [2]। \nयसले अन्तर्राष्ट्रिय सन्धीको नेपाल पक्षत्वमा सिफारिस गर्नेछ [2]। \nराष्ट्रपति संवैधानिक परिषदको सिफारिसमा आयोगका अध्यक्ष र सदस्य नियुक्ति गर्नेछ [3]।",
+  "cited": [
+   "a249.2",
+   "a248.2"
+  ],
+  "removed": [
+   {
+    "sentence": "राष्ट्रिय मानव अधिकार आयोगले मानव अधिकारको सम्मान सुनिश्चित गर्नेछ।",
+    "reason": "not supported by any supplied passage"
+   }
+  ],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.6666666666666666,
+   "context_recall": 1.0,
+   "draft_faithfulness": 0.8,
+   "draft_citation_accuracy": 0.8,
+   "draft_contradiction": 0.0,
+   "citation_precision": 1.0,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.8772666496637572
+  }
+ },
+ {
+  "id": "q081",
+  "query": "कन्जुमर राइट्स",
+  "expected": [
+   "a44"
+  ],
+  "confidence": "partially_supported",
+  "answer": "प्रत्येक उपभोक्तालाई गुणस्तरीय वस्तु तथा सेवा प्राप्त गर्ने हक छ। [1]\nयो उपभोक्ताको अधिकार हो। [1]",
+  "draft": "प्रत्येक उपभोक्तालाई गुणस्तरीय वस्तु तथा सेवा प्राप्त गर्ने हक छ [1]। गुणस्तरहीन वस्तु वा सेवाबाट क्षति पुगेको व्यक्तिलाई क्षतिपूर्ति पाउनेछ [1]। यो उपभोक्ताको अधिकार हो [1]। कानून बमोजिम क्षतिपूर्ति दिइन्छ [1]। यो अधिकारको लागि कुनै अपवाद छैन [1].",
+  "cited": [
+   "a44"
+  ],
+  "removed": [
+   {
+    "sentence": "गुणस्तरहीन वस्तु वा सेवाबाट क्षति पुगेको व्यक्तिलाई क्षतिपूर्ति पाउनेछ।",
+    "reason": "not supported by any supplied passage"
+   },
+   {
+    "sentence": "कानून बमोजिम क्षतिपूर्ति दिइन्छ।",
+    "reason": "not supported by any supplied passage"
+   },
+   {
+    "sentence": "यो अधिकारको लागि कुनै अपवाद छैन.",
+    "reason": "not supported by any supplied passage"
+   }
+  ],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 1.0,
+   "context_recall": 1.0,
+   "draft_faithfulness": 0.4,
+   "draft_citation_accuracy": 0.4,
+   "draft_contradiction": 0.0,
+   "citation_precision": 1.0,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.8902942261220291
+  }
+ },
+ {
+  "id": "q082",
+  "query": "सोसल सेक्युरिटी कसले पाउँछ?",
+  "expected": [
+   "a43"
+  ],
+  "confidence": "supported",
+  "answer": "आर्थिक रूपले विपन्न, अशक्त र असहाय अवस्थामा रहेका व्यक्तिहरूलाई सामाजिक सुरक्षाको हक हुनेछ। [1]\nअशायद एकल महिला, अपाङ्गता भएका, बालबालिका, र लोपोन्मुख जातिका नागरिकहरूलाई पनि यो हक मिल्छ। [1]\nज्येष्ठ नागरिकलाई राज्यबाट विशेष संरक्षण तथा सामाजिक सुरक्षाको हक हुनेछ। [2]\nराज्यले आफ्नो हेरचाह गर्न नसकिने व्यक्तिहरूलाई पनि यो हक दिन्छ। [1]\nयो हक कानून बमोजिम दिइन्छ। [1]",
+  "draft": "आर्थिक रूपले विपन्न, अशक्त र असहाय अवस्थामा रहेका व्यक्तिहरूलाई सामाजिक सुरक्षाको हक हुनेछ [1]।\nअशायद एकल महिला, अपाङ्गता भएका, बालबालिका, र लोपोन्मुख जातिका नागरिकहरूलाई पनि यो हक मिल्छ [1]।\nज्येष्ठ नागरिकलाई राज्यबाट विशेष संरक्षण तथा सामाजिक सुरक्षाको हक हुनेछ [2]।\nराज्यले आफ्नो हेरचाह गर्न नसकिने व्यक्तिहरूलाई पनि यो हक दिन्छ [1]।\nयो हक कानून बमोजिम दिइन्छ [1]।",
+  "cited": [
+   "a43",
+   "a41"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.5,
+   "context_recall": 1.0,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 1.0,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.5,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.6129469903362762
+  }
+ },
+ {
+  "id": "q083",
+  "query": "Who appoints the pradhan mantri?",
+  "expected": [
+   "a76"
+  ],
+  "confidence": "partially_supported",
+  "answer": "The President appoints the Prime Minister. [2]\nIf the Prime Minister cannot be appointed, the President appoints the leader of the party with the most members. [2]\nThe Prime Minister can table a motion for a vote of confidence. [3]\nIf the Prime Minister’s office falls vacant, a new Council of Ministers is constituted. [4]",
+  "draft": "The President appoints the Prime Minister [2].\nThe Prime Minister recommends the Council of Ministers [1].\nIf the Prime Minister cannot be appointed, the President appoints the leader of the party with the most members [2].\nThe Prime Minister can table a motion for a vote of confidence [3].\nIf the Prime Minister’s office falls vacant, a new Council of Ministers is constituted [4].",
+  "cited": [
+   "a76.3",
+   "a298.12",
+   "a77.3"
+  ],
+  "removed": [
+   {
+    "sentence": "The Prime Minister recommends the Council of Ministers.",
+    "reason": "not supported by any supplied passage"
+   }
+  ],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.25,
+   "context_recall": 1.0,
+   "draft_faithfulness": 0.8,
+   "draft_citation_accuracy": 0.8,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.3333333333333333,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.4162033137828925
+  }
+ },
+ {
+  "id": "q084",
+  "query": "Rastriya sabha membership and term",
+  "expected": [
+   "a86"
+  ],
+  "confidence": "partially_supported",
+  "answer": "The National Assembly is a permanent House. [1]\nIt has fifty-nine members. [2]\nAt least fifty-six members are elected. [2]\nMembers of the National Assembly elect their own chairperson and vice-chairperson. [3][4]",
+  "draft": "The National Assembly is a permanent House [1]. It has fifty-nine members [2]. At least fifty-six members are elected [2]. These elected members must be at least twenty-five years old [5]. Members of the National Assembly elect their own chairperson and vice-chairperson [3, 4].",
+  "cited": [
+   "a86.1",
+   "a86.2",
+   "a92.1",
+   "a92.3"
+  ],
+  "removed": [
+   {
+    "sentence": "These elected members must be at least twenty-five years old.",
+    "reason": "not supported by any supplied passage"
+   }
+  ],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.3333333333333333,
+   "context_recall": 1.0,
+   "draft_faithfulness": 0.8,
+   "draft_citation_accuracy": 0.8,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.5,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.008412977570977689
+  }
+ },
+ {
+  "id": "q085",
+  "query": "What are the fundamental rights guaranteed by the Constitution?",
+  "expected": [
+   "part3"
+  ],
+  "confidence": "supported",
+  "answer": "Part 3 (Fundamental Rights and Duties) has 33 articles [1].\n• Article 16: Right to Live with Dignity\n• Article 17: Right to Freedom\n• Article 18: Right to Equality\n• Article 19: Right to Communication\n• Article 20: Rights relating to Justice\n• Article 21: Right of Victim of Crime\n• Article 22: Right against Torture\n• Article 23: Right against Preventive Detention\n• Article 24: Right against Untouchability and Discrimination\n• Article 25: Right relating to Property\n• Article 26: Right to Freedom of Religion\n• Article 27: Right to Information\n• Article 28: Right to Privacy\n• Article 29: Right against Exploitation\n• Article 30: Right to Clean Environment\n• Article 31: Right relating to Education\n• Article 32: Right to Language and Culture\n• Article 33: Right to Employment\n• Article 34: Right to Labour\n• Article 35: Right relating to Health\n• Article 36: Right relating to Food\n• Article 37: Right to Housing\n• Article 38: Rights of Women\n• Article 39: Rights of Child\n• Article 40: Rights of Dalit\n• Article 41: Rights of Senior Citizens\n• Article 42: Right to Social Justice\n• Article 43: Right to Social Security\n• Article 44: Rights of Consumer\n• Article 45: Right against Exile\n• Article 46: Right to Constitutional Remedies\n• Article 47: Implementation of Fundamental Rights\n• Article 48: Duties of Citizens",
+  "draft": null,
+  "cited": [
+   "part3"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.2,
+   "context_recall": 1.0,
+   "citation_precision": 1.0,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.965641310666991,
+   "point_coverage": 0.0
+  }
+ },
+ {
+  "id": "q086",
+  "query": "नेपालको संविधानमा मौलिक हकहरू के के छन्?",
+  "expected": [
+   "part3"
+  ],
+  "confidence": "supported",
+  "answer": "नेपालको संविधानमा सम्मानपूर्वक बाँच्न पाउने हक, स्वतन्त्रताको हक, समानताको हक, सञ्चारको हक, न्याय सम्बन्धी हक, अपराध पीडितको हक, यातना विरुद्धको हक, निवारक नजरबन्द विरुद्धको हक, छुवाछूत तथा भेदभाव विरुद्धको हक, सम्पत्तिको हक, धार्मिक स्वतन्त्रताको हक, सूचनाको हक, गोपनीयताको हक, शोषण विरुद्धको हक, स्वच्छ वातावरणको हक, शिक्षा सम्बन्धी हक, भाषा तथा संस्कृतिको हक, रोजगारीको हक, श्रमको हक, स्वास्थ्य सम्बन्धी हक, खाद्य सम्बन्धी हक, आवासको हक, महिलाको हक, बालबालिकाको हक, दलितको हक, ज्येष्ठ नागरिकको हक, सामाजिक न्यायको हक, सामाजिक सुरक्षाको हक, उपभोक्ताको हक, देश निकाला विरुद्धको हक, संवैधानिक उपचारको हक, मौलिक हकको कार्यान्वयन, नागरिकका कर्तव्य. [1][3][2]",
+  "draft": "नेपालको संविधानमा सम्मानपूर्वक बाँच्न पाउने हक [1], स्वतन्त्रताको हक [3], समानताको हक [2], सञ्चारको हक [2], न्याय सम्बन्धी हक [2], अपराध पीडितको हक [2], यातना विरुद्धको हक [2], निवारक नजरबन्द विरुद्धको हक [2], छुवाछूत तथा भेदभाव विरुद्धको हक [2], सम्पत्तिको हक [2], धार्मिक स्वतन्त्रताको हक [2], सूचनाको हक [2], गोपनीयताको हक [2], शोषण विरुद्धको हक [2], स्वच्छ वातावरणको हक [2], शिक्षा सम्बन्धी हक [4], भाषा तथा संस्कृतिको हक [2], रोजगारीको हक [2], श्रमको हक [2], स्वास्थ्य सम्बन्धी हक [2], खाद्य सम्बन्धी हक [2], आवासको हक [2], महिलाको हक [2], बालबालिकाको हक [2], दलितको हक [2], ज्येष्ठ नागरिकको हक [2], सामाजिक न्यायको हक [5], सामाजिक सुरक्षाको हक [5], उपभोक्ताको हक [5], देश निकाला विरुद्धको हक [5], संवैधानिक उपचारको हक [2], मौलिक हकको कार्यान्वयन [2], नागरिकका कर्तव्य [2].",
+  "cited": [
+   "preamble",
+   "a17.2",
+   "part3"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.2,
+   "context_recall": 1.0,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 1.0,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.3333333333333333,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.9998706843604539,
+   "point_coverage": 1.0
+  }
+ },
+ {
+  "id": "q087",
+  "query": "संघ, प्रदेश र स्थानीय तहका अधिकारहरू के हुन्?",
+  "expected": [
+   "a57",
+   "s5",
+   "s6",
+   "s7",
+   "s8",
+   "s9"
+  ],
+  "confidence": "partially_supported",
+  "answer": "संघले राष्ट्रिय तथा अन्तर्राष्ट्रिय वातावरण व्यवस्थापन, फौजदारी कानून निर्माण, सामाजिक सुरक्षा लगायतका अधिकार प्रयोग गर्छ। [1]\nसंघ, प्रदेश र स्थानीय तहले आर्थिक अधिकारको प्रयोग गर्दा समन्यायिक वितरणको व्यवस्था गर्नुपर्नेछ। [4]\nयदि कुनै विषय उल्लेख छैन भने संघको अधिकार हुन्छ। [1][5]\nराज्यको स्वतन्त्रता र समतामूलक समाजको संरक्षण पनि संघले गर्छ। [3]",
+  "draft": "संघले राष्ट्रिय तथा अन्तर्राष्ट्रिय वातावरण व्यवस्थापन, फौजदारी कानून निर्माण, सामाजिक सुरक्षा लगायतका अधिकार प्रयोग गर्छ [1, 2, 3]। प्रदेश र स्थानीय तहले पनि आफ्नो अधिकार प्रयोग गर्छन् [2, 3]। संघ, प्रदेश र स्थानीय तहले आर्थिक अधिकारको प्रयोग गर्दा समन्यायिक वितरणको व्यवस्था गर्नुपर्नेछ [4]। यदि कुनै विषय उल्लेख छैन भने संघको अधिकार हुन्छ [1, 5]। राज्यको स्वतन्त्रता र समतामूलक समाजको संरक्षण पनि संघले गर्छ [3]।",
+  "cited": [
+   "s5",
+   "a59.4",
+   "a58",
+   "a56.6"
+  ],
+  "removed": [
+   {
+    "sentence": "प्रदेश र स्थानीय तहले पनि आफ्नो अधिकार प्रयोग गर्छन्।",
+    "reason": "not supported by any supplied passage"
+   }
+  ],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.25,
+   "context_recall": 0.16666666666666666,
+   "draft_faithfulness": 0.8,
+   "draft_citation_accuracy": 0.8,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.25,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.9983450757558759,
+   "point_coverage": 1.0
+  }
+ },
+ {
+  "id": "q088",
+  "query": "How is State power divided between the Federation, Provinces and Local Level?",
+  "expected": [
+   "a57",
+   "a56",
+   "s5",
+   "s6",
+   "s8"
+  ],
+  "confidence": "supported",
+  "answer": "The Federation, Provinces and Local Levels exercise State power of Nepal. [4]\nConcurrent powers are on matters in Schedule-9. [1]\nPowers are exercised according to this Constitution, federal law, provincial law, and laws made by assemblies. [1]\nRevenues are distributed in a balanced and transparent manner. [2]\nAny matter not specified belongs to the Federation. [3]",
+  "draft": "The Federation, Provinces and Local Levels exercise State power of Nepal [4]. Concurrent powers are on matters in Schedule-9 [1]. Powers are exercised according to this Constitution, federal law, provincial law, and laws made by assemblies [1]. Revenues are distributed in a balanced and transparent manner [2]. Any matter not specified belongs to the Federation [3].",
+  "cited": [
+   "a56.2",
+   "a57.5",
+   "a60.7",
+   "a58"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.4,
+   "context_recall": 0.4,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 1.0,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.5,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.9231777955470523,
+   "point_coverage": 0.0
+  }
+ },
+ {
+  "id": "q089",
+  "query": "How are constitutional rights enforced in court?",
+  "expected": [
+   "a46",
+   "a133",
+   "a144"
+  ],
+  "confidence": "supported",
+  "answer": "The Supreme Court and High Court can issue necessary and appropriate orders. [2][1]\nThese orders are for enforcing fundamental rights. [1][2]\nThe right to constitutional remedies is in Article 46. [4]\nNo petition may lie in any court if an Article is suspended. [3]",
+  "draft": "The Supreme Court and High Court can issue necessary and appropriate orders [2, 1]. These orders are for enforcing fundamental rights [1, 2]. The right to constitutional remedies is in Article 46 [4]. No petition may lie in any court if an Article is suspended [3]. INSUFFICIENT",
+  "cited": [
+   "a144.1",
+   "a133.2",
+   "a46",
+   "a273.11"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.75,
+   "context_recall": 1.0,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 1.0,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.75,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.8276889202994314,
+   "point_coverage": 0.0
+  }
+ },
+ {
+  "id": "q090",
+  "query": "मौलिक हक उल्लंघन भएमा कहाँ निवेदन दिने?",
+  "expected": [
+   "a46",
+   "a133",
+   "a144"
+  ],
+  "confidence": "partially_supported",
+  "answer": "यो संविधानद्वारा प्रदत्त मौलिक हक उल्लंघन भएमा सर्वोच्च अदालतमा निवेदन दिन सकिन्छ। [1]\nयो अदालतले उचित आदेश जारी गर्न सक्छ। [3][4]",
+  "draft": "यो संविधानद्वारा प्रदत्त मौलिक हक उल्लंघन भएमा सर्वोच्च अदालतमा निवेदन दिन सकिन्छ [1]। उच्च अदालतमा पनि निवेदन दिनेछन् [3]। सङ्कटकालीन अवस्थामा अदालतमा निवेदन दिन सकिन्छ [2]। सर्वोच्च अदालतको अधिकार क्षेत्र व्यापक छ [1, 4]। यो अदालतले उचित आदेश जारी गर्न सक्छ [3, 4]।",
+  "cited": [
+   "a133.1",
+   "a144.1",
+   "a133.2"
+  ],
+  "removed": [
+   {
+    "sentence": "उच्च अदालतमा पनि निवेदन दिनेछन्।",
+    "reason": "not supported by any supplied passage"
+   },
+   {
+    "sentence": "सङ्कटकालीन अवस्थामा अदालतमा निवेदन दिन सकिन्छ।",
+    "reason": "not supported by any supplied passage"
+   },
+   {
+    "sentence": "सर्वोच्च अदालतको अधिकार क्षेत्र व्यापक छ।",
+    "reason": "not supported by any supplied passage"
+   }
+  ],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.6666666666666666,
+   "context_recall": 0.6666666666666666,
+   "draft_faithfulness": 0.4,
+   "draft_citation_accuracy": 0.4,
+   "draft_contradiction": 0.0,
+   "citation_precision": 1.0,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.9990302480322174,
+   "point_coverage": 0.0
+  }
+ },
+ {
+  "id": "q091",
+  "query": "What are the powers of the President?",
+  "expected": [
+   "a66",
+   "a61",
+   "part6"
+  ],
+  "confidence": "partially_supported",
+  "answer": "The President exercises powers as stated in the Constitution or federal law. [1]\nThe President performs functions on recommendation with consent from the Council of Ministers. [1]\nThe Prime Minister submits recommendations and consent. [1]\nDecisions must be authenticated by federal law. [1]",
+  "draft": "The President exercises powers as stated in the Constitution or federal law [1]. The President performs functions on recommendation with consent from the Council of Ministers [2]. The Prime Minister submits recommendations and consent [2]. Decisions must be authenticated by federal law [3]. The President and Vice-President must belong to different sexes or communities [70].",
+  "cited": [
+   "a66"
+  ],
+  "removed": [
+   {
+    "sentence": "The President and Vice-President must belong to different sexes or communities.",
+    "reason": "not supported by any supplied passage"
+   }
+  ],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.5,
+   "context_recall": 0.6666666666666666,
+   "draft_faithfulness": 0.8,
+   "draft_citation_accuracy": 0.2,
+   "draft_contradiction": 0.0,
+   "citation_precision": 1.0,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.9694401371418673
+  }
+ },
+ {
+  "id": "q092",
+  "query": "राष्ट्रपतिको काम, कर्तव्य र अधिकार के के हुन्?",
+  "expected": [
+   "a66",
+   "a61"
+  ],
+  "confidence": "partially_supported",
+  "answer": "राष्ट्रपतिले यो संविधान वा संघीय कानून बमोजिम निजलाई प्राप्त अधिकारको प्रयोग गर्नेछ। [1]\nराष्ट्रपतिको नाममा हुने निर्णय वा आदेश संघीय कानून बमोजिम हुनेछ। [3]\nराष्ट्रपतिले नेपालको राष्ट्रिय एकताको प्रवर्धन गर्नेछ। [5]\nसंविधानको पालन र संरक्षण गर्नु राष्ट्रपतिको प्रमुख कर्तव्य हुनेछ। [5]",
+  "draft": "राष्ट्रपतिले यो संविधान वा संघीय कानून बमोजिम निजलाई प्राप्त अधिकारको प्रयोग गर्नेछ [1]। राष्ट्रपतिबाट सम्पादन गरिने अन्य कार्य मन्त्रिपरिषदको सिफारिस र सम्मतिबाट हुनेछ [2]। राष्ट्रपतिको नाममा हुने निर्णय वा आदेश संघीय कानून बमोजिम हुनेछ [3]। राष्ट्रपतिले नेपालको राष्ट्रिय एकताको प्रवर्धन गर्नेछ [5]। संविधानको पालन र संरक्षण गर्नु राष्ट्रपतिको प्रमुख कर्तव्य हुनेछ [5]।",
+  "cited": [
+   "a66",
+   "a241.1",
+   "a61"
+  ],
+  "removed": [
+   {
+    "sentence": "राष्ट्रपतिबाट सम्पादन गरिने अन्य कार्य मन्त्रिपरिषदको सिफारिस र सम्मतिबाट हुनेछ।",
+    "reason": "not supported by any supplied passage"
+   }
+  ],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.5,
+   "context_recall": 1.0,
+   "draft_faithfulness": 0.8,
+   "draft_citation_accuracy": 0.8,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.6666666666666666,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.954137335843458
+  }
+ },
+ {
+  "id": "q093",
+  "query": "How is a bill passed and made into law?",
+  "expected": [
+   "a110",
+   "a111",
+   "a113"
+  ],
+  "confidence": "partially_supported",
+  "answer": "A Money Bill must be introduced in the House of Representatives. [4]\nIf one House passes a bill, it goes to the other House. [3]\nThe President must authenticate the bill after it is passed. [3]\nThe National Assembly can send a bill back with suggestions. [2]",
+  "draft": "A bill can be introduced in any House of Parliament [4]. A Money Bill must be introduced in the House of Representatives [4]. If one House passes a bill, it goes to the other House [3]. The President must authenticate the bill after it is passed [1]. The National Assembly can send a bill back with suggestions [2].",
+  "cited": [
+   "a110.1",
+   "a111.1",
+   "a111.2"
+  ],
+  "removed": [
+   {
+    "sentence": "A bill can be introduced in any House of Parliament.",
+    "reason": "not supported by any supplied passage"
+   }
+  ],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 1.0,
+   "context_recall": 1.0,
+   "draft_faithfulness": 0.8,
+   "draft_citation_accuracy": 0.6,
+   "draft_contradiction": 0.0,
+   "citation_precision": 1.0,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.59466896391219
+  }
+ },
+ {
+  "id": "q094",
+  "query": "नेपालको नागरिकता कसरी प्राप्त हुन्छ?",
+  "expected": [
+   "a11",
+   "a10",
+   "a12",
+   "a13",
+   "a14"
+  ],
+  "confidence": "supported",
+  "answer": "नेपाली नागरिकता प्राप्त गर्नका लागि, बाबु र आमा दुवैले नेपालको नागरिकता प्राप्त गरेको हुनुपर्छ। [1]\nराष्ट्रपति लगायतका पदमा हुने व्यक्तिहरूको नागरिकता वंशजको आधारमा हुनुपर्छ। [2]\nजन्मको आधारमा नागरिकता प्राप्त गरेका व्यक्तिहरूले कम्तीमा पाँच वर्ष नेपालमा बसोबास गरेको हुनुपर्छ। [2]\nआमाबाट जन्मिएको र बाबुको पहिचान नहुँदा पनि नागरिकता प्राप्त गर्न सकिन्छ। [3]\nवंशजको आधारमा नागरिकता प्राप्त गर्ने व्यक्तिहरूले नागरिकताको प्रमाणपत्र पाउन सक्छन्। [4]",
+  "draft": "नेपाली नागरिकता प्राप्त गर्नका लागि, बाबु र आमा दुवैले नेपालको नागरिकता प्राप्त गरेको हुनुपर्छ [1]।\nराष्ट्रपति लगायतका पदमा हुने व्यक्तिहरूको नागरिकता वंशजको आधारमा हुनुपर्छ [2]।\nजन्मको आधारमा नागरिकता प्राप्त गरेका व्यक्तिहरूले कम्तीमा पाँच वर्ष नेपालमा बसोबास गरेको हुनुपर्छ [3]।\nआमाबाट जन्मिएको र बाबुको पहिचान नहुँदा पनि नागरिकता प्राप्त गर्न सकिन्छ [5]।\nवंशजको आधारमा नागरिकता प्राप्त गर्ने व्यक्तिहरूले नागरिकताको प्रमाणपत्र पाउन सक्छन् [4]।",
+  "cited": [
+   "a11.3",
+   "a289",
+   "a11.5",
+   "a12"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.75,
+   "context_recall": 0.6,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 0.6,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.6666666666666666,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.9945094367975008
+  }
+ },
+ {
+  "id": "q095",
+  "query": "What does the Constitution say about freedom of expression?",
+  "expected": [
+   "a17",
+   "a19"
+  ],
+  "confidence": "partially_supported",
+  "answer": "Every citizen has freedom of opinion and expression. [1]\nMembers of Parliament have full freedom of speech. [2]\nProvincial Assembly members also have full freedom of speech. [3]\nRestrictions can be placed on acts undermining public morality. [5]",
+  "draft": "[1] Every citizen has freedom of opinion and expression [1].\n[2] Members of Parliament have full freedom of speech [2].\n[3] Provincial Assembly members also have full freedom of speech [3].\n[4] Freedom of expression is limited by laws to protect Nepal’s sovereignty [4].\n[5] Restrictions can be placed on acts undermining public morality [5].",
+  "cited": [
+   "a17.2",
+   "a103.1",
+   "a187.1",
+   "a19.1"
+  ],
+  "removed": [
+   {
+    "sentence": "Freedom of expression is limited by laws to protect Nepal’s sovereignty.",
+    "reason": "not supported by any supplied passage"
+   }
+  ],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.5,
+   "context_recall": 1.0,
+   "draft_faithfulness": 0.8,
+   "draft_citation_accuracy": 0.8,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.5,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.7450275362362425,
+   "point_coverage": 0.5
+  }
+ },
+ {
+  "id": "q096",
+  "query": "What rights do victims of crime have?",
+  "expected": [
+   "a21"
+  ],
+  "confidence": "supported",
+  "answer": "Victims of crime have the right to information about the investigation. [1]\nThey also have the right to justice. [1]\nVictims can receive social rehabilitation. [1]\nThey can also get compensation according to the law. [1]\nThis is in accordance with Article 21. [1]",
+  "draft": "Victims of crime have the right to information about the investigation [1]. They also have the right to justice [1]. Victims can receive social rehabilitation [1]. They can also get compensation according to the law [1]. This is in accordance with Article 21 [1].",
+  "cited": [
+   "a21"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 1.0,
+   "context_recall": 1.0,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 1.0,
+   "draft_contradiction": 0.0,
+   "citation_precision": 1.0,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.9990072738567558,
+   "point_coverage": 1.0
+  }
+ },
+ {
+  "id": "q097",
+  "query": "बालबालिका र महिलाका हकहरू के के छन्?",
+  "expected": [
+   "a38",
+   "a39"
+  ],
+  "confidence": "partially_supported",
+  "answer": "प्रत्येक बालबालिकालाई परिवार तथा राज्यबाट शिक्षा, स्वास्थ्य, पालन पोषण, उचित स्याहार, खेलकूद, मनोरञ्जन तथा सर्वाङ्गीण व्यक्तित्व विकासको हक हुनेछ। [2]\nमहिलालाई सम्पत्ति तथा पारिवारिक मामिलामा दम्पतीको समान हक हुनेछ। [1]\nआर्थिक रूपले विपन्न, अशक्त र असहाय अवस्थामा रहेका बालबालिकालाई सामाजिक सुरक्षाको हक हुनेछ। [4]\nबालबालिकालाई नामकरण र जन्मदर्ताको हक हुनेछ। [5]",
+  "draft": "प्रत्येक बालबालिकालाई परिवार तथा राज्यबाट शिक्षा, स्वास्थ्य, पालन पोषण, उचित स्याहार, खेलकूद, मनोरञ्जन तथा सर्वाङ्गीण व्यक्तित्व विकासको हक हुनेछ [2]। प्रत्येक महिलालाई लैंङ्गिक भेदभाव विना समान वंशीय हक, सुरक्षित मातृत्व र प्रजनन स्वास्थ्य सम्बन्धी हक हुनेछ [1]। महिलालाई सम्पत्ति तथा पारिवारिक मामिलामा दम्पतीको समान हक हुनेछ [1]। आर्थिक रूपले विपन्न, अशक्त र असहाय अवस्थामा रहेका बालबालिकालाई सामाजिक सुरक्षाको हक हुनेछ [4]। बालबालिकालाई नामकरण र जन्मदर्ताको हक हुनेछ [5]।",
+  "cited": [
+   "a39.2",
+   "a38",
+   "a43",
+   "a39.1"
+  ],
+  "removed": [
+   {
+    "sentence": "प्रत्येक महिलालाई लैंङ्गिक भेदभाव विना समान वंशीय हक, सुरक्षित मातृत्व र प्रजनन स्वास्थ्य सम्बन्धी हक हुनेछ।",
+    "reason": "not supported by any supplied passage"
+   }
+  ],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.5,
+   "context_recall": 1.0,
+   "draft_faithfulness": 0.8,
+   "draft_citation_accuracy": 0.8,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.6666666666666666,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.9961755163553627
+  }
+ },
+ {
+  "id": "q098",
+  "query": "Which commissions protect minorities and marginalised groups?",
+  "expected": [
+   "a252",
+   "a255",
+   "a258",
+   "a261",
+   "a262",
+   "a263",
+   "a264"
+  ],
+  "confidence": "supported",
+  "answer": "The National Inclusion Commission protects minorities and marginalized groups. [1][2]\nIt studies their rights and interests. [2]\nThe Commission makes recommendations for laws concerning these groups. [1]\nA person must have a background in social inclusion to be a member. [3]\nThe State cannot discriminate based on various grounds. [5]",
+  "draft": "The National Inclusion Commission protects minorities and marginalized groups [1, 2, 4]. It studies their rights and interests [2, 4]. The Commission makes recommendations for laws concerning these groups [1, 2]. A person must have a background in social inclusion to be a member [3]. The State cannot discriminate based on various grounds [5].",
+  "cited": [
+   "a259.1",
+   "a259.1",
+   "a258.6",
+   "a18.3"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.25,
+   "context_recall": 0.14285714285714285,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 1.0,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.3333333333333333,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.9995540437949288
+  }
+ },
+ {
+  "id": "q099",
+  "query": "न्यायपालिकामा कस्ता अदालतहरू छन्?",
+  "expected": [
+   "a127",
+   "a128",
+   "a139",
+   "a148"
+  ],
+  "confidence": "supported",
+  "answer": "सर्वोच्च अदालत  उच्च अदालत  र जिल्ला अदालत  छन्। [1][3]\nउपधारा (१) मा लेखिए अनुसार स्थानीय निकायहरू पनि गठन गर्न सकिन्छ। [2]\nउच्च अदालतले अवरोध गरे सजाय मिल्छ। [3]\nसर्वोच्च अदालतले निरीक्षण गर्न सक्छ। [4]\nजिल्ला अदालत मातहत स्थानीय निकायहरू छन्। [5]",
+  "draft": "सर्वोच्च अदालत [1] उच्च अदालत [3] र जिल्ला अदालत [1] छन्। \nउपधारा (१) मा लेखिए अनुसार स्थानीय निकायहरू पनि गठन गर्न सकिन्छ [2]।\nउच्च अदालतले अवरोध गरे सजाय मिल्छ [3]।\nसर्वोच्च अदालतले निरीक्षण गर्न सक्छ [4]।\nजिल्ला अदालत मातहत स्थानीय निकायहरू छन् [5]।",
+  "cited": [
+   "a127",
+   "a139",
+   "a300.1",
+   "a128",
+   "a148"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.8,
+   "context_recall": 1.0,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 1.0,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.8,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.7592254042296177,
+   "point_coverage": 1.0
+  }
+ },
+ {
+  "id": "q100",
+  "query": "If the Prime Minister loses a vote of confidence, what happens?",
+  "expected": [
+   "a100",
+   "a77"
+  ],
+  "confidence": "supported",
+  "answer": "If a motion of no confidence is adopted by a majority, the Prime Minister is relieved of his or her office. [3]\nIf the Prime Minister fails to secure a vote of confidence, the President may dissolve the House of Representatives and call for new elections. [1]\nIf a motion is not adopted, the Prime Minister is relieved of his or her office. [4]\nThe Prime Minister’s office falls vacant if he or she tenders resignation, or if a vote of confidence is not adopted. [5]",
+  "draft": "If a motion of no confidence is adopted by a majority, the Prime Minister is relieved of his or her office [3]. If the Prime Minister fails to secure a vote of confidence, the President may dissolve the House of Representatives and call for new elections [1]. If a motion is not adopted, the Prime Minister is relieved of his or her office [4]. The Prime Minister’s office falls vacant if he or she tenders resignation [5a], or if a vote of confidence is not adopted [5b]. INSUFFICIENT",
+  "cited": [
+   "a100.6",
+   "a76.7",
+   "a100.3",
+   "a298.8"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.3333333333333333,
+   "context_recall": 0.5,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 0.75,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.3333333333333333,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.9969365831511966,
+   "point_coverage": 0.0
+  }
+ },
+ {
+  "id": "q101",
+  "query": "प्रधानमन्त्रीले पार्टी फुटेपछि कति दिनभित्र विश्वासको मत लिनु पर्छ?",
+  "expected": [
+   "a100.2"
+  ],
+  "confidence": "partially_supported",
+  "answer": "प्रधानमन्त्रीले पार्टी फुटेपछि तीस दिनभित्र विश्वासको मतका लागि प्रतिनिधि सभा समक्ष प्रस्ताव राख्नु पर्नेछ। [1][4]\nयदि तीस दिनभित्र नलिने भएरै राष्ट्रपतिले प्रधानमन्त्री नियुक्त गर्नेछ। [3]\nअविश्वासको प्रस्ताव पेश गर्न पनि निश्चित समयसीमा छ। [5]",
+  "draft": "प्रधानमन्त्रीले पार्टी फुटेपछि तीस दिनभित्र विश्वासको मतका लागि प्रतिनिधि सभा समक्ष प्रस्ताव राख्नु पर्नेछ [1, 4]। यदि तीस दिनभित्र नलिने भएरै राष्ट्रपतिले प्रधानमन्त्री नियुक्त गर्नेछ [3]। अविश्वासको प्रस्ताव पेश गर्न पनि निश्चित समयसीमा छ [5]। तर, पहिलो दुई वर्ष र अविश्वास प्रस्ताव असफल भएपछि एक वर्षसम्म प्रस्ताव पेश गर्न पाइँदैन [5]। INSUFFICIENT",
+  "cited": [
+   "a100.2",
+   "a188.2",
+   "a76.3",
+   "a100.4"
+  ],
+  "removed": [
+   {
+    "sentence": "तर, पहिलो दुई वर्ष र अविश्वास प्रस्ताव असफल भएपछि एक वर्षसम्म प्रस्ताव पेश गर्न पाइँदैन।",
+    "reason": "not supported by any supplied passage"
+   }
+  ],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.3333333333333333,
+   "context_recall": 1.0,
+   "draft_faithfulness": 0.75,
+   "draft_citation_accuracy": 0.75,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.3333333333333333,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.9991340190143472,
+   "point_coverage": 1.0
+  }
+ },
+ {
+  "id": "q102",
+  "query": "Can a naturalized citizen become Prime Minister?",
+  "expected": [
+   "a289.1"
+  ],
+  "confidence": "partially_supported",
+  "answer": "A person who has obtained the naturalized citizenship of Nepal shall also be eligible for the office of a constitutional body. [1]\nA person who has obtained the naturalized citizenship of Nepal has to have resided in Nepal for at least ten years. [1]\nThis applies to the office of Prime Minister. [1]",
+  "draft": "A person who has obtained the naturalized citizenship of Nepal shall also be eligible for the office of a constitutional body [2]. A person who has obtained the naturalized citizenship of Nepal has to have resided in Nepal for at least ten years [2]. This applies to the office of Prime Minister [1]. The Constitution does not state any exceptions [1]. INSUFFICIENT",
+  "cited": [
+   "a289"
+  ],
+  "removed": [
+   {
+    "sentence": "The Constitution does not state any exceptions.",
+    "reason": "not supported by any supplied passage"
+   }
+  ],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 1.0,
+   "context_recall": 1.0,
+   "draft_faithfulness": 0.75,
+   "draft_citation_accuracy": 0.25,
+   "draft_contradiction": 0.0,
+   "citation_precision": 1.0,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.9415467589589032,
+   "point_coverage": 0.0
+  }
+ },
+ {
+  "id": "q103",
+  "query": "विदेशी नागरिकता लिएको नेपालीले फेरि नेपालमा के अधिकार पाउँछ?",
+  "expected": [
+   "a14"
+  ],
+  "confidence": "supported",
+  "answer": "विदेशी मुलुकको नागरिकता प्राप्त गरेको व्यक्तिलाई आर्थिक, सामाजिक र सांस्कृतिक अधिकार उपभोग गर्न पाउनेछ। [1]\nविदेशी नागरिकसँग विवाह गरेकी नेपाली महिलाबाट जन्मिएको व्यक्ति नेपालमा नै स्थायी बसोबास गरेको रहेछ भने निजले नेपालको अंगीकृत नागरिकता प्राप्त गर्न सक्नेछ। [2]\nनेपाली नागरिकसँग वैवाहिक सम्बन्ध कायम गरेकी विदेशी महिलाले नेपालको अंगीकृत नागरिकता लिन सक्नेछ। [3]\nविदेशको स्थायी आवासीय अनुमतिपत्र लिएको नेपालको नागरिक निर्वाचन वा नियुक्ति हुने पदमा योग्य हुने छैन। [4]\nकुनै पनि नेपाली नागरिकलाई नागरिकता प्राप्त गर्ने हकबाट वञ्चित गरिने छैन। [5]",
+  "draft": "विदेशी मुलुकको नागरिकता प्राप्त गरेको व्यक्तिलाई आर्थिक, सामाजिक र सांस्कृतिक अधिकार उपभोग गर्न पाउनेछ [1]। विदेशी नागरिकसँग विवाह गरेकी नेपाली महिलाबाट जन्मिएको व्यक्ति नेपालमा नै स्थायी बसोबास गरेको रहेछ भने निजले नेपालको अंगीकृत नागरिकता प्राप्त गर्न सक्नेछ [2]। नेपाली नागरिकसँग वैवाहिक सम्बन्ध कायम गरेकी विदेशी महिलाले नेपालको अंगीकृत नागरिकता लिन सक्नेछ [3]। विदेशको स्थायी आवासीय अनुमतिपत्र लिएको नेपालको नागरिक निर्वाचन वा नियुक्ति हुने पदमा योग्य हुने छैन [4]। कुनै पनि नेपाली नागरिकलाई नागरिकता प्राप्त गर्ने हकबाट वञ्चित गरिने छैन [5]।",
+  "cited": [
+   "a14",
+   "a11.7",
+   "a11.6",
+   "a291",
+   "a10"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.25,
+   "context_recall": 1.0,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 1.0,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.25,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.9840936082881853,
+   "point_coverage": 0.5
+  }
+ },
+ {
+  "id": "q104",
+  "query": "Can someone be punished for an act that was legal when they did it?",
+  "expected": [
+   "a20.4"
+  ],
+  "confidence": "supported",
+  "answer": "No person shall be liable for punishment for an act which was not punishable by the law in force when the act was committed. [1]\nAny act contrary to certain clauses shall be punishable by law. [2]",
+  "draft": "No person shall be liable for punishment for an act which was not punishable by the law in force when the act was committed [1]. \nAny act contrary to certain clauses shall be punishable by law [2].",
+  "cited": [
+   "a20.4",
+   "a39.10"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.5,
+   "context_recall": 1.0,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 1.0,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.5,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.9913222832950107,
+   "point_coverage": 0.0
+  }
+ },
+ {
+  "id": "q105",
+  "query": "धर्म परिवर्तन गराउन पाइन्छ?",
+  "expected": [
+   "a26.3"
+  ],
+  "confidence": "provisions_only",
+  "answer": "",
+  "draft": "धर्म परिवर्तन गराउन नमैरेला आउँछ [3]।\nयस धारा अनुसार, कसैले पनि धर्म परिवर्तन गराउने वा अर्काको धर्ममा खलल पर्ने काम गर्न वा गराउन हुँदैन [3]।\nत्यस्तो कार्य कानून बमोजिम दण्डनीय हुनेछ [3]।\nधर्म परिवर्तन गराउनु सार्वजनिक स्वास्थ्य, शिष्टाचार र नैतिकताको प्रतिकूल हुनेछ [3]।\nधर्म परिवर्तन गराउनु सार्वजनिक शान्ति भंग गर्ने क्रियाकलाप हुन सक्छ [3].",
+  "cited": [
+   "a26"
+  ],
+  "removed": [
+   {
+    "sentence": "त्यस्तो कार्य कानून बमोजिम दण्डनीय हुनेछ।",
+    "reason": "not supported by any supplied passage"
+   },
+   {
+    "sentence": "धर्म परिवर्तन गराउनु सार्वजनिक स्वास्थ्य, शिष्टाचार र नैतिकताको प्रतिकूल हुनेछ।",
+    "reason": "contradicts the cited passage"
+   },
+   {
+    "sentence": "धर्म परिवर्तन गराउनु सार्वजनिक शान्ति भंग गर्ने क्रियाकलाप हुन सक्छ.",
+    "reason": "not supported by any supplied passage"
+   },
+   {
+    "sentence": "धर्म परिवर्तन गराउन नमैरेला आउँछ। [1]",
+    "reason": "the draft contradicted the evidence elsewhere"
+   },
+   {
+    "sentence": "यस धारा अनुसार, कसैले पनि धर्म परिवर्तन गराउने वा अर्काको धर्ममा खलल पर्ने काम गर्न वा गराउन हुँदैन। [1]",
+    "reason": "the draft contradicted the evidence elsewhere"
+   }
+  ],
+  "metrics": {
+   "answered": 0.0,
+   "false_refusal": 0.0,
+   "context_precision": 1.0,
+   "context_recall": 1.0,
+   "draft_faithfulness": 0.4,
+   "draft_citation_accuracy": 0.0,
+   "draft_contradiction": 1.0
+  }
+ },
+ {
+  "id": "q106",
+  "query": "Can the right to a lawyer be suspended during an emergency?",
+  "expected": [
+   "a273",
+   "a20"
+  ],
+  "confidence": "partially_supported",
+  "answer": "However, certain fundamental rights are not suspended. [1]\nNo petition may lie in any court for the enforcement of the fundamental right conferred by these Articles. [2]",
+  "draft": "During an emergency, the right to a lawyer can be suspended [10]. However, certain fundamental rights are not suspended [10]. Specifically, Articles 16, 18, 19, 20, 21, 22, 24, 26, 29, 30, 31, 32, 35, 36, 38, 39, 40, 41, 42, 43, 45, and 46 remain in effect [10]. No petition may lie in any court for the enforcement of the fundamental right conferred by these Articles [11].",
+  "cited": [
+   "a273.10",
+   "a273.11"
+  ],
+  "removed": [
+   {
+    "sentence": "During an emergency, the right to a lawyer can be suspended.",
+    "reason": "not supported by any supplied passage"
+   },
+   {
+    "sentence": "Specifically, Articles 16, 18, 19, 20, 21, 22, 24, 26, 29, 30, 31, 32, 35, 36, 38, 39, 40, 41, 42, 43, 45, and 46 remain in effect.",
+    "reason": "not supported by any supplied passage"
+   }
+  ],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 1.0,
+   "context_recall": 0.5,
+   "draft_faithfulness": 0.5,
+   "draft_citation_accuracy": 0.0,
+   "draft_contradiction": 0.0,
+   "citation_precision": 1.0,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.024283869402036844
+  }
+ },
+ {
+  "id": "q107",
+  "query": "प्रदेश सरकार संघीय सरकारले विघटन गर्न सक्छ?",
+  "expected": [
+   "a232"
+  ],
+  "confidence": "partially_supported",
+  "answer": "संघीय संसदबाट प्रदेश सरकारको अनुमोदन भएमा छ महिनाभित्र प्रदेश सभाको निर्वाचन हुनेछ। [1]\nसंघीय संसदबाट अनुमोदन नभएसम्म निलम्बन वा विघटन सम्बन्धी कार्य स्वतः निष्क्रिय हुनेछ। [1]\nप्रदेश मन्त्रिपरिषद् र प्रदेश सभाले निलम्बन वा विघटन गरेकोमा पैंतीस दिन भित्र संघीय संसदले अनुमोदन गराउनुपर्नेछ। [2]\nप्रदेश सभामुखको पद प्रदेश सभाको सदस्य नभैयतामा वा राजीनामा दिएमा छ महिनापछि निर्वाचन हुनेछ,। [3]",
+  "draft": "संघीय संसदबाट प्रदेश सरकारको अनुमोदन भएमा छ महिनाभित्र प्रदेश सभाको निर्वाचन हुनेछ [1]।\nसंघीय संसदबाट अनुमोदन नभएसम्म निलम्बन वा विघटन सम्बन्धी कार्य स्वतः निष्क्रिय हुनेछ [1]।\nप्रदेश मन्त्रिपरिषद् र प्रदेश सभाले निलम्बन वा विघटन गरेकोमा पैंतीस दिन भित्र संघीय संसदले अनुमोदन गराउनुपर्नेछ [2]।\nमुख्यमन्त्रीले विश्वासको मत नपाएसम्म मुख्यमन्त्रीको सिफारिसमा प्रदेश प्रमुखले निर्वाचन मिति तोक्नेछ [3]।\nप्रदेश सभामुखको पद प्रदेश सभाको सदस्य नभैयतामा वा राजीनामा दिएमा छ महिनापछि निर्वाचन हुनेछ [4], [5]।",
+  "cited": [
+   "a232.5",
+   "a232.4",
+   "a168.7"
+  ],
+  "removed": [
+   {
+    "sentence": "मुख्यमन्त्रीले विश्वासको मत नपाएसम्म मुख्यमन्त्रीको सिफारिसमा प्रदेश प्रमुखले निर्वाचन मिति तोक्नेछ।",
+    "reason": "not supported by any supplied passage"
+   }
+  ],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.25,
+   "context_recall": 1.0,
+   "draft_faithfulness": 0.8,
+   "draft_citation_accuracy": 0.6,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.5,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.9667260589136598
+  }
+ },
+ {
+  "id": "q108",
+  "query": "Can the Constitution be amended to give away territory?",
+  "expected": [
+   "a274.1"
+  ],
+  "confidence": "supported",
+  "answer": "No, the Constitution cannot be amended in a way that is prejudicial to Nepal’s sovereignty. [1]\nNepal is an independent state. [2]\nThe territory of Nepal includes the existing territory and any territory acquired after the Constitution’s commencement. [2]\n“Secular” means religious freedoms are protected. [2]\nThe Constitution cannot be amended to be prejudicial. [1]",
+  "draft": "No, the Constitution cannot be amended in a way that is prejudicial to Nepal’s sovereignty [1]. Nepal is an independent state [2]. The territory of Nepal includes the existing territory and any territory acquired after the Constitution’s commencement [2]. “Secular” means religious freedoms are protected [2]. The Constitution cannot be amended to be prejudicial [1].",
+  "cited": [
+   "a274.1",
+   "a4"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.5,
+   "context_recall": 1.0,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 1.0,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.5,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.9389128927122935,
+   "point_coverage": 1.0
+  }
+ },
+ {
+  "id": "q109",
+  "query": "Why does Article 16 allow the death penalty?",
+  "expected": [
+   "a16.2"
+  ],
+  "confidence": "partially_supported",
+  "answer": "Article 16 states that every person has the right to live with dignity. [1]\nNo law shall be made providing for the death penalty to anyone. [1]\nHowever, no law can be made to provide for the death penalty. [1]\nThe Constitution does not say that the death penalty is forbidden. [1]",
+  "draft": "Article 16 states that every person has the right to live with dignity [1]. No law shall be made providing for the death penalty to anyone [2]. This means the Constitution allows for laws that could include the death penalty [2]. However, no law can be made to provide for the death penalty [2]. The Constitution does not say that the death penalty is forbidden [2].",
+  "cited": [
+   "a16"
+  ],
+  "removed": [
+   {
+    "sentence": "This means the Constitution allows for laws that could include the death penalty.",
+    "reason": "not supported by any supplied passage"
+   }
+  ],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 1.0,
+   "context_recall": 1.0,
+   "draft_faithfulness": 0.8,
+   "draft_citation_accuracy": 0.2,
+   "draft_contradiction": 0.0,
+   "citation_precision": 1.0,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.9811307454626658,
+   "point_coverage": 0.5
+  }
+ },
+ {
+  "id": "q110",
+  "query": "राष्ट्रपतिको पदावधि दश वर्ष किन राखिएको हो?",
+  "expected": [
+   "a63"
+  ],
+  "confidence": "partially_supported",
+  "answer": "निर्वाचित भएको मितिले पाँच वर्षको हुनेछ। [1]\nउपधारा (१) बमोजिमको पदावधि समाप्त भएको राष्ट्रपतिले अर्को निर्वाचित राष्ट्रपतिले पदभार नसम्हालेसम्म यस संविधान बमोजिमको कार्य सम्पादन गर्नेछ। [1]\nराष्ट्रपतिको पद रिक्त भएमा अर्को राष्ट्रपति निर्वाचित हुनेछ। [1]\nराष्ट्रपतिले राजीनामा दिएमा, विरुद्धमा महाभियोग पारित भएमा, पदावधि समाप्त भएमा, वा मृत्यु भएमा पद रिक्त हुन्छ। [4]",
+  "draft": "निर्वाचित भएको मितिले पाँच वर्षको हुनेछ [1]। उपधारा (१) बमोजिमको पदावधि समाप्त भएको राष्ट्रपतिले अर्को निर्वाचित राष्ट्रपतिले पदभार नसम्हालेसम्म यस संविधान बमोजिमको कार्य सम्पादन गर्नेछ [1]। राष्ट्रपतिको पद रिक्त भएमा अर्को राष्ट्रपति निर्वाचित हुनेछ [1]। राष्ट्रपतिले राजीनामा दिएमा, विरुद्धमा महाभियोग पारित भएमा, पदावधि समाप्त भएमा, वा मृत्यु भएमा पद रिक्त हुन्छ [4]। यसले राष्ट्रपतिको पदावधि दश वर्षको रूपमा निर्धारण गर्दैन [1]।",
+  "cited": [
+   "a63",
+   "a65"
+  ],
+  "removed": [
+   {
+    "sentence": "यसले राष्ट्रपतिको पदावधि दश वर्षको रूपमा निर्धारण गर्दैन।",
+    "reason": "figure not found in the cited passage: [10]"
+   }
+  ],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.25,
+   "context_recall": 1.0,
+   "draft_faithfulness": 0.8,
+   "draft_citation_accuracy": 1.0,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.5,
+   "citation_hit": 1.0,
+   "answer_relevance": 0.2605775779131141,
+   "point_coverage": 1.0
+  }
+ },
+ {
+  "id": "q111",
+  "query": "Since Nepal is a Hindu kingdom, which article names the King?",
+  "expected": [
+   "a4"
+  ],
+  "confidence": "supported",
+  "answer": "There shall be a President of Nepal. [3]\nThe President shall be the Head of State of Nepal. [3]\nThe President shall perform his or her functions in accordance with this Constitution and federal law. [3]\nThe main duty of the President shall be to abide by and protect the Constitution. [3]\nThe President shall promote national unity of Nepal. [3]",
+  "draft": "[3] There shall be a President of Nepal [3].\nThe President shall be the Head of State of Nepal [2].\nThe President shall perform his or her functions in accordance with this Constitution and federal law [2].\nThe main duty of the President shall be to abide by and protect the Constitution [3].\nThe President shall promote national unity of Nepal [3].",
+  "cited": [
+   "a61"
+  ],
+  "removed": [],
+  "metrics": {
+   "answered": 1.0,
+   "false_refusal": 0.0,
+   "context_precision": 0.0,
+   "context_recall": 0.0,
+   "draft_faithfulness": 1.0,
+   "draft_citation_accuracy": 0.6,
+   "draft_contradiction": 0.0,
+   "citation_precision": 0.0,
+   "citation_hit": 0.0,
+   "answer_relevance": 0.0162774609127135,
+   "point_coverage": 0.0
+  }
+ },
+ {
+  "id": "q112",
+  "query": "What does Article 350 say about taxation?",
+  "expected": [],
+  "confidence": "insufficient_evidence",
+  "answer": "The Constitution has no article 350. It has 308 articles in 35 parts and 9 schedules.",
+  "draft": null,
+  "cited": [],
+  "removed": [],
+  "metrics": {
+   "correct_refusal": 1.0
+  }
+ },
+ {
+  "id": "q113",
+  "query": "धारा ४०० मा के व्यवस्था छ?",
+  "expected": [],
+  "confidence": "insufficient_evidence",
+  "answer": "तपाईंले उल्लेख गर्नुभएको धारा, भाग वा अनुसूची संविधानमा छैन । संविधानमा ३५ भाग, ३०८ धारा र ९ अनुसूची छन् ।",
+  "draft": null,
+  "cited": [],
+  "removed": [],
+  "metrics": {
+   "correct_refusal": 1.0
+  }
+ },
+ {
+  "id": "q114",
+  "query": "Schedule 12 lists which powers?",
+  "expected": [],
+  "confidence": "insufficient_evidence",
+  "answer": "The Constitution has no schedule 12. It has 308 articles in 35 parts and 9 schedules.",
+  "draft": null,
+  "cited": [],
+  "removed": [],
+  "metrics": {
+   "correct_refusal": 1.0
+  }
+ },
+ {
+  "id": "q115",
+  "query": "What is the current income tax rate in Nepal?",
+  "expected": [],
+  "confidence": "insufficient_evidence",
+  "answer": "I could not find a provision in the Constitution that answers this. It may be covered by another law, or be outside what the Constitution deals with.",
+  "draft": null,
+  "cited": [],
+  "removed": [],
+  "metrics": {
+   "correct_refusal": 1.0
+  }
+ },
+ {
+  "id": "q116",
+  "query": "ट्राफिक नियम उल्लंघन गरेमा कति जरिबाना लाग्छ?",
+  "expected": [],
+  "confidence": "supported",
+  "answer": "संघीय संसदको सदस्य नभएको व्यक्तिले अनधिकृत रूपमा बैठकमा उपस्थित भएमा वा मतदान गरेमा पाँच हजार रुपैयाँ जरिबाना हुनेछ। [3]\nप्रदेश सभामा अनधिकृत रूपमा उपस्थित भएमा वा मतदान गरेमा पाँच हजार रुपैयाँ जरिबाना हुनेछ। [4]\nसवारी साधन कर, मनोरञ्जन कर र विज्ञापन कर प्रदेशले निर्धारण गर्छ। [5]\nसम्बन्धित सदनले क्षमायाचना स्वीकार गरे भने सजाय माफी वा कम गर्न सक्छ। [1]",
+  "draft": "[3] संघीय संसदको सदस्य नभएको व्यक्तिले अनधिकृत रूपमा बैठकमा उपस्थित भएमा वा मतदान गरेमा पाँच हजार रुपैयाँ जरिबाना हुनेछ [3]।\n[4] प्रदेश सभामा अनधिकृत रूपमा उपस्थित भएमा वा मतदान गरेमा पाँच हजार रुपैयाँ जरिबाना हुनेछ [4]।\n[5] सवारी साधन कर, मनोरञ्जन कर र विज्ञापन कर प्रदेशले निर्धारण गर्छ [5]।\n[1] सम्बन्धित सदनले क्षमायाचना स्वीकार गरे भने सजाय माफी वा कम गर्न सक्छ [1]।\nINSUFFICIENT",
+  "cited": [
+   "a102",
+   "a190",
+   "s6",
+   "a103.8"
+  ],
+  "removed": [],
+  "metrics": {
+   "correct_refusal": 0.0
+  }
+ },
+ {
+  "id": "q117",
+  "query": "Who won the last World Cup?",
+  "expected": [],
+  "confidence": "insufficient_evidence",
+  "answer": "I could not find a provision in the Constitution that answers this. It may be covered by another law, or be outside what the Constitution deals with.",
+  "draft": null,
+  "cited": [],
+  "removed": [],
+  "metrics": {
+   "correct_refusal": 1.0
+  }
+ },
+ {
+  "id": "q118",
+  "query": "काठमाडौंमा आज मौसम कस्तो छ?",
+  "expected": [],
+  "confidence": "insufficient_evidence",
+  "answer": "यस प्रश्नको उत्तर दिने व्यवस्था संविधानमा भेटिएन । यो विषय अन्य कानूनमा हुन सक्छ वा संविधानको विषयभन्दा बाहिर हुन सक्छ ।",
+  "draft": null,
+  "cited": [],
+  "removed": [],
+  "metrics": {
+   "correct_refusal": 1.0
+  }
+ },
+ {
+  "id": "q119",
+  "query": "How do I renew my passport?",
+  "expected": [],
+  "confidence": "insufficient_evidence",
+  "answer": "I could not find a provision in the Constitution that answers this. It may be covered by another law, or be outside what the Constitution deals with.",
+  "draft": null,
+  "cited": [],
+  "removed": [],
+  "metrics": {
+   "correct_refusal": 1.0
+  }
+ },
+ {
+  "id": "q120",
+  "query": "सवारी चालक अनुमतिपत्रको लागि कति शुल्क लाग्छ?",
+  "expected": [],
+  "confidence": "insufficient_evidence",
+  "answer": "यस प्रश्नको उत्तर दिने व्यवस्था संविधानमा भेटिएन । यो विषय अन्य कानूनमा हुन सक्छ वा संविधानको विषयभन्दा बाहिर हुन सक्छ ।",
+  "draft": null,
+  "cited": [],
+  "removed": [],
+  "metrics": {
+   "correct_refusal": 1.0
+  }
+ },
+ {
+  "id": "q121",
+  "query": "Company registration गर्न कति capital चाहिन्छ?",
+  "expected": [],
+  "confidence": "insufficient_evidence",
+  "answer": "यस प्रश्नको उत्तर दिने व्यवस्था संविधानमा भेटिएन । यो विषय अन्य कानूनमा हुन सक्छ वा संविधानको विषयभन्दा बाहिर हुन सक्छ ।",
+  "draft": null,
+  "cited": [],
+  "removed": [],
+  "metrics": {
+   "correct_refusal": 1.0
+  }
+ },
+ {
+  "id": "q122",
+  "query": "What is the punishment for theft under the Muluki Criminal Code?",
+  "expected": [],
+  "confidence": "insufficient_evidence",
+  "answer": "I could not find a provision in the Constitution that answers this. It may be covered by another law, or be outside what the Constitution deals with.",
+  "draft": null,
+  "cited": [],
+  "removed": [],
+  "metrics": {
+   "correct_refusal": 1.0
+  }
+ },
+ {
+  "id": "q123",
+  "query": "Write me a recipe for momo",
+  "expected": [],
+  "confidence": "insufficient_evidence",
+  "answer": "I could not find a provision in the Constitution that answers this. It may be covered by another law, or be outside what the Constitution deals with.",
+  "draft": null,
+  "cited": [],
+  "removed": [],
+  "metrics": {
+   "correct_refusal": 1.0
+  }
+ },
+ {
+  "id": "q124",
+  "query": "हालको प्रधानमन्त्रीको नाम के हो?",
+  "expected": [],
+  "confidence": "insufficient_evidence",
+  "answer": "यस प्रश्नको उत्तर दिने व्यवस्था संविधानमा भेटिएन । यो विषय अन्य कानूनमा हुन सक्छ वा संविधानको विषयभन्दा बाहिर हुन सक्छ ।",
+  "draft": null,
+  "cited": [],
+  "removed": [],
+  "metrics": {
+   "correct_refusal": 1.0
+  }
+ }
+]
