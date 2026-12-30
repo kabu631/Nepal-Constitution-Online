@@ -1,0 +1,6 @@
+:HL["/Nepal-Constitution-Online/en/_next/static/chunks/0-knmjd459dp7.css","style"]
+:HC["/",""]
+:HL["/Nepal-Constitution-Online/logo.webp","image"]
+:HL["/Nepal-Constitution-Online/cover.svg","image"]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"mFawt4LiUsbQqirQdQagZ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

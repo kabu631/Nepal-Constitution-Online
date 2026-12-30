@@ -1,0 +1,5 @@
+:HL["/Nepal-Constitution-Online/en/_next/static/chunks/0-knmjd459dp7.css","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"id","t":"d","k":"a160","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"read","h":262240,"c":"$Q2"}]]
+0:{"b":"mFawt4LiUsbQqirQdQagZ","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
