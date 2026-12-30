@@ -193,20 +193,20 @@ Search (articles found):
 
 Fusing BM25 with vectors did not beat vectors alone, and the full system scores the same without BM25. The gains come from reranking, heading context, article lookup and glossary terms.
 
-**What readers get now** (official text only, `scripts/measure_answers.py`, 30 December 2026). The preferred model, Gemini 3.1 Flash-Lite, ran out of its free daily requests around this run, so an unknown share was chosen by the weaker backup models:
+**What readers get now** (official text only, `scripts/measure_answers.py`, 30 December 2026). No model was available for 16 of the 124 questions, which then fell back to listing the search results; those are included in the figures:
 
 | Measure | Result |
 | --- | --- |
-| Answers showing an expected article | 0.982 of 111 |
-| Expected article shown first | 0.982 of 111 |
-| Exact sub-article shown, where the question has one | 25 of 28 |
-| Share of shown articles that were expected | 0.939 |
-| Answers that highlight a sentence | 0.730 of 111 |
-| Quotes that are word for word in the official text | 130 of 130 |
-| Unanswerable questions with no answer claimed | 12 of 13 |
-| Median time | 3.5 s |
+| Answers showing an expected article | 111 of 111 |
+| Expected article shown first | 110 of 111 |
+| Exact sub-article shown, where the question has one | 27 of 28 |
+| Share of shown articles that were expected | 0.854 |
+| Answers that highlight a sentence | 91 of 111 |
+| Quotes that are word for word in the official text | 204 of 204 |
+| Unanswerable questions with no answer claimed | 11 of 13 |
+| Median time | 2.4 s |
 
-Misses: commissions for minorities, and the question that wrongly calls Nepal a Hindu kingdom (Article 4; it is found on some runs and not on others). In the three sub-article misses the whole article was shown. The unanswerable question that got provisions (theft under the Criminal Code) was asked while no model was available; such results now carry the "only distant matches" notice. Headings copied in place of sentences lowered the highlight figure; the prompt was corrected after this run and has not been measured in full. The set is still AI-written and unverified by a person.
+An earlier run the same day found an expected article for 0.982 of the questions, so results vary a little between runs. The two unanswerable questions that got provisions (a traffic fine, and the capital needed to register a company) were both asked while no model was available; such results carry the "only distant matches" notice. The fallback also lists more articles than needed, which lowers the share that were expected. In the one sub-article miss the whole article was shown. The set is still AI-written and unverified by a person.
 
 **Daily limit:** the free tier allows 500 requests a day to the preferred model. A question uses one or more, and a full measurement well over 100, so measuring takes capacity away from readers.
 
